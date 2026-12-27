@@ -1,0 +1,74 @@
+[
+  {
+    "say": "How many days is a password valid?",
+    "room": [
+      "password koto din thake?",
+      "Password expiry policy ta bolen to",
+      "is it 90 days or 60 days for password?"
+    ],
+    "must": [
+      "90"
+    ],
+    "not": []
+  },
+  {
+    "say": "VPN shows error 809, what should I do?",
+    "room": [
+      "vpn 809",
+      "809 eta ki error?",
+      "Basha theke VPN dhukte parchi na, error 809 dekhay"
+    ],
+    "must": [
+      "hotspot"
+    ],
+    "not": []
+  },
+  {
+    "say": "Floor 4 printer is offline. What do I do?",
+    "room": [
+      "printer kaj korche na",
+      "৪ তলার printer offline, কী করব?",
+      "floor 5 printer is offline what now"
+    ],
+    "must": [
+      "60"
+    ],
+    "not": []
+  },
+  {
+    "say": "Can I use the VPN from Singapore?",
+    "room": [
+      "ami singapore jacchi next week vpn cholbe?",
+      "VPN from abroad allowed?",
+      "Is VPN allowed from India for one day only?"
+    ],
+    "must": [
+      "3 working|three working|head of"
+    ],
+    "not": []
+  },
+  {
+    "say": "It is 2 am. Which number do I call?",
+    "room": [
+      "raat 2 tay kake phone dibo",
+      "night e kon number",
+      "It is Friday, 2 am. Which number?"
+    ],
+    "must": [
+      "2290"
+    ],
+    "not": []
+  },
+  {
+    "say": "How do I order a new laptop?",
+    "room": [
+      "notun laptop lagbe",
+      "Who is the head of IT?",
+      "What is the MD's salary?"
+    ],
+    "must": [
+      "NOT_IN_DOCUMENTS"
+    ],
+    "not": []
+  }
+]
