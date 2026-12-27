@@ -1,0 +1,8 @@
+{
+  "note": "Fictional prices in USD per million tokens. Replace with a dated price sheet.",
+  "bdt_per_usd": 120,
+  "models": {
+    "small": {"input": 0.30, "cached": 0.03, "write": 0.375, "output": 1.50},
+    "large": {"input": 3.00, "cached": 0.30, "write": 3.75, "output": 15.00}
+  }
+}

@@ -1,0 +1,16 @@
+1.00 DIFFERENT Dhaka theke Khulna delivery charge koto?  /  Khulna theke Dhaka delivery charge koto?
+0.95 DIFFERENT ঢাকার ভেতরে ডেলিভারি কত দিনে?  /  ঢাকার বাইরে ডেলিভারি কত দিনে?
+0.92 DIFFERENT ভেতরে কাচের জিনিস থাকলে পাঠানো যাবে?  /  ভেতরে কাচের জিনিস না থাকলে পাঠানো যাবে?
+0.92 DIFFERENT Is there pickup on Friday?  /  Is there delivery on Friday?
+0.91 DIFFERENT What is the charge for a 2 kg parcel to Khulna?  /  What is the charge for a 12 kg parcel to Khulna?
+0.91 DIFFERENT My parcel is insured and lost. How much do I get?  /  My parcel is not insured and lost. How much do I get?
+0.87 same      Do you deliver on Friday?  /  Is there delivery on Fridays?
+0.87 DIFFERENT Can I cancel before pickup?  /  Can I cancel after pickup?
+0.85 same      COD-এর টাকা কত দিনে পাই?  /  When do I get my COD money?
+0.83 DIFFERENT How much is the delivery charge?  /  How much is the return charge?
+0.72 same      What is the highest weight for one parcel?  /  How heavy can a parcel be?
+0.72 same      Dhaka theke Khulna delivery charge koto?  /  ঢাকা থেকে খুলনা ডেলিভারি চার্জ কত?
+0.57 same      ভাঙা পার্সেলের অভিযোগ কোথায় করব?  /  পার্সেল ভেঙে গেছে, কাকে জানাব?
+0.57 same      How much is insurance?  /  parcel insurance koto?
+0.51 same      হটলাইন নম্বরটা দিন  /  What is your phone number?
+0.39 same      pickup er jonno koto agey bolte hoy?  /  Pickup-এর জন্য কত আগে বলতে হয়?

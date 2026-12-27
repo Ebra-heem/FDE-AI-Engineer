@@ -5,6 +5,7 @@ Usage:
   python run_tests.py ch07 03         only these chapters or projects
 
 Database tests run when TEST_DATABASE_URL and TEST_REDIS_URL are set, otherwise they are skipped.
+The tests of chapter 33 empty the Redis database in TEST_REDIS_URL, so use a test database such as /15.
 A chapter that needs PyTorch is skipped until you install its own requirements.txt.
 """
 import os
@@ -22,7 +23,7 @@ IMPORTS = {  # the chapters whose code this chapter uses, as in its "export PYTH
     "ch20": "ch06", "ch21": "ch06", "ch24": "ch14", "ch25": "ch06", "ch26": "ch06 ch25",
     "ch27": "ch25", "ch28": "ch06 ch25 ch26", "ch29": "ch25 ch17 ch16 ch13 ch06",
 }
-DATABASE = {"ch10", "ch12", "ch14", "ch19", "ch24"}  # they share one database, so one at a time
+DATABASE = {"ch10", "ch12", "ch14", "ch19", "ch24", "ch33"}  # they share PostgreSQL or Redis: one at a time
 
 LARGE = {"ch30": ["torch", "transformers"]}  # too big for requirements-test.txt
 

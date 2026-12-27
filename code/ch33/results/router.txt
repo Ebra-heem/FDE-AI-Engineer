@@ -1,0 +1,25 @@
+R-01 easy large <-- Dhaka theke Khulna delivery charge koto?
+R-02 easy small  What time does the Mirpur branch close?
+R-03 easy small  পার্সেলের সর্বোচ্চ ওজন কত?
+R-04 easy large <-- COD-এর টাকা কত দিনে পাই?
+R-05 easy small  Do you deliver on Friday?
+R-06 easy large <-- kachher jinis pathano jay?
+R-07 easy small  ভাঙা পার্সেলের অভিযোগ কোথায় করব?
+R-08 easy small  How do I change the receiver's phone number?
+R-09 easy small  pickup er jonno koto agey bolte hoy?
+R-10 easy small  ফেরত পার্সেলের চার্জ কত?
+R-11 easy large <-- Which documents do I need to open a merchant account?
+R-12 easy small  হটলাইন নম্বরটা দিন
+R-13 hard large  ৩ কেজির ২টা আর ৭ কেজির ১টা parcel Khulna পাঠালে COD charge-সহ মোট কত পড়বে?
+R-14 hard large  Rider bolse customer phone dhore nai, customer bolse keu ashe nai. Return charge ke dibe?
+R-15 hard large  We send 900 parcels a month, 60% outside Dhaka. Which plan is cheaper for us, monthly or per parcel?
+R-16 hard large  পার্সেল ভেজা অবস্থায় পেয়েছি, কিন্তু সই করে ফেলেছি। এখন কি ক্ষতিপূরণ পাব?
+R-17 hard large  Eid er age shomoy moto pouchate hole kobe pathano uchit, Bandarban er remote area te?
+R-18 hard large  The receiver paid half the COD in cash and wants to send the rest by bKash. What should the rider do?
+R-19 hard large  ওজন ৪.৮ কেজি লিখেছিলাম, আপনারা মেপেছেন ৫.৩। বাড়তি টাকা আর ফেরত charge দুটোই কি দিতে হবে?
+R-20 hard large  Two parcels for one address, one is refused. How much is my return charge and how much COD do I get?
+R-21 easy small  parcel insurance koto?
+R-22 easy small  Can I pay the delivery charge by card?
+R-23 hard large  insured parcel haraise, invoice nai, sudhu facebook er screenshot ache. koto pabo?
+R-24 hard large  Compare next-day and regular delivery for sending cakes to Chattogram in June.
+average tokens in, out: [93, 7]

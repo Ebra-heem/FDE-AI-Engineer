@@ -1,0 +1,2 @@
+rules first [10.2, 0.4, 0.3, 0.3, 0.3, 0.3, 0.4, 0.3] tokens: 1240 cached: 0
+question first [10.9, 10.3, 10.6, 9.7, 10.0, 10.1, 10.5, 10.1] tokens: 1240 cached: 0

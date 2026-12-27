@@ -1,0 +1,4 @@
+openai==3.76.1
+redis==8.2.1
+tzdata
+pytest==9.2.0

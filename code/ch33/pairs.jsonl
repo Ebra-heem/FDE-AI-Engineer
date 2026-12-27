@@ -1,0 +1,16 @@
+{"same": true, "a": "Do you deliver on Friday?", "b": "Is there delivery on Fridays?"}
+{"same": true, "a": "ভাঙা পার্সেলের অভিযোগ কোথায় করব?", "b": "পার্সেল ভেঙে গেছে, কাকে জানাব?"}
+{"same": true, "a": "How much is insurance?", "b": "parcel insurance koto?"}
+{"same": true, "a": "Dhaka theke Khulna delivery charge koto?", "b": "ঢাকা থেকে খুলনা ডেলিভারি চার্জ কত?"}
+{"same": true, "a": "হটলাইন নম্বরটা দিন", "b": "What is your phone number?"}
+{"same": true, "a": "COD-এর টাকা কত দিনে পাই?", "b": "When do I get my COD money?"}
+{"same": true, "a": "What is the highest weight for one parcel?", "b": "How heavy can a parcel be?"}
+{"same": true, "a": "pickup er jonno koto agey bolte hoy?", "b": "Pickup-এর জন্য কত আগে বলতে হয়?"}
+{"same": false, "a": "What is the charge for a 2 kg parcel to Khulna?", "b": "What is the charge for a 12 kg parcel to Khulna?"}
+{"same": false, "a": "Dhaka theke Khulna delivery charge koto?", "b": "Khulna theke Dhaka delivery charge koto?"}
+{"same": false, "a": "ভেতরে কাচের জিনিস থাকলে পাঠানো যাবে?", "b": "ভেতরে কাচের জিনিস না থাকলে পাঠানো যাবে?"}
+{"same": false, "a": "How much is the delivery charge?", "b": "How much is the return charge?"}
+{"same": false, "a": "Is there pickup on Friday?", "b": "Is there delivery on Friday?"}
+{"same": false, "a": "My parcel is insured and lost. How much do I get?", "b": "My parcel is not insured and lost. How much do I get?"}
+{"same": false, "a": "ঢাকার ভেতরে ডেলিভারি কত দিনে?", "b": "ঢাকার বাইরে ডেলিভারি কত দিনে?"}
+{"same": false, "a": "Can I cancel before pickup?", "b": "Can I cancel after pickup?"}

@@ -1,0 +1,4 @@
+check, then add         320,000 of 100,000  (320%)
+budget:{2026-12-27}:all 80%: used 96000 of 100000 micro-dollars
+budget:{2026-12-27}:all full: used 96000 of 100000 micro-dollars
+reserve, then settle     64,000 of 100,000  (64%)
