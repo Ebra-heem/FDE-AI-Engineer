@@ -1,0 +1,7 @@
+                                   first  total  seconds
+good, no streaming                     -    1.8  ok
+good, streaming                      0.4    1.8  ok
+dead, timeout=2                        -    7.4  openai.APITimeoutError
+dead, timeout=2, no retries            -    2.0  openai.APITimeoutError
+drips, streaming, timeout=2          1.5   43.5  ok
+stalls, streaming, timeout=2         0.4    2.6  openai.APITimeoutError

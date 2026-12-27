@@ -1,0 +1,6 @@
+  word  sentence    all  letters  question
+   2.9       5.3    9.2      137  Do you deliver on Friday?
+   0.3       3.5    7.6      177  What happens if the receiver refuses the parcel?
+   0.4       4.0   45.1      642  ৩ কেজির একটা parcel Khulna পাঠাতে কত লাগবে?
+   0.4       7.5  208.1     3692  Explain step by step how I open a merchant account and send my first COD parcel.
+   0.4       2.3   66.7     1055  bhanga parcel peyechi, ekhon ki korbo?

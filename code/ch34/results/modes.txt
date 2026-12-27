@@ -1,0 +1,16 @@
+main     first  total  words
+good       0.5    1.9     28  complete
+model=thinks failed=TimeoutError first=None
+thinks     3.4    4.8     28  complete
+model=dead failed=TimeoutError first=None
+dead       3.4    4.8     28  complete
+model=down failed=InternalServerError first=None
+down       0.4    1.8     28  complete
+model=stalls failed=TimeoutError first=0.40371903000050224
+stalls     0.4    2.6      5  the answer broke off
+model=drips failed=TimeoutError first=1.504976214000635
+drips      1.5   20.0     13  the answer broke off
+model=dead failed=TimeoutError first=None
+model=dead failed=TimeoutError first=None
+model=dead failed=TimeoutError first=None
+first word, one visitor after another: [3.4, 3.4, 3.4, 0.4, 0.4, 0.4]

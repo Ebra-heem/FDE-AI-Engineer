@@ -23,7 +23,7 @@ IMPORTS = {  # the chapters whose code this chapter uses, as in its "export PYTH
     "ch20": "ch06", "ch21": "ch06", "ch24": "ch14", "ch25": "ch06", "ch26": "ch06 ch25",
     "ch27": "ch25", "ch28": "ch06 ch25 ch26", "ch29": "ch25 ch17 ch16 ch13 ch06",
 }
-DATABASE = {"ch10", "ch12", "ch14", "ch19", "ch24", "ch33"}  # they share PostgreSQL or Redis: one at a time
+DATABASE = {"ch10", "ch12", "ch14", "ch19", "ch24", "ch33", "ch34"}  # they share PostgreSQL or Redis: one at a time
 
 LARGE = {"ch30": ["torch", "transformers"]}  # too big for requirements-test.txt
 
