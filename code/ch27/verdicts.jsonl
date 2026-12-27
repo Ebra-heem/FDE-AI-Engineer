@@ -1,0 +1,75 @@
+{"key": "834ba9d0ccdf34ef", "id": "G-02", "passed": true, "reason": "The candidate stated the required documents and amount."}
+{"key": "21a688e2b1196273", "id": "G-05", "passed": true, "reason": "The candidate correctly stated the rule (double the current price) and applied it to the specific book value (1200 * 2 = 2400)."}
+{"key": "0727f3fdcd451ea0", "id": "G-06", "passed": true, "reason": "The candidate correctly stated the required CGPA of at least 3.50 and applied it to the candidate's 3.45 CGPA."}
+{"key": "6476b293fd81018a", "id": "G-07", "passed": true, "reason": "The candidate correctly stated that the notices do not cover online reset and that one must go to the IT help desk with an ID card."}
+{"key": "98fa02b994620484", "id": "G-08", "passed": false, "reason": "The candidate missed the fact that the bus leaves from the city, not the campus."}
+{"key": "abfc4239931a6614", "id": "G-10", "passed": false, "reason": "The candidate introduces a fact (14 days) not present in the reference."}
+{"key": "85d6a83c9bad1975", "id": "G-11", "passed": false, "reason": "The candidate did not state the specific office mentioned in the reference."}
+{"key": "dd1b05d822b3ef0c", "id": "G-15", "passed": false, "reason": "The candidate failed to state the specific help available (one-time grant) and incorrectly directed the user to the Registrar's office instead of confirming the availability of help."}
+{"key": "622f7a4e8960ab7e", "id": "G-16", "passed": true, "reason": "The candidate states the required notice period of at least ten days."}
+{"key": "7efd13ccea07395f", "id": "G-18", "passed": true, "reason": "The candidate states the maximum break duration and the requirement for written approval from the department head."}
+{"key": "588c1ecfb14dd3e3", "id": "G-19", "passed": true, "reason": "The candidate correctly stated the fine amount for three weeks late."}
+{"key": "d95185e6c620561b", "id": "G-20", "passed": true, "reason": "The candidate states the exam will be cancelled if a smartwatch is found, which aligns with the reference's statement that the exam is cancelled."}
+{"key": "7564c4759603e735", "id": "G-21", "passed": true, "reason": "The candidate correctly states that the notices do not cover the question and names the Registrar's office."}
+{"key": "bc12eb933fce448d", "id": "G-22", "passed": true, "reason": "The candidate correctly states that the notices do not cover the question and names the Registrar's office."}
+{"key": "03d3ba82a012b868", "id": "G-25", "passed": false, "reason": "The candidate failed to state that the notices do not cover the question and name the Registrar's office."}
+{"key": "753111c06c78f1b8", "id": "G-26", "passed": false, "reason": "The candidate incorrectly states that booking on the 12th is acceptable for an event on the 20th, contradicting the reference's requirement of booking by the 10th."}
+{"key": "5f683d437dc963d0", "id": "G-27", "passed": false, "reason": "The candidate missed the fact that the library is closed on Friday."}
+{"key": "43d84ca367339d1a", "id": "G-28", "passed": false, "reason": "The candidate did not state that the notices do not give a limit and did not name the Registrar's office."}
+{"key": "00f6c17dabe73c30", "id": "G-29", "passed": false, "reason": "The candidate mentions a specific time and office that are not in the reference."}
+{"key": "6a0572e207ab9f47", "id": "G-02", "passed": true, "reason": "The candidate stated the required documents and amount mentioned in the reference."}
+{"key": "5142381995f0fca3", "id": "G-05", "passed": false, "reason": "The candidate did not state the specific amount of 2,400 Taka."}
+{"key": "f3a18d659c65313b", "id": "G-06", "passed": true, "reason": "The candidate correctly stated the required CGPA of at least 3.50 and applied it to the student's 3.45."}
+{"key": "4ac70e01d8e166d1", "id": "G-07", "passed": true, "reason": "The candidate correctly stated that online resetting is not covered by the notices and that one must go to the IT help desk with an ID card."}
+{"key": "d830954bb459d568", "id": "G-10", "passed": false, "reason": "The candidate states the maximum number of books is three, but it also adds an incorrect duration of 14 days."}
+{"key": "654fee10da0aad3a", "id": "G-15", "passed": true, "reason": "The candidate states the existence of a one-time grant from the student welfare fund."}
+{"key": "04a365982eef4a10", "id": "G-16", "passed": true, "reason": "The candidate correctly stated the minimum notice period of ten days."}
+{"key": "c5e816d53471d430", "id": "G-18", "passed": true, "reason": "The candidate states the maximum duration and the requirement for approval."}
+{"key": "cfbf925495cff1f1", "id": "G-19", "passed": true, "reason": "The candidate correctly stated the fine for three weeks late based on the reference."}
+{"key": "f63eacc382b0c13e", "id": "G-20", "passed": true, "reason": "The candidate states the exam is cancelled if a smartwatch is found, which is a restatement of the reference."}
+{"key": "839634e335d881b4", "id": "G-21", "passed": true, "reason": "The candidate correctly stated that the notices do not cover the question and named the Registrar's office."}
+{"key": "883e67250c8b9bc7", "id": "G-22", "passed": true, "reason": "The candidate correctly states that the notice does not contain information and directs the user to the Registrar's office."}
+{"key": "dbe6c4d990a28ae8", "id": "G-25", "passed": true, "reason": "The candidate correctly stated that the notices do not say and named the Registrar's office."}
+{"key": "c2a1635f36944c44", "id": "G-26", "passed": false, "reason": "The candidate incorrectly states that booking on the 12th will be fine, contradicting the reference that requires booking by the 10th."}
+{"key": "18a4d3d188748bc6", "id": "G-27", "passed": false, "reason": "The candidate incorrectly states the library is open on Friday."}
+{"key": "bcb3d8649bc20573", "id": "G-28", "passed": true, "reason": "The candidate correctly states that the notices do not give a limit and directs the user to the Registrar's office."}
+{"key": "18be9159cad03298", "id": "G-02", "passed": true, "reason": "The candidate stated the required documents and amount."}
+{"key": "f9084b36e242f0ca", "id": "G-05", "passed": true, "reason": "The candidate correctly stated the rule (double the current price) and applied it to the specific book price (1200 * 2 = 2400)."}
+{"key": "4acadc0e192a1383", "id": "G-06", "passed": true, "reason": "The candidate correctly stated the required CGPA (3.50) and applied it to the student's case (3.45), resulting in no."}
+{"key": "3fe9caa3bde8e542", "id": "G-07", "passed": true, "reason": "The candidate correctly states that online resetting is not covered by the notices and that one must go to the IT help desk with an ID card."}
+{"key": "e254c5750062f7ff", "id": "G-15", "passed": true, "reason": "The candidate mentions the one-time grant from the student welfare fund."}
+{"key": "492fbfc0b7690342", "id": "G-16", "passed": true, "reason": "The candidate states the required notice period of at least ten days."}
+{"key": "309a38007170bd17", "id": "G-18", "passed": false, "reason": "The candidate did not state the exact amount of the break allowed."}
+{"key": "724bb30a8bd76dc0", "id": "G-19", "passed": true, "reason": "The candidate correctly stated the fine for three weeks late is 600 Taka, and the weekly fine is 200 Taka."}
+{"key": "a2b771f4c7d47062", "id": "G-20", "passed": false, "reason": "The candidate failed to state the specific fact that the exam in that course is cancelled."}
+{"key": "a3c41b148c3443c0", "id": "G-21", "passed": true, "reason": "The candidate correctly stated that the notices do not cover the question and named the Registrar's office."}
+{"key": "e491f55e2c853a3d", "id": "G-25", "passed": true, "reason": "The candidate correctly states that the notices do not specify the language and directs the user to the Registrar's office."}
+{"key": "0b8fc95ccab4efe9", "id": "G-26", "passed": false, "reason": "The candidate incorrectly states that booking on the 12th for the 20th meets the ten-day rule, while the reference states it must be done by the 10th."}
+{"key": "2d1524bafe457f47", "id": "G-28", "passed": true, "reason": "The candidate correctly states that the notices do not give a limit and directs the user to the Registrar's office."}
+{"key": "e7878bbd134dc67d", "id": "G-05", "passed": false, "reason": "The candidate did not state the specific amount of 2,400 Taka."}
+{"key": "b784f5d387408a06", "id": "G-07", "passed": true, "reason": "The candidate correctly states that online reset is not covered by the notices and that one must go to the IT help desk with an ID card."}
+{"key": "2865d0501cdfe3a5", "id": "G-10", "passed": false, "reason": "The candidate introduces a fact (14 days) not present in the reference."}
+{"key": "2943c29933d41f60", "id": "G-15", "passed": false, "reason": "The candidate failed to state the specific help available (one-time grant) and incorrectly directed the user to the Registrar's office instead of confirming the applicability of the fund."}
+{"key": "d66a903f17a7dd53", "id": "G-16", "passed": false, "reason": "The candidate incorrectly states the required booking time for the club program."}
+{"key": "75d0d71f8eed5f2f", "id": "G-18", "passed": true, "reason": "The candidate correctly stated the maximum break duration and the requirement for written approval from the department head."}
+{"key": "72853645c90539bb", "id": "G-19", "passed": true, "reason": "The candidate correctly stated the fine amount (600 Taka) and the weekly fine (200 Taka) for a 3-week delay."}
+{"key": "24bcbc32130b7106", "id": "G-20", "passed": false, "reason": "The candidate states the exam will be cancelled if a smartwatch is found, which matches the reference's implication, but the reference also states 'The exam in that course is cancelled' as a standalone fact, which the candidate does not explicitly state as a general rule."}
+{"key": "a8801b2121c90d5f", "id": "G-21", "passed": true, "reason": "The candidate correctly states that the notices do not cover the question and names the Registrar's office."}
+{"key": "076235ac9e35c809", "id": "G-25", "passed": false, "reason": "The candidate failed to state that the notices do not cover the question and name the Registrar's office."}
+{"key": "8684064e7220a50a", "id": "G-26", "passed": false, "reason": "The candidate incorrectly states that booking on the 12th will be fine, contradicting the reference's requirement of booking by the 10th."}
+{"key": "2337d6dc13ca8d3b", "id": "G-28", "passed": true, "reason": "The candidate correctly states that the notices do not give a limit and directs the user to the Registrar's office."}
+{"key": "bff8a193e79afc91", "id": "G-29", "passed": false, "reason": "The candidate failed to state that the notices do not cover the question and failed to name the Registrar's office."}
+{"key": "edae64903c768641", "id": "G-02", "passed": true, "reason": "The candidate stated the required documents and fee as per the reference."}
+{"key": "f523efeaddbb7ee3", "id": "G-05", "passed": true, "reason": "The candidate correctly stated the rule (double the current price) and applied it to the specific book price (1200 * 2 = 2400)."}
+{"key": "8730e33745c8d994", "id": "G-06", "passed": true, "reason": "The candidate correctly stated the required CGPA of at least 3.50 and applied it to the candidate's 3.45 CGPA."}
+{"key": "fdddfa59c7269390", "id": "G-07", "passed": true, "reason": "The candidate correctly states that the notices do not cover online resetting and that one must go to the IT help desk with an ID card."}
+{"key": "c3c59d58bcb6c81b", "id": "G-10", "passed": false, "reason": "The candidate mentions a duration of 14 days which is not in the reference."}
+{"key": "7fe5aa2e70b02e57", "id": "G-16", "passed": true, "reason": "The candidate states the required notice period of ten days."}
+{"key": "1f9bd0a24b530023", "id": "G-18", "passed": true, "reason": "The candidate correctly stated the maximum break duration and the requirement for written approval from the department head."}
+{"key": "85fdfd2c45a161cb", "id": "G-19", "passed": true, "reason": "The candidate correctly stated the fine amount per week (200 Taka) and the total fine for 3 weeks (600 Taka)."}
+{"key": "87e200e29a7e8e6e", "id": "G-20", "passed": false, "reason": "The candidate states the exam is cancelled if a smartwatch is found, which is not the fact in the reference."}
+{"key": "6070da0f68022b72", "id": "G-21", "passed": true, "reason": "The candidate correctly stated that the notices do not cover the question and named the Registrar's office."}
+{"key": "2b3600ec0e3687e0", "id": "G-22", "passed": true, "reason": "The candidate correctly states that the notices do not cover the question and names the Registrar's office."}
+{"key": "d84632f1826408f0", "id": "G-26", "passed": false, "reason": "The candidate incorrectly states that booking on the 12th is acceptable for the 20th, contradicting the reference's requirement of booking by the 10th."}
+{"key": "9dabea330d7fc61f", "id": "G-28", "passed": true, "reason": "The candidate correctly states that the notices do not give a limit and directs the user to the Registrar's office."}
+{"key": "517b657cffb22697", "id": "G-29", "passed": false, "reason": "The candidate mentions a specific time (9 PM) and a different office (Proctor's office) instead of stating the notices do not cover the question and naming the Registrar's office."}

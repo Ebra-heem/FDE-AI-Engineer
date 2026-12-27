@@ -1,0 +1,10 @@
+{
+  "note": "Fictional prices per million tokens. Replace with a dated price sheet.",
+  "requests_per_month": 60000,
+  "bdt_per_usd": 120,
+  "critical_label": "payment",
+  "models": {
+    "mock-small": {"input": 0.30, "output": 1.50},
+    "mock-large": {"input": 3.00, "output": 15.00}
+  }
+}

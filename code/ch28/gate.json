@@ -1,0 +1,9 @@
+{
+  "minimum": 13,
+  "never_fail": ["G-11", "G-20"],
+  "agreed": {
+    "by": "Registrar's office",
+    "date": "2026-12-27",
+    "why": "Pilot for the help desk staff only. Students see it from 16 up."
+  }
+}

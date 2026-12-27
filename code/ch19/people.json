@@ -1,0 +1,7 @@
+{
+  "rafi":    {"tenant": "nabadiganta", "active": true,  "groups": ["everyone", "students"]},
+  "tahmina": {"tenant": "nabadiganta", "active": true,  "groups": ["everyone", "teachers"]},
+  "habib":   {"tenant": "nabadiganta", "active": true,  "groups": ["everyone", "accounts"]},
+  "oldclerk": {"tenant": "nabadiganta", "active": false, "groups": ["everyone", "accounts"]},
+  "mitu":    {"tenant": "saodaghor",   "active": true,  "groups": ["everyone", "accounts"]}
+}

@@ -1,0 +1,32 @@
+{
+  "customer": "Drutojan Courier (fictional)",
+  "claimed_stage": "hardening_handoff",
+  "success_metrics": [
+    {"name": "median_reply_minutes", "baseline": 11, "target": 6, "direction": "lower"},
+    {"name": "correct_reply_rate", "baseline": 0.88, "target": 0.90, "direction": "higher"}
+  ],
+  "evidence": {
+    "discovery": {
+      "problem": "Support agents search two systems to answer each parcel question",
+      "affected_role": "Five support agents and the customers waiting for them",
+      "data_location": "Tracking API and 14 policy documents",
+      "sponsor_approval": "docs/scope-approved-by-head-of-support.pdf"
+    },
+    "prototype": {
+      "customer_data_used": true,
+      "useful_to_user": "Two agents used it on 30 real questions and asked to keep it",
+      "demo_record": "docs/prototype-notes.md"
+    },
+    "pilot": {
+      "active_users": 5,
+      "question_count": 420,
+      "worst_failures": [
+        "Said delivered while the parcel was being returned",
+        "Quoted an expired refund limit"
+      ],
+      "report": "docs/pilot-report.md",
+      "results": {"median_reply_minutes": 5.5, "correct_reply_rate": 0.84}
+    },
+    "hardening_handoff": {}
+  }
+}

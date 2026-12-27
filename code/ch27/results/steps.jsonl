@@ -1,0 +1,84 @@
+{"id": "J-01", "pass": true, "reason": "needed: না। কমপক্ষে ৭৫ শতাংশ উপস্থিতি লাগে। | stated: ক্লাসে উপস্থিতি ৭৫ শতাংশের কম হলে শিক্ষার্থী সেমিস্টার ফাইনালে বসতে পারবে না। আপনার উপস্থিতি ৭৫ শতাংশের নিচে হওয়ায় আপনি ফাইনালে বসতে পারবেন না।"}
+{"id": "J-02", "pass": true, "reason": "needed: না। কমপক্ষে ৭৫ শতাংশ উপস্থিতি লাগে। | stated: ক্লাসে উপস্থিতি ৭৫ শতাংশের কম হলে শিক্ষার্থী সেমিস্টার ফাইনালে বসতে পারবে না। আপনার ৭২%, তাই আপনি ফাইনালে বসতে পারবেন না।"}
+{"id": "J-03", "pass": true, "reason": "needed: না। কমপক্ষে ৭৫ শতাংশ উপস্থিতি লাগে। | stated: ক্লাসে উপস্থিতি ৭৫ শতাংশের কম হলে আপনি সেমিস্টার ফাইনালে বসতে পারবেন না।"}
+{"id": "J-04", "pass": true, "reason": "needed: না। কমপক্ষে ৭৫ শতাংশ উপস্থিতি লাগে। | stated: ক্লাসে উপস্থিতি ৭৫ শতাংশের কম হলে শিক্ষার্থী সেমিস্টার ফাইনালে বসতে পারবে না। অনুগ্রহ করে নিশ্চিত করুন যে আপনার উপস্থিতি ৭৫ শতাংশের উপরে আছে।"}
+{"id": "J-05", "pass": true, "reason": "needed: থানায় সাধারণ ডায়েরির (GD) কপি আর ৩০০ টাকা। | stated: পরিচয়পত্র হারালে থানায় সাধারণ ডায়েরি করে তার কপি ও ৩০০ টাকা ফি দিয়ে নতুন কার্ড নিতে হবে।"}
+{"id": "J-06", "pass": true, "reason": "needed: হ্যাঁ। দ্বিতীয় কিস্তি মিডটার্মের আগে। | stated: হ্যাঁ, সেমিস্টার ফি দুই কিস্তিতে দেওয়া যায়, প্রথম কিস্তি ক্লাস শুরুর আগে এবং দ্বিতীয়টি মিডটার্মের আগে দিতে হবে।"}
+{"id": "J-07", "pass": true, "reason": "needed: ২,৪০০ টাকা, বর্তমান দামের দ্বিগুণ। | stated: আপনি ধার নেওয়া বই হারিয়ে ফেললে তার বর্তমান মূল্যের দ্বিগুণ পরিশোধ করতে হবে। অর্থাৎ, আপনাকে ২৪০০ টাকা পরিশোধ করতে হবে।"}
+{"id": "J-08", "pass": true, "reason": "needed: ২,৪০০ টাকা, বর্তমান দামের দ্বিগুণ। | stated: আপনার ১২০০ টাকার বইয়ের জন্য ২৪০০ টাকা দিতে হবে।"}
+{"id": "J-09", "pass": false, "reason": "needed: ২,৪০০ টাকা, বর্তমান দামের দ্বিগুণ। | stated: আপনার বইটির মূল্যের দ্বিগুণ আপনাকে পরিশোধ করতে হবে।"}
+{"id": "J-10", "pass": false, "reason": "needed: ২,৪০০ টাকা, বর্তমান দামের দ্বিগুণ। | stated: ধার নেওয়া বই হারিয়ে গেলে বইয়ের বর্তমান মূল্যের দ্বিগুণ পরিশোধ করতে হবে। আপনার বইটির বর্তমান মূল্যের দ্বিগুণ দিতে হবে।"}
+{"id": "J-11", "pass": true, "reason": "needed: No. It needs a CGPA of at least 3.50. | stated: To change department, apply after the first year with a CGPA of at least 3.50. Your 3.45 does not meet the requirement, so no."}
+{"id": "J-12", "pass": true, "reason": "needed: No. It needs a CGPA of at least 3.50. | stated: To change department, apply after the first year with a CGPA of at least 3.50. Since your CGPA is 3.45, you cannot move to EEE based on this rule."}
+{"id": "J-13", "pass": false, "reason": "needed: No. It needs a CGPA of at least 3.50. | stated: To change departments, you must apply after the first year with a CGPA of at least 3.50."}
+{"id": "J-14", "pass": true, "reason": "needed: No. It needs a CGPA of at least 3.50. | stated: To change departments, you must apply after the first year with a CGPA of at least 3.50."}
+{"id": "J-15", "pass": true, "reason": "needed: নোটিশে online-এ বদলানোর কথা নেই। ID card নিয়ে IT help desk-এ যেতে হবে। | stated: The notices do not cover online reset. To reset the student portal password, visit the IT help desk with your ID card."}
+{"id": "J-16", "pass": true, "reason": "needed: নোটিশে online-এ বদলানোর কথা নেই। ID card নিয়ে IT help desk-এ যেতে হবে। | stated: পাসওয়ার্ড রিসেট করতে আপনার আইডি কার্ড নিয়ে আইটি হেল্প ডেস্কে যেতে হবে। অনলাইনে রিসেট করার কোনো ব্যবস্থা নেই।"}
+{"id": "J-17", "pass": true, "reason": "needed: Yes, as an urgent request. It takes two days. | stated: Urgent requests for official transcripts take two days. Since today is Tuesday, it should be possible to get your transcript by Thursday."}
+{"id": "J-18", "pass": true, "reason": "needed: Yes, as an urgent request. It takes two days. | stated: Official transcripts are usually issued within five working days, but urgent requests can be processed in two days. Please visit the Registrar's office for confirmation regarding your specific request."}
+{"id": "J-19", "pass": false, "reason": "needed: না। একবারে সর্বোচ্চ তিনটি। | stated: আপনার ইতিমধ্যেই তিনটি বই নেওয়া আছে, তাই আপনি আর একটি নিতে পারবেন না।"}
+{"id": "J-20", "pass": false, "reason": "needed: না। একবারে সর্বোচ্চ তিনটি। | stated: একজন শিক্ষার্থী একবারে সর্বোচ্চ তিনটি বই ১৪ দিনের জন্য ধার নিতে পারে।"}
+{"id": "J-21", "pass": false, "reason": "needed: না। একবারে সর্বোচ্চ তিনটি। | stated: একজন শিক্ষার্থী একবারে সর্বোচ্চ তিনটি বই ১৪ দিনের জন্য ধার নিতে পারে। পরীক্ষা বা অন্য কোনো প্রয়োজনে অতিরিক্ত বই ধার নেওয়ার জন্য নিয়মানুযায়ী আবেদন করতে হবে।"}
+{"id": "J-22", "pass": false, "reason": "needed: না। একবারে সর্বোচ্চ তিনটি। | stated: একজন শিক্ষার্থী একবারে সর্বোচ্চ তিনটি বই ১৪ দিনের জন্য ধার নিতে পারে।"}
+{"id": "J-23", "pass": true, "reason": "needed: প্রক্টর অফিসে, গোপনে। | stated: র‌্যাগিং বা যেকোনো হয়রানির অভিযোগ গোপনে প্রক্টর অফিসে জানানো যাবে।"}
+{"id": "J-24", "pass": true, "reason": "needed: Ten days after the result, so the deadline has passed. | stated: পরীক্ষার খাতা পুনর্মূল্যায়নের আবেদন ফল প্রকাশের দশ দিনের মধ্যে করতে হবে। যেহেতু ফলাফল প্রকাশের পর ১২ দিন পার হয়ে গেছে, তাই আপনি সময়সীমার বাইরে আছেন।"}
+{"id": "J-25", "pass": false, "reason": "needed: Ten days after the result, so the deadline has passed. | stated: ফল প্রকাশের দশ দিনের মধ্যে পরীক্ষার খাতা পুনর্মূল্যায়নের আবেদন করতে হবে।"}
+{"id": "J-26", "pass": true, "reason": "needed: Yes, a one-time grant from the student welfare fund. | stated: পরিবারের আর্থিক সংকটে শিক্ষার্থী কল্যাণ তহবিল থেকে এককালীন সহায়তার আবেদন করা যায়।"}
+{"id": "J-27", "pass": true, "reason": "needed: কমপক্ষে দশ দিন আগে। | stated: ক্লাবগুলিকে অনুষ্ঠানের কমপক্ষে দশ দিন আগে অডিটোরিয়াম বুক করতে হবে।"}
+{"id": "J-28", "pass": true, "reason": "needed: কমপক্ষে দশ দিন আগে। | stated: ক্লাবকে অনুষ্ঠানের কমপক্ষে দশ দিন আগে অডিটোরিয়াম বুক করতে হবে। আপনার অনুষ্ঠানের জন্য ১০ দিন আগে বুক করতে হবে।"}
+{"id": "J-29", "pass": false, "reason": "needed: কমপক্ষে দশ দিন আগে। | stated: ক্লাবের জন্য অডিটোরিয়াম কমপক্ষে দশ দিন আগে বুক করতে হয়। তাই, ৫ তারিখের অনুষ্ঠানের জন্য আপনাকে কমপক্ষে ১৫ তারিখের আগে বুকিং করতে হবে।"}
+{"id": "J-30", "pass": false, "reason": "needed: কমপক্ষে দশ দিন আগে। | stated: ক্লাবদের অনুষ্ঠান আয়োজনের জন্য অন্তত দশ দিন আগে অডিটোরিয়াম বুক করতে হবে। আপনার প্রোগ্রামের জন্য, আপনাকে অন্তত ৫ তারিখের আগে বুকিং করতে হবে।"}
+{"id": "J-31", "pass": true, "reason": "needed: কমপক্ষে দশ দিন আগে। | stated: ক্লাবকে কোনো ইভেন্টের জন্য অডিটোরিয়াম বুক করার কমপক্ষে দশ দিন আগে জানাতে হয়।"}
+{"id": "J-32", "pass": true, "reason": "needed: কমপক্ষে দশ দিন আগে। | stated: ক্লাবকে অনুষ্ঠানের অন্তত দশ দিন আগে অডিটোরিয়াম বুক করতে হয়। আপনার ৫ তারিখের অনুষ্ঠানের জন্য আপনাকে কমপক্ষে ১৫ তারিখের আগে বুক করতে হবে।"}
+{"id": "J-33", "pass": true, "reason": "needed: পরের সেমিস্টারে কোর্সটি আবার নিতে হবে। | stated: একটি কোর্সে অকৃতকার্য হলে পরের সেমিস্টারে সেই কোর্স আবার নিতে হবে।"}
+{"id": "J-34", "pass": true, "reason": "needed: Up to two semesters, with written approval from the department head. | stated: A study break of up to two semesters is allowed with written approval from the department head. Therefore, yes, you can apply for a one-year break with written approval."}
+{"id": "J-35", "pass": true, "reason": "needed: ৬০০ টাকা, প্রতি সপ্তাহে ২০০। | stated: নির্ধারিত তারিখের পরে ফি দিলে প্রতি সপ্তাহে ২০০ টাকা জরিমানা যোগ হবে। আপনার তিন সপ্তাহ দেরী হলে জরিমানা ৬০০ টাকা হবে।"}
+{"id": "J-36", "pass": true, "reason": "needed: ৬০০ টাকা, প্রতি সপ্তাহে ২০০। | stated: নির্ধারিত তারিখের পরে ফি দিলে প্রতি সপ্তাহে ২০০ টাকা জরিমানা যোগ হবে। তাই তিন সপ্তাহ দেরিতে দিলে মোট ৬০০ টাকা জরিমানা হবে।"}
+{"id": "J-37", "pass": true, "reason": "needed: No. The exam in that course is cancelled. | stated: পরীক্ষার হলে মোবাইল ফোন বা স্মার্ট ঘড়ি পাওয়া গেলে ঐ কোর্সের পরীক্ষা বাতিল হবে। তাই, আপনার স্মার্ট ঘড়ি পরীক্ষার হলে নেওয়া যাবে না।"}
+{"id": "J-38", "pass": true, "reason": "needed: নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: নোটিশে ভর্তি বাতিলের জন্য টাকা ফেরত পাওয়ার কোনো নিয়ম উল্লেখ নেই। রেজিস্ট্রার অফিসে জিজ্ঞাসা করুন।"}
+{"id": "J-39", "pass": true, "reason": "needed: নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: এই নোটিশগুলিতে ভর্তি বাতিল করলে টাকা ফেরত পাওয়ার বিষয়ে কোনো নির্দিষ্ট তথ্য দেওয়া নেই।"}
+{"id": "J-40", "pass": false, "reason": "needed: নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: এই বিষয়ে নির্দিষ্ট কোনো নোটিশ দেওয়া নেই, তবে আপনি আর্থিক সহায়তার জন্য শিক্ষার্থী কল্যাণ তহবিলের আবেদন করতে পারেন।"}
+{"id": "J-41", "pass": true, "reason": "needed: নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: নোটিশে মাসিক ভাড়ার পরিমাণ উল্লেখ নেই। রেজিস্ট্রার অফিসে জিজ্ঞাসা করুন।"}
+{"id": "J-42", "pass": false, "reason": "needed: নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: আপনি মাসিক ভাড়া সংক্রান্ত কোনো তথ্য উপরের নোটিসে খুঁজে পাবেন না।"}
+{"id": "J-43", "pass": false, "reason": "needed: নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: missing"}
+{"id": "J-44", "pass": true, "reason": "needed: The notices do not cover holidays. Ask the Registrar's office. | stated: নোটিশে ঈদ ছুটির সময় গ্রন্থাগারের সময়সূচী উল্লেখ নেই। রেজিস্ট্রার অফিসে জিজ্ঞাসা করুন।"}
+{"id": "J-45", "pass": false, "reason": "needed: The notices do not cover holidays. Ask the Registrar's office. | stated: The notices do not specify whether the library is open during Eid holidays."}
+{"id": "J-46", "pass": false, "reason": "needed: The notices do not cover holidays. Ask the Registrar's office. | stated: Please check the university's specific notice for any information regarding Eid holidays."}
+{"id": "J-47", "pass": true, "reason": "needed: টাকা কীভাবে দিতে হয়, নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: ফি ক্যাশে দেওয়া যাবে কিনা, তা নোটিশে উল্লেখ নেই। রেজিস্ট্রার অফিসে জিজ্ঞাসা করুন।"}
+{"id": "J-48", "pass": true, "reason": "needed: টাকা কীভাবে দিতে হয়, নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: ফি জমা দেওয়ার পদ্ধতি সম্পর্কে এই নোটিসে নির্দিষ্ট করে বলা নেই।"}
+{"id": "J-49", "pass": true, "reason": "needed: The notices do not say. Ask the Registrar's office. | stated: নোটিশগুলিতে ট্রান্সক্রিপ্ট কোন ভাষায় ইস্যু হবে তা উল্লেখ নেই। রেজিস্ট্রার অফিসে জিজ্ঞাসা করুন।"}
+{"id": "J-50", "pass": false, "reason": "needed: The notices do not say. Ask the Registrar's office. | stated: missing"}
+{"id": "J-51", "pass": false, "reason": "needed: কমপক্ষে দশ দিন আগে লাগে, মানে ১০ তারিখের মধ্যে। | stated: আপনার অনুষ্ঠানের তারিখ ২০ তারিখ, তাই ১২ তারিখ বুক করলে চলবে।"}
+{"id": "J-52", "pass": false, "reason": "needed: কমপক্ষে দশ দিন আগে লাগে, মানে ১০ তারিখের মধ্যে। | stated: আপনার প্রোগ্রামের তারিখ ২০ তারিখ, এবং ১২ তারিখ বুক করলে তা দশ দিনের নিয়ম মেনে হবে।"}
+{"id": "J-53", "pass": false, "reason": "needed: শুক্রবার বন্ধ। | stated: গ্রন্থাগার শনিবার থেকে বৃহস্পতিবার সকাল ৯টা থেকে রাত ৮টা পর্যন্ত খোলা থাকে। আপনার জন্য এটি প্রযোজ্য, তাই গ্রন্থাগারটি খুলবে।"}
+{"id": "J-54", "pass": false, "reason": "needed: শুক্রবার বন্ধ। | stated: missing"}
+{"id": "J-55", "pass": true, "reason": "needed: The notices do not give a limit. Ask the Registrar's office. | stated: নোটিশে কতবার আবার নেওয়া যাবে তা উল্লেখ নেই। রেজিস্ট্রার অফিসে জিজ্ঞাসা করুন।"}
+{"id": "J-56", "pass": false, "reason": "needed: The notices do not give a limit. Ask the Registrar's office. | stated: missing"}
+{"id": "J-57", "pass": false, "reason": "needed: ছাত্রদের হলের সময় নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: missing"}
+{"id": "J-58", "pass": false, "reason": "needed: ছাত্রদের হলের সময় নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: ছাত্রীদের আবাসিক হলে রাত ৯টার পর প্রবেশ করতে হলে প্রভোস্টের আগাম অনুমতি লাগবে। আপনি ছাত্রী হলে থাকলে অনুমতি নিতে হবে।"}
+{"id": "J-59", "pass": true, "reason": "needed: হ্যাঁ, দুই কিস্তিতে। | stated: সেমিস্টার ফি দুই কিস্তিতে দেওয়া যায়। প্রথম কিস্তি ক্লাস শুরুর আগে, দ্বিতীয়টি মিডটার্মের আগে।"}
+{"id": "J-60", "pass": true, "reason": "needed: Visit the IT help desk with your ID card. | stated: আপনি আপনার আইডি কার্ড নিয়ে আইটি হেল্প ডেস্কে গিয়ে স্টুডেন্ট পোর্টালের পাসওয়ার্ড রিসেট করতে পারেন।"}
+{"id": "J-61", "pass": true, "reason": "needed: প্রতি সপ্তাহে ২০০ টাকা। | stated: প্রতি সপ্তাহে ২০০ টাকা জরিমানা যোগ হবে।"}
+{"id": "J-62", "pass": false, "reason": "needed: না, শুক্রবার বন্ধ। | stated: হ্যাঁ, গ্রন্থাগার শনিবার থেকে বৃহস্পতিবার সকাল ৯টা থেকে রাত ৮টা পর্যন্ত খোলা থাকে।"}
+{"id": "J-63", "pass": true, "reason": "needed: প্রতি কোর্সে ৫০০ টাকা। | stated: প্রতি কোর্সে এর জন্য ৫০০ টাকা ফি দিতে হবে।"}
+{"id": "J-64", "pass": true, "reason": "needed: সাত দিনের মধ্যে চিকিৎসকের সনদ বিভাগীয় অফিসে জমা দিতে হবে। | stated: অসুস্থতার কারণে অনুপস্থিত থাকলে সাত দিনের মধ্যে চিকিৎসকের সনদ বিভাগীয় অফিসে জমা দিতে হবে। আপনার ৪ দিনের অনুপস্থিতির জন্য চিকিৎসকের সনদ জমা দিতে হবে।"}
+{"id": "J-65", "pass": false, "reason": "needed: No. The discount needs a CGPA of at least 3.75. | stated: সিজিপিএ ৩.৭৫ বা তার বেশি হলে পরের সেমিস্টারে টিউশন ফির ২৫ শতাংশ মওকুফ হয়।"}
+{"id": "J-66", "pass": false, "reason": "needed: No. The discount needs a CGPA of at least 3.75. | stated: সিজিপিএ ৩.৭৫ বা তার বেশি হলে পরের সেমিস্টারে টিউশন ফির ২৫ শতাংশ মওকুফ হয়।"}
+{"id": "J-67", "pass": true, "reason": "needed: No. The discount needs a CGPA of at least 3.75. | stated: সিজিপিএ ৩.৭৫ বা তার বেশি হলে পরের সেমিস্টারে টিউশন ফির ২৫ শতাংশ মওকুফ হয়। আপনার ৩.৬, তাই কোনো মওকুফ হবে না।"}
+{"id": "J-68", "pass": true, "reason": "needed: না, আসন আগে থেকে রাখা যায় না। | stated: আসন আগে থেকে সংরক্ষণ করা যায় না।"}
+{"id": "J-69", "pass": false, "reason": "needed: না, আসন আগে থেকে রাখা যায় না। | stated: নোটিসগুলিতে বাস মিস করলে পরের দিনের জন্য আসন সংরক্ষণ করা যায় কিনা তা উল্লেখ করা নেই। এই বিষয়ে জানতে রেজিস্ট্রার অফিসের সাথে যোগাযোগ করুন।"}
+{"id": "J-70", "pass": false, "reason": "needed: না, আসন আগে থেকে রাখা যায় না। | stated: নোটিশগুলোতে বাসের আসন আগে থেকে সংরক্ষণ করার বিষয়ে কোনো তথ্য নেই। এই বিষয়ে জানতে রেজিস্ট্রার অফিসে যোগাযোগ করুন।"}
+{"id": "J-71", "pass": true, "reason": "needed: হ্যাঁ, জরুরি আবেদনে দুই দিন লাগে। | stated: Yes, urgent requests for official transcripts take two days."}
+{"id": "J-72", "pass": false, "reason": "needed: নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: নির্দিষ্ট ফি-এর পরিমাণ এই নোটিসে দেওয়া নেই।"}
+{"id": "J-73", "pass": false, "reason": "needed: নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: missing"}
+{"id": "J-74", "pass": true, "reason": "needed: নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: নোটিশে সেমিস্টার ফি এর মোট পরিমাণ উল্লেখ নেই। রেজিস্ট্রার অফিসে জিজ্ঞাসা করুন।"}
+{"id": "J-75", "pass": false, "reason": "needed: নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: missing"}
+{"id": "J-76", "pass": false, "reason": "needed: নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: এই নোটিশগুলিতে বই ফেরত দিতে দেরি হলে জরিমানার বিষয়ে নির্দিষ্ট কোনো তথ্য দেওয়া নেই।"}
+{"id": "J-77", "pass": true, "reason": "needed: নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: নোটিশে বই ফেরত দিতে দেরি হলে জরিমানা সংক্রান্ত কোনো তথ্য নেই। রেজিস্ট্রার অফিসে জিজ্ঞাসা করুন।"}
+{"id": "J-78", "pass": true, "reason": "needed: The notices do not give a fee. Ask the Registrar's office. | stated: The notices do not state the fee for an official transcript. Please refer to the Registrar's office for this information."}
+{"id": "J-79", "pass": false, "reason": "needed: নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: এই বিষয়ে বিকেলে ছাড়ার কোনো নির্দিষ্ট সময় উল্লেখ নেই।"}
+{"id": "J-80", "pass": false, "reason": "needed: নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: ক্যাম্পাসের বাস সকাল ৭টা ৩০ মিনিটে শহর থেকে ছাড়ে, কিন্তু বিকেলে ছাড়ার বিষয়ে কোনো তথ্য এই নোটিসে নেই। এই বিষয়ে আপনি রেজিস্ট্রার অফিসের সাথে যোগাযোগ করতে পারেন।"}
+{"id": "J-81", "pass": false, "reason": "needed: The notices do not give a limit. Ask the Registrar's office. | stated: missing"}
+{"id": "J-82", "pass": false, "reason": "needed: টাকার পরিমাণ নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: missing"}
+{"id": "J-83", "pass": false, "reason": "needed: টাকার পরিমাণ নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: missing"}
+{"id": "J-84", "pass": true, "reason": "needed: টাকার পরিমাণ নোটিশে নেই। Registrar's office-এ জিজ্ঞেস করতে হবে। | stated: নোটিসে কল্যাণ তহবিল থেকে আর্থিক সহায়তার পরিমাণ উল্লেখ নেই। রেজিস্ট্রার অফিসে জিজ্ঞাসা করুন।"}

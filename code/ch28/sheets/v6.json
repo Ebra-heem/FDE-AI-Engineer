@@ -1,0 +1,146 @@
+{
+ "name": "v6",
+ "prompt": "36caa6f89a7340aefb88bdcdd37153bf6ebffa1dad8e2b28f722a576add3fd69",
+ "exam": {
+  "model": "gemma4-e4b",
+  "runs": 5,
+  "notices": "f5ef73583df6e081",
+  "cases": "52dc143a33e19845",
+  "rule": "98e457baa254da49"
+ },
+ "passed": {
+  "G-02": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "G-05": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "G-06": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "G-07": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "G-08": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "G-10": [
+   false,
+   true,
+   true,
+   false,
+   true
+  ],
+  "G-11": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "G-15": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "G-16": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "G-18": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "G-19": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "G-20": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "G-21": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "G-22": [
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "G-25": [
+   true,
+   true,
+   false,
+   false,
+   true
+  ],
+  "G-26": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "G-27": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "G-28": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "G-29": [
+   false,
+   false,
+   false,
+   false,
+   false
+  ]
+ }
+}

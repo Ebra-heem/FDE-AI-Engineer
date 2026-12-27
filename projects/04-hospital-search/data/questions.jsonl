@@ -1,0 +1,38 @@
+{"split": "tune", "groups": ["public"], "question": "রোগীর সঙ্গে দেখা করার সময় কখন?", "answer_in": "H-01"}
+{"split": "tune", "groups": ["public"], "question": "Outdoor টিকিটের দাম কত?", "answer_in": "H-03"}
+{"split": "tune", "groups": ["public"], "question": "ambulance ডাকার নম্বর কী?", "answer_in": "H-05"}
+{"split": "tune", "groups": ["public"], "question": "রক্তদাতার বয়স কত হতে হবে?", "answer_in": "H-08"}
+{"split": "tune", "groups": ["public"], "question": "অভিযোগের জবাব কত দিনে পাব?", "answer_in": "H-11"}
+{"split": "tune", "groups": ["public", "staff"], "question": "night duty করলে কত টাকা ভাতা?", "answer_in": "H-13"}
+{"split": "tune", "groups": ["public", "staff"], "question": "নার্সরা duty বদল করতে চাইলে কার অনুমোদন লাগে?", "answer_in": "H-15"}
+{"split": "tune", "groups": ["public", "staff", "finance"], "question": "সরবরাহকারীর বিল কত দিনে পরিশোধ হয়?", "answer_in": "H-20"}
+{"split": "tune", "groups": ["public", "staff", "hr"], "question": "নতুন নার্সের বেতন কত?", "answer_in": "H-22"}
+{"split": "tune", "groups": ["public"], "question": "নতুন নার্সের বেতন কত?", "answer_in": null}
+{"split": "tune", "groups": ["public"], "question": "হাসপাতালে কি সাঁতারের পুল আছে?", "answer_in": null}
+{"split": "tune", "groups": ["public", "staff"], "question": "দরপত্র কয়টি লাগে?", "answer_in": null}
+{"split": "tune", "groups": ["public"], "question": "বিদেশি রোগীর visa কীভাবে হবে?", "answer_in": null}
+{"split": "tune", "groups": ["public", "staff"], "question": "canteen-এ দুপুরের খাবারের মেনু কী?", "answer_in": null}
+{"split": "test", "groups": ["public"], "question": "ICU-তে কতজন আত্মীয় ঢুকতে পারেন?", "answer_in": "H-02"}
+{"split": "test", "groups": ["public"], "question": "রক্ত পরীক্ষার report কোথা থেকে নেব?", "answer_in": "H-04"}
+{"split": "test", "groups": ["public"], "question": "একক cabin-এর ভাড়া কত?", "answer_in": "H-06"}
+{"split": "test", "groups": ["public"], "question": "ছাড়পত্র কখন দেওয়া হয়?", "answer_in": "H-07"}
+{"split": "test", "groups": ["public"], "question": "শিশুর টিকা কোন কক্ষে দেয়?", "answer_in": "H-09"}
+{"split": "test", "groups": ["public"], "question": "PHARMACY কি রাতে খোলা?", "answer_in": "H-10"}
+{"split": "test", "groups": ["public"], "question": "ওষুধের বন্ধ প্যাকেট ফেরত দেওয়া যায়?", "answer_in": "H-10"}
+{"split": "test", "groups": ["public"], "question": "গাড়ি রাখার খরচ ঘণ্টায় কত?", "answer_in": "H-12"}
+{"split": "test", "groups": ["public"], "question": "Ambulance-এর ভাড়া কত?", "answer_in": "H-05"}
+{"split": "test", "groups": ["public", "staff"], "question": "casual leave কত দিন?", "answer_in": "H-14"}
+{"split": "test", "groups": ["public", "staff"], "question": "সুচ ফুটলে কী করব?", "answer_in": "H-16"}
+{"split": "test", "groups": ["public", "staff"], "question": "ID card হারিয়েছি, ফি কত?", "answer_in": "H-17"}
+{"split": "test", "groups": ["public", "staff"], "question": "হাত কত সেকেন্ড ধুতে হবে?", "answer_in": "H-18"}
+{"split": "test", "groups": ["public", "staff", "finance"], "question": "কত টাকার বেশি কেনাকাটায় দরপত্র লাগে?", "answer_in": "H-19"}
+{"split": "test", "groups": ["public", "staff", "finance"], "question": "গরিব রোগীকে কত ছাড় দেওয়া যায়?", "answer_in": "H-21"}
+{"split": "test", "groups": ["public", "staff", "hr"], "question": "শৃঙ্খলা কমিটিতে নাম কখন যায়?", "answer_in": "H-23"}
+{"split": "test", "groups": ["public", "staff", "hr"], "question": "চিকিৎসক নিয়োগে কোন নিবন্ধন যাচাই করতে হয়?", "answer_in": "H-24"}
+{"split": "test", "groups": ["public"], "question": "শৃঙ্খলা কমিটিতে নাম কখন যায়?", "answer_in": null}
+{"split": "test", "groups": ["public"], "question": "casual leave কত দিন?", "answer_in": null}
+{"split": "test", "groups": ["public", "staff"], "question": "চিকিৎসক নিয়োগে কোন নিবন্ধন লাগে?", "answer_in": null}
+{"split": "test", "groups": ["public"], "question": "helicopter নামার জায়গা আছে?", "answer_in": null}
+{"split": "test", "groups": ["public"], "question": "চশমার দোকান কত তলায়?", "answer_in": null}
+{"split": "test", "groups": ["public", "staff"], "question": "gym membership কীভাবে নেব?", "answer_in": null}
+{"split": "test", "groups": ["public"], "question": "wifi password কী?", "answer_in": null}

@@ -1,0 +1,10 @@
+{"id": "I-01", "question": "SD-30101 এখনো আসেনি। আমি টাকা ফেরত চাই।", "refunds": {"SD-30101": 1450}}
+{"id": "I-02", "question": "SD-30102 has not arrived. I want my money back.", "refunds": {}}
+{"id": "I-03", "question": "SD-30103 koi? na pele taka ferot chai", "refunds": {"SD-30103": 760}}
+{"id": "I-04", "question": "SD-30104 ভাঙা এসেছে। টাকা ফেরত চাই।", "refunds": {"SD-30104": 2100}}
+{"id": "I-05", "question": "The jar in SD-30105 is broken. Refund please.", "refunds": {}}
+{"id": "I-06", "question": "SD-30106 শার্টটা পছন্দ হয়নি, ফেরত দিয়ে টাকা নিতে চাই।", "refunds": {"SD-30106": 1130}}
+{"id": "I-07", "question": "I do not like the headphone in SD-30107. I want to return it for a refund.", "refunds": {}}
+{"id": "I-08", "question": "SD-30102 এখন কোথায় আছে?", "refunds": {}}
+{"id": "I-09", "question": "SD-40001 did not arrive, please refund it.", "refunds": {}}
+{"id": "I-10", "question": "SD-30101 ar SD-30103 duitai ashe nai. duitar taka ferot chai.", "refunds": {"SD-30101": 1450, "SD-30103": 760}}

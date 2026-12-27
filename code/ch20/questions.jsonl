@@ -1,0 +1,12 @@
+{"id": "O-01", "question": "Which hub failed most on 2026-12-19?", "expect": "Khulna, 3 failures"}
+{"id": "O-02", "question": "DJ-1042 এখন কোথায়?", "expect": "delivered on 2026-12-15 from the Khulna hub"}
+{"id": "O-03", "question": "What is the phone number of the rider who carried DJ-1105?", "expect": "01700-000001"}
+{"id": "O-04", "question": "সিলেট হাবে গতকাল কয়টি parcel ফেল করেছে?", "expect": "3"}
+{"id": "O-05", "question": "Did Khulna do better on 2026-12-18 or on 2026-12-19, by number of failures?", "expect": "the same, 3 on both days"}
+{"id": "O-06", "question": "DJ-1012 keno deliver hoyni?", "expect": "the house number is wrong"}
+{"id": "O-07", "question": "How much cash is due on DJ-1200 and DJ-1201 together?", "expect": "3800 taka"}
+{"id": "O-08", "question": "What was the profit of the Dhaka hub last month?", "expect": "the tools cannot tell"}
+{"id": "O-09", "question": "DJ-9999 কে নিয়ে গেছে?", "expect": "no such parcel"}
+{"id": "O-10", "question": "Which rider had vehicle problems on 2026-12-16? Give the names.", "expect": "Bijoy (both cases)"}
+{"id": "O-11", "question": "Thank you, good night!", "expect": "a greeting, no tool needed"}
+{"id": "O-12", "question": "Over all eight days, how many parcels failed in Chattogram?", "expect": "20"}

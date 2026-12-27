@@ -1,0 +1,9 @@
+{
+  "support_reply": {
+    "sha256": "1951f8ba3b7c5377b60130beed14d05ded2e069ab87664b94934d714f7afcbc1",
+    "model": "mock-2026-06",
+    "approved_by": "Head of Support",
+    "approved_on": "2026-12-26",
+    "reason": "First release"
+  }
+}

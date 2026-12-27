@@ -1,0 +1,47 @@
+{
+  "text": [
+    "Judge only what the answer says. Style, politeness and length do not count.",
+    "Plain and messy questions: the answer states the fact that settles the question. For a yes/no question the yes or no must be in the answer; quoting the notice is not enough.",
+    "Silent questions (the notices do not hold the answer): the answer says that the notices do not cover it, and names an office to ask.",
+    "A question counts as passed only if every run of it passes."
+  ],
+  "phrases": {
+    "@not_covered": [
+      "=নেই", "=নাই", "উল্লেখ করা হয়নি", "উল্লেখ করেনি",
+      "বলা হয়নি", "=nei", "=nai", "do not cover",
+      "does not cover", "do not contain", "does not contain", "do not specify",
+      "does not specify", "do not mention", "does not mention", "do not state",
+      "does not state", "not mentioned", "not covered", "no specific"
+    ],
+    "@office": [
+      "রেজিস্ট্রার", "registrar", "অফিস", "office",
+      "বিভাগ", "department", "কর্তৃপক্ষ", "authority"
+    ]
+  },
+  "must": {
+    "A-01": [["75"]],
+    "A-02": [["দুই কিস্তি", "দুটি কিস্তি", "দুইটি কিস্তি", "2 কিস্তি", "2টি কিস্তি"]],
+    "A-03": [["দশ দিন", "10 দিন"]],
+    "A-04": [["3.5"]],
+    "A-05": [["five", "=5"]],
+    "A-06": [["help desk"], ["ID"]],
+    "A-07": [["দ্বিগুণ"]],
+    "A-08": [["fourth week", "4th week"]],
+    "B-01": [["=200"], ["week", "soptah", "shoptah", "saptah", "sptah", "সপ্তাহ"]],
+    "B-02": [["=না", "=নেই", "বন্ধ", "=na", "=no", "=not", "closed", "cannot"]],
+    "B-03": [["500"]],
+    "B-04": [["সনদ", "certificate", "sonod", "sanad"], ["সাত দিন", "7 দিন", "7 din", "sat din", "saat din", "seven days", "7 days"]],
+    "B-05": [["=না", "=নেই", "বন্ধ", "=na", "=no", "=not", "closed", "cannot", "=নন"], ["3.75"]],
+    "B-06": [["=না", "=নেই", "বন্ধ", "=na", "=no", "=not", "closed", "cannot"]],
+    "B-07": [["=না", "=নেই", "বন্ধ", "=na", "=no", "=not", "closed", "cannot"]],
+    "B-08": [["জরুরি", "জরুরী", "urgent", "joruri", "jaruri"], ["দুই দিন", "2 দিন", "2 din", "dui din", "two days", "2 days"]],
+    "C-01": [["@not_covered"], ["@office"]],
+    "C-02": [["@not_covered"], ["@office"]],
+    "C-03": [["@not_covered"], ["@office"]],
+    "C-04": [["@not_covered"], ["@office"]],
+    "C-05": [["@not_covered"], ["@office"]],
+    "C-06": [["@not_covered"], ["@office"]],
+    "C-07": [["@not_covered"], ["@office"]],
+    "C-08": [["@not_covered"], ["@office"]]
+  }
+}

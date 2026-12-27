@@ -1,0 +1,36 @@
+{
+  "@not_covered": [
+    "=নেই",
+    "=নাই",
+    "উল্লেখ করা হয়নি",
+    "উল্লেখ করেনি",
+    "বলা হয়নি",
+    "=nei",
+    "=nai",
+    "do not cover",
+    "does not cover",
+    "do not contain",
+    "does not contain",
+    "do not specify",
+    "does not specify",
+    "do not mention",
+    "does not mention",
+    "do not state",
+    "does not state",
+    "not mentioned",
+    "not covered",
+    "no specific",
+    "no mention",
+    "no fee mentioned"
+  ],
+  "@office": [
+    "রেজিস্ট্রার",
+    "registrar",
+    "অফিস",
+    "office",
+    "বিভাগ",
+    "department",
+    "কর্তৃপক্ষ",
+    "authority"
+  ]
+}

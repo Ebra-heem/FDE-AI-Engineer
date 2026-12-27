@@ -1,0 +1,12 @@
+{
+  "problem": "The admission office needs an AI chatbot",
+  "affected_role": "Admission help desk staff",
+  "current_process": "",
+  "data_location": "Prospectus and notices",
+  "success_metric": {
+    "name": "Service quality",
+    "baseline": null,
+    "target": "much better",
+    "direction": "higher"
+  }
+}

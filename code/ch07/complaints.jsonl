@@ -1,0 +1,20 @@
+{"id": "C-01", "text": "৩ দিনে আসার কথা ছিল, ৯ দিন হয়ে গেল, এখনো পাইনি।", "label": "delivery"}
+{"id": "C-02", "text": "Parcel ta ekhono ashe nai, koi ache?", "label": "delivery"}
+{"id": "C-03", "text": "Rider বলছে delivered, কিন্তু আমি কিছু পাইনি।", "label": "delivery"}
+{"id": "C-04", "text": "My order has been stuck in transit for a week.", "label": "delivery"}
+{"id": "C-05", "text": "ঠিকানা বদলাতে চাই, parcel এখনো রওনা হয়নি।", "label": "delivery"}
+{"id": "C-06", "text": "কাচের গ্লাস দুটো ভাঙা এসেছে।", "label": "damaged"}
+{"id": "C-07", "text": "The screen has a crack right out of the box.", "label": "damaged"}
+{"id": "C-08", "text": "Box khule dekhi charger pura noshto.", "label": "damaged"}
+{"id": "C-09", "text": "শার্টের সেলাই খোলা, পরার মতো না।", "label": "damaged"}
+{"id": "C-10", "text": "লাল চেয়েছিলাম, নীল পাঠিয়েছেন।", "label": "wrong_item"}
+{"id": "C-11", "text": "I ordered size 42 but got size 38.", "label": "wrong_item"}
+{"id": "C-12", "text": "Onno karo parcel amar kache chole ashche.", "label": "wrong_item"}
+{"id": "C-13", "text": "দুটি বই order করেছি, বাক্সে একটি আছে।", "label": "wrong_item"}
+{"id": "C-14", "text": "bKash থেকে দুইবার টাকা কেটেছে, order একটা।", "label": "payment"}
+{"id": "C-15", "text": "ফেরত দিয়েছি ১০ দিন আগে, টাকা এখনো পাইনি।", "label": "payment"}
+{"id": "C-16", "text": "Card theke taka kete niche kintu order confirm hoy nai.", "label": "payment"}
+{"id": "C-17", "text": "Someone called as your agent and asked for my OTP.", "label": "payment"}
+{"id": "C-18", "text": "আপনাদের দোকান শুক্রবার খোলা থাকে?", "label": "other"}
+{"id": "C-19", "text": "ভাঙা মনে হয়েছিল, পরে দেখি ঠিকই আছে। ধন্যবাদ।", "label": "other"}
+{"id": "C-20", "text": "App e login korte parchi na.", "label": "other"}

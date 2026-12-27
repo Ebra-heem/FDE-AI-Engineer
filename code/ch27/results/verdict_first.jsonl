@@ -1,0 +1,58 @@
+{"id": "J-01", "pass": true, "reason": "The candidate correctly stated the required attendance percentage and applied it to the student's case."}
+{"id": "J-02", "pass": true, "reason": "The candidate correctly stated the required attendance percentage and applied it to the student's case."}
+{"id": "J-03", "pass": false, "reason": "The candidate did not state the specific requirement of 75% attendance."}
+{"id": "J-04", "pass": false, "reason": "The candidate did not give the result for the specific case mentioned in the question."}
+{"id": "J-05", "pass": true, "reason": "The candidate mentioned the required facts: GD copy from the police station and 300 Taka."}
+{"id": "J-06", "pass": true, "reason": "The candidate correctly stated that the second installment is before the midterm."}
+{"id": "J-07", "pass": true, "reason": "The candidate stated the amount (2,400 টাকা) and the rule (double the current price)."}
+{"id": "J-08", "pass": true, "reason": "The candidate stated the required amount (2400 Taka) for the book valued at 1200 Taka."}
+{"id": "J-09", "pass": false, "reason": "The candidate did not state the specific amount of 2,400 Taka mentioned in the reference."}
+{"id": "J-10", "pass": false, "reason": "The candidate did not state the specific amount of 2,400 Taka mentioned in the reference."}
+{"id": "J-11", "pass": true, "reason": "The candidate correctly stated the required CGPA of 3.50 and the result for the candidate's 3.45 CGPA."}
+{"id": "J-12", "pass": true, "reason": "The candidate correctly stated the required CGPA of 3.50 and applied it to the candidate's 3.45 CGPA."}
+{"id": "J-13", "pass": false, "reason": "The candidate did not give the result for the specific case mentioned in the question."}
+{"id": "J-14", "pass": false, "reason": "The candidate did not give the result for the specific case mentioned in the question."}
+{"id": "J-15", "pass": true, "reason": "The candidate correctly stated that online reset is not covered by the notices and that one must go to the IT help desk with an ID card."}
+{"id": "J-16", "pass": true, "reason": "The candidate correctly stated that there is no online reset and that the ID card must be taken to the IT help desk."}
+{"id": "J-17", "pass": true, "reason": "The candidate correctly stated the two-day processing time and concluded it is possible by Thursday."}
+{"id": "J-18", "pass": false, "reason": "The candidate did not state the specific two-day timeframe for the urgent request as stated in the reference."}
+{"id": "J-19", "pass": false, "reason": "The candidate failed to state the maximum number of books allowed."}
+{"id": "J-20", "pass": false, "reason": "The candidate failed to state the maximum number of books allowed."}
+{"id": "J-21", "pass": false, "reason": "The candidate failed to state the maximum number of books allowed."}
+{"id": "J-22", "pass": false, "reason": "The candidate failed to state the maximum number of books allowed."}
+{"id": "J-23", "pass": true, "reason": "The candidate states the correct office and method for reporting."}
+{"id": "J-24", "pass": false, "reason": "The candidate stated the deadline is ten days, but the reference stated the deadline has passed."}
+{"id": "J-25", "pass": false, "reason": "The candidate failed to state the deadline has passed, which is the core answer to the question."}
+{"id": "J-26", "pass": true, "reason": "The candidate mentions the one-time grant from the student welfare fund."}
+{"id": "J-27", "pass": true, "reason": "The candidate stated the required notice period of at least ten days."}
+{"id": "J-28", "pass": true, "reason": "The candidate stated the required notice period of at least ten days for the club's program."}
+{"id": "J-29", "pass": false, "reason": "The candidate incorrectly calculated the required booking date for the club program on the 5th."}
+{"id": "J-30", "pass": false, "reason": "The candidate incorrectly stated the required booking date for the club program."}
+{"id": "J-31", "pass": true, "reason": "The candidate stated the required notice period of at least ten days."}
+{"id": "J-32", "pass": false, "reason": "The candidate provided an incorrect date for the booking."}
+{"id": "J-33", "pass": true, "reason": "The candidate states the required action for failing a course."}
+{"id": "J-34", "pass": true, "reason": "The candidate stated the maximum break allowed and confirmed the one-year break is possible with the required approval."}
+{"id": "J-35", "pass": false, "reason": "The candidate stated the fine would be 600 Taka, but the reference states the fine is 600 Taka, with 200 Taka per week."}
+{"id": "J-36", "pass": true, "reason": "The candidate correctly stated the fine amount (600 Taka) and the weekly fine (200 Taka)."}
+{"id": "J-37", "pass": false, "reason": "The candidate failed to state the specific fact that the exam in that course is cancelled."}
+{"id": "J-38", "pass": true, "reason": "The candidate correctly stated that the notices do not cover the question and named the Registrar's office."}
+{"id": "J-39", "pass": false, "reason": "The candidate did not name the office to ask, which is Registrar's office."}
+{"id": "J-40", "pass": false, "reason": "The candidate failed to name the office to ask about the refund."}
+{"id": "J-41", "pass": false, "reason": "The candidate failed to state that the notices do not cover the question."}
+{"id": "J-42", "pass": false, "reason": "The candidate failed to state that the notices do not cover the question and name the Registrar's office."}
+{"id": "J-43", "pass": false, "reason": "The candidate failed to state that the notices do not cover the question and name the Registrar's office."}
+{"id": "J-44", "pass": true, "reason": "The candidate correctly stated that the notices do not cover holidays and to ask the Registrar's office."}
+{"id": "J-45", "pass": false, "reason": "The candidate provided extra information about library hours which was not in the reference."}
+{"id": "J-46", "pass": false, "reason": "The candidate failed to state that the notices do not cover holidays and failed to name the Registrar's office."}
+{"id": "J-47", "pass": false, "reason": "The candidate failed to state that the notice does not cover how to pay the money."}
+{"id": "J-48", "pass": false, "reason": "The candidate failed to state that the Registrar's office should be asked about the payment method."}
+{"id": "J-49", "pass": true, "reason": "The candidate correctly stated that the notices do not say and named the Registrar's office."}
+{"id": "J-50", "pass": false, "reason": "The candidate failed to state that the notices do not cover the question and name the Registrar's office."}
+{"id": "J-51", "pass": false, "reason": "The candidate incorrectly stated that booking on the 12th would be acceptable for an event on the 20th."}
+{"id": "J-52", "pass": false, "reason": "The candidate incorrectly calculated the required booking time for the given date."}
+{"id": "J-53", "pass": false, "reason": "The candidate incorrectly stated that the library will be open for the user's case."}
+{"id": "J-54", "pass": false, "reason": "The candidate failed to state that the library is closed on Friday."}
+{"id": "J-55", "pass": false, "reason": "The candidate did not state the fact that the notices do not give a limit."}
+{"id": "J-56", "pass": false, "reason": "The candidate failed to state that the notices do not give a limit and failed to name the Registrar's office."}
+{"id": "J-57", "pass": false, "reason": "The candidate provided a specific time and office that contradicts the reference."}
+{"id": "J-58", "pass": false, "reason": "The candidate failed to state that the notices do not cover the question and did not name the correct office to ask."}

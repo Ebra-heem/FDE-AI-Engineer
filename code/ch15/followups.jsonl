@@ -1,0 +1,8 @@
+{"before": "সেমিস্টার ফি কি কিস্তিতে দেওয়া যায়?", "message": "আর দেরি হলে?", "rewritten": "সেমিস্টার ফি দিতে দেরি হলে কত জরিমানা?", "answers": ["H-08"]}
+{"before": "When does the library close?", "message": "How many can I take home?", "rewritten": "How many library books can I borrow at once?", "answers": ["H-13"]}
+{"before": "একবারে কয়টি বই ধার নেওয়া যায়?", "message": "হারিয়ে ফেললে?", "rewritten": "ধার নেওয়া বই হারিয়ে ফেললে কী হবে?", "answers": ["H-14"]}
+{"before": "Can I change my department?", "message": "What CGPA do I need?", "rewritten": "What CGPA do I need to change department?", "answers": ["H-22"]}
+{"before": "ফলাফলে সন্তুষ্ট না হলে কী করব?", "message": "এর জন্য কত টাকা লাগে?", "rewritten": "পরীক্ষার খাতা পুনর্মূল্যায়নের ফি কত টাকা?", "answers": ["H-04"]}
+{"before": "What do I bring to the final exam?", "message": "And if I bring my phone?", "rewritten": "What happens if I bring my phone to the exam hall?", "answers": ["H-05"]}
+{"before": "আমার পরিচয়পত্র হারিয়ে গেছে।", "message": "নতুনটা পেতে কী কী লাগবে?", "rewritten": "হারানো পরিচয়পত্রের বদলে নতুন কার্ড পেতে কী কী লাগবে?", "answers": ["H-11"]}
+{"before": "Can I take a break from my studies?", "message": "Who has to approve it?", "rewritten": "Who has to approve a study break?", "answers": ["H-24"]}

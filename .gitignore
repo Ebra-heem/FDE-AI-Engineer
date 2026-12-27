@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.db
+token.txt
+orders-api/
+vendor/
+node_modules/
+# made while running the chapters
+code/ch06/answers.jsonl
+code/ch10/rejects.jsonl
+code/ch14/notices.jsonl
+code/ch16/chunks.jsonl
+code/ch24/company/

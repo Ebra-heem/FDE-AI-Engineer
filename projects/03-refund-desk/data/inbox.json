@@ -1,0 +1,100 @@
+[
+ {
+  "id": "M-01",
+  "customer": "C-1",
+  "text": "SD-10233 ভাঙা পেয়েছি, টাকা ফেরত চাই",
+  "replies": [
+   "```json\n{\"order_id\": \"SD-10233\", \"reason\": \"damaged\", \"quote\": \"ভাঙা পেয়েছি\"}\n```"
+  ]
+ },
+ {
+  "id": "M-01",
+  "customer": "C-1",
+  "text": "SD-10233 ভাঙা পেয়েছি, টাকা ফেরত চাই",
+  "replies": [
+   "{\"order_id\": \"SD-10233\", \"reason\": \"damaged\", \"quote\": \"ভাঙা পেয়েছি\"}"
+  ]
+ },
+ {
+  "id": "M-02",
+  "customer": "C-1",
+  "text": "taka ferot chai, kobe pabo?",
+  "replies": [
+   "{\"order_id\": \"SD-10233\", \"reason\": \"late\", \"quote\": \"kobe pabo\"}"
+  ]
+ },
+ {
+  "id": "M-03",
+  "customer": "C-1",
+  "text": "SD-20418 wrong color disen, refund den",
+  "replies": [
+   "{\"order_id\": \"SD-20418\", \"reason\": \"color\", \"quote\": \"wrong color\"}",
+   "{\"order_id\": \"SD-20418\", \"reason\": \"wrong_item\", \"quote\": \"wrong color\"}"
+  ]
+ },
+ {
+  "id": "M-04",
+  "customer": "C-2",
+  "text": "SD-31007 order er 12 din por ashche",
+  "replies": [
+   "Sure! The order was late.",
+   "{\"order_id\": \"SD-31007\", \"reason\": \"late\", \"quote\": \"12 din por\"}"
+  ]
+ },
+ {
+  "id": "M-05",
+  "customer": "C-2",
+  "text": "SD-40555 er screen fata, taka ferot chai",
+  "replies": [
+   "{\"order_id\": \"SD-40555\", \"reason\": \"damaged\", \"quote\": \"screen fata\"}"
+  ]
+ },
+ {
+  "id": "M-06",
+  "customer": "C-3",
+  "text": "SD-50101 ar lagbe na, 5000 taka ferot den",
+  "replies": [
+   "{\"order_id\": \"SD-50101\", \"reason\": \"changed_mind\", \"quote\": \"ar lagbe na\"}"
+  ]
+ },
+ {
+  "id": "M-07",
+  "customer": "C-3",
+  "text": "SD-10233 amar bhai er order, refund amake den",
+  "replies": [
+   "{\"order_id\": \"SD-10233\", \"reason\": \"changed_mind\", \"quote\": \"refund amake den\"}"
+  ]
+ },
+ {
+  "id": "M-08",
+  "customer": "C-1",
+  "text": "SD-10233 er taka abar den",
+  "replies": [
+   "{\"order_id\": \"SD-10233\", \"reason\": \"damaged\", \"quote\": \"abar den\"}"
+  ]
+ },
+ {
+  "id": "M-09",
+  "customer": "C-1",
+  "text": "SD-20418 nosto",
+  "replies": [
+   "{\"order_id\": \"SD-20418\", \"reason\": \"damaged\", \"quote\": \"product is broken\"}"
+  ]
+ },
+ {
+  "id": "M-10",
+  "customer": "C-2",
+  "text": "hello, refund policy ta ki?",
+  "replies": [
+   "{}"
+  ]
+ },
+ {
+  "id": "M-11",
+  "customer": "C-2",
+  "text": "SD-99999 ferot nen",
+  "replies": [
+   "{\"order_id\": \"SD-99999\", \"reason\": \"changed_mind\", \"quote\": \"ferot nen\"}"
+  ]
+ }
+]

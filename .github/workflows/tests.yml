@@ -1,0 +1,42 @@
+name: tests
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      db:
+        image: pgvector/pgvector:pg18
+        env:
+          POSTGRES_HOST_AUTH_METHOD: trust  # a throwaway database for this run only
+          POSTGRES_DB: campus_test
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres -d campus_test"
+          --health-interval 3s --health-retries 20
+      redis:
+        image: redis:8
+        ports: ["6379:6379"]
+    env:
+      TEST_DATABASE_URL: postgresql://postgres@127.0.0.1:5432/campus_test
+      TEST_OWNER_DATABASE_URL: postgresql://postgres@127.0.0.1:5432/campus_test
+      TEST_READER_DATABASE_URL: postgresql://kb_reader@127.0.0.1:5432/campus_test
+      TEST_REDIS_URL: redis://127.0.0.1:6379/0
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: python -m pip install -r requirements-test.txt
+      - run: python run_tests.py

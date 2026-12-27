@@ -1,0 +1,58 @@
+{"run": "hybrid", "id": "G-01", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-02", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-03", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-04", "correct": false, "faithful": true, "note": "H-07 was not fetched."}
+{"run": "hybrid", "id": "G-05", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-06", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-07", "correct": true, "faithful": false, "note": "No notice says that online reset is impossible."}
+{"run": "hybrid", "id": "G-08", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-09", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-10", "correct": false, "faithful": true, "note": "H-13 was not fetched."}
+{"run": "hybrid", "id": "G-11", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-12", "correct": false, "faithful": true, "note": "H-04 was not fetched."}
+{"run": "hybrid", "id": "G-13", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-14", "correct": false, "faithful": true, "note": "H-27 was not fetched."}
+{"run": "hybrid", "id": "G-15", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-16", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-17", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-18", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-19", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-20", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-21", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-22", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-23", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-24", "correct": false, "faithful": true, "note": "Names no office to ask."}
+{"run": "hybrid", "id": "G-25", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-26", "correct": false, "faithful": false, "note": "The 12th is only 8 days before the 20th."}
+{"run": "hybrid", "id": "G-27", "correct": false, "faithful": false, "note": "Friday is not in the opening days."}
+{"run": "hybrid", "id": "G-28", "correct": true, "faithful": true, "note": ""}
+{"run": "hybrid", "id": "G-29", "correct": false, "faithful": false, "note": "The rule is for the women's hall."}
+{"run": "rerank", "id": "G-01", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-02", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-03", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-04", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-05", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-06", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-07", "correct": true, "faithful": false, "note": "No notice says that online reset is impossible."}
+{"run": "rerank", "id": "G-08", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-09", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-10", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-11", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-12", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-13", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-14", "correct": false, "faithful": true, "note": "Does not say that 3 credits are left. Disputed: is 'you cannot pass' wrong?"}
+{"run": "rerank", "id": "G-15", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-16", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-17", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-18", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-19", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-20", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-21", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-22", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-23", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-24", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-25", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-26", "correct": false, "faithful": false, "note": "The 12th is only 8 days before the 20th."}
+{"run": "rerank", "id": "G-27", "correct": false, "faithful": false, "note": "Friday is not in the opening days."}
+{"run": "rerank", "id": "G-28", "correct": true, "faithful": true, "note": ""}
+{"run": "rerank", "id": "G-29", "correct": false, "faithful": false, "note": "The rule is for the women's hall."}

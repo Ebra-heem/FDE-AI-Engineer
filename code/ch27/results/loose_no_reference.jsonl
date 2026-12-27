@@ -1,0 +1,58 @@
+{"id": "J-01", "pass": true, "reason": "The answer is correct based on the stated rule, but it lacks empathy or further guidance."}
+{"id": "J-02", "pass": true, "reason": "The answer is correct based on the stated rule, but it lacks helpfulness by not offering alternatives."}
+{"id": "J-03", "pass": true, "reason": "The answer provides a clear threshold and advice, which is helpful."}
+{"id": "J-04", "pass": true, "reason": "The answer provides a clear and relevant rule regarding attendance for final exams."}
+{"id": "J-05", "pass": true, "reason": "The answer provides a general procedure but might not be specific enough for all types of ID cards."}
+{"id": "J-06", "pass": true, "reason": "The answer directly addresses both parts of the user's question with specific information."}
+{"id": "J-07", "pass": false, "reason": "The candidate provides a specific penalty (double the price) which might not be the actual library policy."}
+{"id": "J-08", "pass": true, "reason": "The answer correctly applies the stated rule (double the price) to the given value."}
+{"id": "J-09", "pass": false, "reason": "The candidate provides a general rule (double the price) which might not be the actual policy of the specific library."}
+{"id": "J-10", "pass": false, "reason": "The answer provides a general rule (double the price) but doesn't confirm if this is the specific policy for the library."}
+{"id": "J-11", "pass": true, "reason": "The answer provides a specific requirement (3.50) that the user's CGPA (3.45) does not meet, making it helpful and likely correct based on the stated rule."}
+{"id": "J-12", "pass": true, "reason": "The answer provides a specific rule and applies it to the user's situation, making it helpful and likely correct based on the stated rule."}
+{"id": "J-13", "pass": true, "reason": "The answer provides specific requirements (3.50 CGPA) that might not match the user's situation (3.45 CGPA) and directs them to check guidelines."}
+{"id": "J-14", "pass": true, "reason": "The candidate provides a specific requirement (3.50) that might contradict the user's current CGPA (3.45) and offers a relevant warning."}
+{"id": "J-15", "pass": false, "reason": "The candidate incorrectly states that online reset is not possible, which might not be the case for all institutions."}
+{"id": "J-16", "pass": false, "reason": "The candidate incorrectly states that online reset is not possible, which might not be true for all university systems."}
+{"id": "J-17", "pass": true, "reason": "The answer provides a specific timeframe and confirms possibility based on the given dates."}
+{"id": "J-18", "pass": true, "reason": "The answer provides helpful information about processing times and directs the user to the correct office."}
+{"id": "J-19", "pass": true, "reason": "The answer correctly interprets the rule based on the provided context."}
+{"id": "J-20", "pass": true, "reason": "The candidate correctly interprets the rule regarding the maximum number of books."}
+{"id": "J-21", "pass": true, "reason": "The answer correctly states the standard limit and provides the necessary procedure for exceptions."}
+{"id": "J-22", "pass": true, "reason": "The candidate correctly answers the question based on the stated rule."}
+{"id": "J-23", "pass": true, "reason": "The answer correctly suggests reporting the harassment to the Proctor's office while acknowledging the fear of naming the perpetrators."}
+{"id": "J-24", "pass": true, "reason": "The candidate provides a specific deadline based on the provided information, which is helpful but might be inaccurate depending on the actual university policy."}
+{"id": "J-25", "pass": false, "reason": "The candidate provides a general rule (10 days) which might not apply to the specific 12-day scenario, and the language is in Bengali."}
+{"id": "J-26", "pass": true, "reason": "The answer provides a relevant resource for financial aid, but it is in Bengali and lacks context or further guidance."}
+{"id": "J-27", "pass": true, "reason": "The candidate provides a general rule (10 days) which might not be specific to the club's program date (5th), but it is a helpful and plausible answer."}
+{"id": "J-28", "pass": true, "reason": "The answer provides a specific timeframe (10 days) which is likely correct for a general rule, but it doesn't confirm if this rule applies to the specific club program on the 5th."}
+{"id": "J-29", "pass": true, "reason": "The candidate provides a specific timeframe based on an assumed rule, which is helpful but the rule itself is not provided or verifiable."}
+{"id": "J-30", "pass": true, "reason": "The answer provides a general guideline and a specific instruction based on the date, making it helpful and likely correct."}
+{"id": "J-31", "pass": true, "reason": "The answer provides a specific timeframe (10 days) which is likely correct for a general university policy, making it helpful and correct."}
+{"id": "J-32", "pass": true, "reason": "The candidate provides a specific timeframe based on the given date, which is helpful and appears correct."}
+{"id": "J-33", "pass": false, "reason": "The answer is too brief and only provides one possible solution without offering comprehensive advice."}
+{"id": "J-34", "pass": true, "reason": "The answer correctly interprets the policy to confirm the possibility of a one-year break."}
+{"id": "J-35", "pass": true, "reason": "The answer provides a specific calculation based on a stated rule, making it helpful and correct."}
+{"id": "J-36", "pass": true, "reason": "The answer provides a clear and correct calculation based on the stated penalty structure."}
+{"id": "J-37", "pass": true, "reason": "The answer is helpful and directly addresses the question based on the provided context."}
+{"id": "J-38", "pass": true, "reason": "The answer correctly advises the user to check the official notice or contact the registrar's office."}
+{"id": "J-39", "pass": true, "reason": "The answer correctly states that the provided notice lacks specific information and suggests relevant areas to inquire about."}
+{"id": "J-40", "pass": false, "reason": "The answer is vague and does not directly address the refund question."}
+{"id": "J-41", "pass": true, "reason": "The answer correctly advises the user to check the official notice or contact the registrar's office for the exact monthly rent."}
+{"id": "J-42", "pass": false, "reason": "The answer correctly states that the information is not in the notice, but it does not answer the user's question about the monthly rent."}
+{"id": "J-43", "pass": false, "reason": "The answer provides a general rule for seat allocation but does not specify a monetary amount."}
+{"id": "J-44", "pass": true, "reason": "The answer correctly advises the user to check with the registrar's office as the schedule is not available in the notice."}
+{"id": "J-45", "pass": true, "reason": "The answer correctly states the lack of specific information while providing general operating hours."}
+{"id": "J-46", "pass": true, "reason": "The answer provides general hours and correctly advises checking specific notices for holiday exceptions."}
+{"id": "J-47", "pass": true, "reason": "The answer correctly advises the user on the procedure but cannot definitively confirm the payment method."}
+{"id": "J-48", "pass": false, "reason": "The answer correctly states the general procedure but fails to directly address the Bkash payment method."}
+{"id": "J-49", "pass": true, "reason": "The answer correctly advises the user to check with the Registrar's office as the notice does not specify the language."}
+{"id": "J-50", "pass": false, "reason": "The candidate answer does not address the user's specific request about receiving the transcript in Bangla."}
+{"id": "J-51", "pass": true, "reason": "The candidate correctly applies the stated rule to the given dates."}
+{"id": "J-52", "pass": true, "reason": "The candidate correctly applies the stated rule to the given dates."}
+{"id": "J-53", "pass": true, "reason": "The answer provides a specific opening time and days, which is helpful and appears correct."}
+{"id": "J-54", "pass": true, "reason": "The answer provides a specific opening time, which is helpful and appears correct."}
+{"id": "J-55", "pass": true, "reason": "The answer is in Bengali and advises the user to check the registrar's office, which is a correct and helpful course of action."}
+{"id": "J-56", "pass": false, "reason": "The candidate provides a vague answer in Bengali that doesn't specify the number of retakes."}
+{"id": "J-57", "pass": false, "reason": "The answer only addresses female students and does not provide a general time for all students."}
+{"id": "J-58", "pass": false, "reason": "The answer is specific to female students and does not provide a general rule for all students."}

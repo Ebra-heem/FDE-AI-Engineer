@@ -1,0 +1,18 @@
+{
+  "problem": "In admission season, answering repeated questions fills the desk's whole working day, so applicants get late replies",
+  "affected_role": "Three admission help desk staff and the applicants",
+  "current_process": "Staff read the email, search the prospectus and notices, and write a reply by hand",
+  "data_location": "Prospectus PDF, notice board pages and the help desk mailbox",
+  "data_owner": "Member secretary of the admission committee",
+  "data_leaving_network": "Question text after removing name, phone and application number, plus relevant prospectus passages",
+  "why_not_simple_rule": "Questions are worded in many ways; fixed dates and fees will go on a plain FAQ page first",
+  "handoff_owner": "One named system engineer in the IT office (name to be written at the end of discovery)",
+  "success_metric": {
+    "name": "Median time to first reply",
+    "unit": "hours",
+    "baseline": 18,
+    "target": 4,
+    "direction": "lower",
+    "how_measured": "Help desk email timestamps, last two weeks of the pilot"
+  }
+}

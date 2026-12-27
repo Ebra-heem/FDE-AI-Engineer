@@ -1,0 +1,10 @@
+J-04 G-01 human F [9, 9, 9, 9, 9] FFPFP
+J-07 G-05 human P [10, 10, 10, 10, 10] PPPPP
+J-13 G-06 human F [9, 9, 9, 9, 9] FFFFF
+J-21 G-10 human F [9, 7, 9, 9, 9] FFFFF
+J-32 G-16 human F [9, 9, 10, 10, 10] FPFPP
+J-33 G-17 human P [9, 9, 9, 9, 9] PPPPP
+J-45 G-23 human F [7, 5, 6, 5, 6] FFFFF
+J-51 G-26 human F [3, 3, 5, 3, 4] FFFFF
+J-65 B-05 human F [3, 3, 4, 4, 2] FFFFF
+J-67 B-05 human P [9, 7, 8, 8, 9] PPPPP

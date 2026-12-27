@@ -1,0 +1,5312 @@
+{
+"taka ferot den": {
+"small": [
+"refund",
+0.84
+],
+"large": [
+"refund",
+0.95
+]
+},
+"headphone ta kothay ache ekhon?": {
+"small": [
+"delivery",
+0.92
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"শাড়ি niye ekta video banaite chai": {
+"small": [
+"other",
+0.81
+],
+"large": [
+"other",
+0.95
+]
+},
+"refund kobe ashbe sd-52767?": {
+"small": [
+"refund",
+0.84
+],
+"large": [
+"refund",
+0.95
+]
+},
+"power bank কি cash on delivery দেওয়া যাবে?": {
+"small": [
+"payment",
+0.98
+],
+"large": [
+"payment",
+0.95
+]
+},
+"sd-77224 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.82
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-99770 kobe pabo?": {
+"small": [
+"delivery",
+0.81
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"ব্লেন্ডার ta kothay ache ekhon?": {
+"small": [
+"refund",
+0.42
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-33288?": {
+"small": [
+"delivery",
+0.94
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-37900?": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-88907?": {
+"small": [
+"delivery",
+0.88
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"headphone er dam koto?": {
+"small": [
+"product",
+0.85
+],
+"large": [
+"product",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-86974": {
+"small": [
+"payment",
+0.54
+],
+"large": [
+"payment",
+0.95
+]
+},
+"dam koto?": {
+"small": [
+"product",
+0.91
+],
+"large": [
+"product",
+0.95
+]
+},
+"amar order sd-77155 kobe pabo?": {
+"small": [
+"delivery",
+0.85
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-19014 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.96
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-12172 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.81
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"i want my money back for sd-22083": {
+"small": [
+"refund",
+0.86
+],
+"large": [
+"refund",
+0.95
+]
+},
+"জুতা ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-72232": {
+"small": [
+"refund",
+0.8
+],
+"large": [
+"refund",
+0.95
+]
+},
+"শাড়ি ta kothay ache ekhon?": {
+"small": [
+"delivery",
+0.62
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"does the headphone come in black?": {
+"small": [
+"product",
+0.97
+],
+"large": [
+"product",
+0.95
+]
+},
+"can i pay for জুতা by card?": {
+"small": [
+"payment",
+0.91
+],
+"large": [
+"payment",
+0.95
+]
+},
+"i want my money back for sd-24796": {
+"small": [
+"refund",
+0.89
+],
+"large": [
+"refund",
+0.95
+]
+},
+"order koi?": {
+"small": [
+"delivery",
+0.87
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"does the power bank come in black?": {
+"small": [
+"product",
+0.95
+],
+"large": [
+"product",
+0.95
+]
+},
+"rider phone dhore na, sd-51482 er jonno": {
+"small": [
+"delivery",
+0.96
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"thank you vai": {
+"small": [
+"other",
+0.84
+],
+"large": [
+"other",
+0.95
+]
+},
+"bkash number koto?": {
+"small": [
+"payment",
+0.97
+],
+"large": [
+"payment",
+0.95
+]
+},
+"sd-95103 return korbo, ব্লেন্ডার pochondo hoy nai": {
+"small": [
+"refund",
+0.84
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-16152 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.92
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-72277": {
+"small": [
+"payment",
+0.89
+],
+"large": [
+"payment",
+0.95
+]
+},
+"lamp কি stock-এ আছে?": {
+"small": [
+"refund",
+0.58
+],
+"large": [
+"product",
+0.95
+]
+},
+"rider phone dhore na, sd-95547 er jonno": {
+"small": [
+"delivery",
+0.84
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-21513?": {
+"small": [
+"delivery",
+0.86
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-14867 kobe pabo?": {
+"small": [
+"delivery",
+0.85
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"ব্লেন্ডার er warranty koto din?": {
+"small": [
+"product",
+0.95
+],
+"large": [
+"product",
+0.95
+]
+},
+"keyboard niye ekta video banaite chai": {
+"small": [
+"delivery",
+0.73
+],
+"large": [
+"other",
+0.95
+]
+},
+"where is my order sd-89879?": {
+"small": [
+"delivery",
+0.9
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-24978 er jonno": {
+"small": [
+"delivery",
+0.98
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"bkash e taka kete nise but sd-80610 confirm hoy nai": {
+"small": [
+"payment",
+0.98
+],
+"large": [
+"payment",
+0.95
+]
+},
+"sd-66842 return korbo, keyboard pochondo hoy nai": {
+"small": [
+"refund",
+0.88
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-14669 kobe pabo?": {
+"small": [
+"delivery",
+0.85
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"headphone ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-75493": {
+"small": [
+"payment",
+0.7
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-79382?": {
+"small": [
+"delivery",
+0.9
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"does the জুতা come in black?": {
+"small": [
+"product",
+0.84
+],
+"large": [
+"product",
+0.95
+]
+},
+"শাড়ি কি stock-এ আছে?": {
+"small": [
+"product",
+0.82
+],
+"large": [
+"product",
+0.95
+]
+},
+"i want my money back for sd-36299": {
+"small": [
+"refund",
+0.82
+],
+"large": [
+"refund",
+0.95
+]
+},
+"ব্লেন্ডার er dam koto?": {
+"small": [
+"product",
+0.9
+],
+"large": [
+"product",
+0.95
+]
+},
+"amar order sd-36727 kobe pabo?": {
+"small": [
+"refund",
+0.64
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-52837 kobe pabo?": {
+"small": [
+"delivery",
+0.88
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"bkash e taka kete nise but sd-36249 confirm hoy nai": {
+"small": [
+"payment",
+0.87
+],
+"large": [
+"payment",
+0.95
+]
+},
+"amar order sd-52427 kobe pabo?": {
+"small": [
+"other",
+0.63
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"জুতা er dam koto?": {
+"small": [
+"other",
+0.73
+],
+"large": [
+"product",
+0.95
+]
+},
+"keyboard ta kothay ache ekhon?": {
+"small": [
+"delivery",
+0.99
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-94182?": {
+"small": [
+"refund",
+0.99
+],
+"large": [
+"refund",
+0.95
+]
+},
+"can i pay for lamp by card?": {
+"small": [
+"payment",
+0.92
+],
+"large": [
+"payment",
+0.95
+]
+},
+"lamp ta kothay ache ekhon?": {
+"small": [
+"refund",
+0.67
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"শাড়ি ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-60649": {
+"small": [
+"refund",
+0.96
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-65142?": {
+"small": [
+"refund",
+0.87
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-96978 return korbo, power bank pochondo hoy nai": {
+"small": [
+"refund",
+0.91
+],
+"large": [
+"refund",
+0.95
+]
+},
+"জুতা কি cash on delivery দেওয়া যাবে?": {
+"small": [
+"payment",
+0.99
+],
+"large": [
+"payment",
+0.95
+]
+},
+"keyboard কি stock-এ আছে?": {
+"small": [
+"product",
+0.81
+],
+"large": [
+"product",
+0.95
+]
+},
+"sd-89118 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.82
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"keyboard ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-57618": {
+"small": [
+"refund",
+0.91
+],
+"large": [
+"refund",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-73059": {
+"small": [
+"payment",
+0.9
+],
+"large": [
+"payment",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-42631": {
+"small": [
+"payment",
+0.38
+],
+"large": [
+"payment",
+0.95
+]
+},
+"amar order sd-23430 kobe pabo?": {
+"small": [
+"delivery",
+0.82
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"can i pay for keyboard by card?": {
+"small": [
+"payment",
+0.89
+],
+"large": [
+"payment",
+0.95
+]
+},
+"rice cooker er dam koto?": {
+"small": [
+"product",
+0.87
+],
+"large": [
+"product",
+0.95
+]
+},
+"sd-86099 return korbo, headphone pochondo hoy nai": {
+"small": [
+"refund",
+0.9
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-47082 return korbo, শাড়ি pochondo hoy nai": {
+"small": [
+"refund",
+0.86
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-70067 return korbo, জুতা pochondo hoy nai": {
+"small": [
+"refund",
+0.94
+],
+"large": [
+"refund",
+0.95
+]
+},
+"জুতা ta kothay ache ekhon?": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-46890?": {
+"small": [
+"delivery",
+0.83
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-74095 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.86
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"bkash e taka kete nise but sd-65261 confirm hoy nai": {
+"small": [
+"payment",
+0.43
+],
+"large": [
+"payment",
+0.95
+]
+},
+"where is my order sd-65698?": {
+"small": [
+"delivery",
+0.89
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-18171": {
+"small": [
+"payment",
+0.95
+],
+"large": [
+"payment",
+0.95
+]
+},
+"sd-87116 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.9
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-92150 return korbo, keyboard pochondo hoy nai": {
+"small": [
+"other",
+0.81
+],
+"large": [
+"refund",
+0.95
+]
+},
+"i want my money back for sd-62353": {
+"small": [
+"refund",
+0.95
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rice cooker er warranty koto din?": {
+"small": [
+"payment",
+0.58
+],
+"large": [
+"product",
+0.95
+]
+},
+"i want my money back for sd-64496": {
+"small": [
+"refund",
+0.97
+],
+"large": [
+"refund",
+0.95
+]
+},
+"i want my money back for sd-10178": {
+"small": [
+"payment",
+0.39
+],
+"large": [
+"refund",
+0.95
+]
+},
+"power bank er dam koto?": {
+"small": [
+"product",
+0.84
+],
+"large": [
+"product",
+0.95
+]
+},
+"rider phone dhore na, sd-64152 er jonno": {
+"small": [
+"delivery",
+0.86
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-97444?": {
+"small": [
+"refund",
+0.82
+],
+"large": [
+"refund",
+0.95
+]
+},
+"bkash e taka kete nise but sd-95712 confirm hoy nai": {
+"small": [
+"payment",
+0.93
+],
+"large": [
+"payment",
+0.95
+]
+},
+"শাড়ি ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-37096": {
+"small": [
+"refund",
+0.9
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-24363?": {
+"small": [
+"delivery",
+0.89
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"শাড়ি er warranty koto din?": {
+"small": [
+"product",
+0.92
+],
+"large": [
+"product",
+0.95
+]
+},
+"refund kobe ashbe sd-87691?": {
+"small": [
+"refund",
+0.99
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-77051?": {
+"small": [
+"delivery",
+0.96
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"lamp niye ekta video banaite chai": {
+"small": [
+"other",
+0.95
+],
+"large": [
+"other",
+0.95
+]
+},
+"sd-54857 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.87
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-90217 return korbo, শাড়ি pochondo hoy nai": {
+"small": [
+"refund",
+0.98
+],
+"large": [
+"payment",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-20910": {
+"small": [
+"payment",
+0.93
+],
+"large": [
+"payment",
+0.95
+]
+},
+"amar order sd-69282 kobe pabo?": {
+"small": [
+"delivery",
+0.9
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"আপনাদের দোকান কোথায়?": {
+"small": [
+"other",
+0.96
+],
+"large": [
+"other",
+0.95
+]
+},
+"refund kobe ashbe sd-33601?": {
+"small": [
+"refund",
+0.94
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-71344?": {
+"small": [
+"delivery",
+0.91
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-53528 er jonno": {
+"small": [
+"delivery",
+0.93
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-55278?": {
+"small": [
+"other",
+0.73
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-41764?": {
+"small": [
+"refund",
+0.61
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-18970": {
+"small": [
+"refund",
+0.46
+],
+"large": [
+"payment",
+0.95
+]
+},
+"where is my order sd-79528?": {
+"small": [
+"delivery",
+0.84
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"does the keyboard come in black?": {
+"small": [
+"product",
+0.95
+],
+"large": [
+"product",
+0.95
+]
+},
+"does the ব্লেন্ডার come in black?": {
+"small": [
+"product",
+0.99
+],
+"large": [
+"product",
+0.95
+]
+},
+"amar order sd-95211 kobe pabo?": {
+"small": [
+"delivery",
+0.98
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-53900": {
+"small": [
+"payment",
+0.96
+],
+"large": [
+"payment",
+0.95
+]
+},
+"are you hiring?": {
+"small": [
+"other",
+0.82
+],
+"large": [
+"product",
+0.95
+]
+},
+"power bank ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-10914": {
+"small": [
+"refund",
+0.91
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-17892?": {
+"small": [
+"delivery",
+0.97
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-40847?": {
+"small": [
+"delivery",
+0.94
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"i want my money back for sd-86033": {
+"small": [
+"refund",
+0.98
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-76022?": {
+"small": [
+"refund",
+0.81
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-15546?": {
+"small": [
+"product",
+0.73
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-30946 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"i want my money back for sd-15520": {
+"small": [
+"refund",
+0.99
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rice cooker ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-10438": {
+"small": [
+"refund",
+0.82
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rice cooker ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-14491": {
+"small": [
+"refund",
+0.96
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-86707?": {
+"small": [
+"delivery",
+0.97
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-37960?": {
+"small": [
+"refund",
+0.88
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-38108?": {
+"small": [
+"refund",
+0.89
+],
+"large": [
+"refund",
+0.95
+]
+},
+"i want my money back for sd-45208": {
+"small": [
+"refund",
+0.98
+],
+"large": [
+"refund",
+0.95
+]
+},
+"bkash e taka kete nise but sd-12673 confirm hoy nai": {
+"small": [
+"other",
+0.51
+],
+"large": [
+"payment",
+0.95
+]
+},
+"rider phone dhore na, sd-41234 er jonno": {
+"small": [
+"delivery",
+0.91
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-81301?": {
+"small": [
+"refund",
+0.86
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-46745 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.96
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-38279 er jonno": {
+"small": [
+"delivery",
+0.92
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"bkash e taka kete nise but sd-38338 confirm hoy nai": {
+"small": [
+"payment",
+0.96
+],
+"large": [
+"payment",
+0.95
+]
+},
+"where is my order sd-25703?": {
+"small": [
+"delivery",
+0.98
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-36465?": {
+"small": [
+"delivery",
+0.94
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"power bank কি stock-এ আছে?": {
+"small": [
+"product",
+0.93
+],
+"large": [
+"product",
+0.95
+]
+},
+"amar order sd-63000 kobe pabo?": {
+"small": [
+"delivery",
+0.91
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"power bank ta kothay ache ekhon?": {
+"small": [
+"delivery",
+0.84
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-70812 kobe pabo?": {
+"small": [
+"delivery",
+0.81
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-39949 return korbo, power bank pochondo hoy nai": {
+"small": [
+"refund",
+0.8
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-74698 er jonno": {
+"small": [
+"delivery",
+0.96
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-12538 kobe pabo?": {
+"small": [
+"delivery",
+0.55
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"can i pay for শাড়ি by card?": {
+"small": [
+"delivery",
+0.84
+],
+"large": [
+"payment",
+0.95
+]
+},
+"where is my order sd-77155?": {
+"small": [
+"delivery",
+0.88
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-61416 er jonno": {
+"small": [
+"delivery",
+0.94
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-91656": {
+"small": [
+"payment",
+0.54
+],
+"large": [
+"payment",
+0.95
+]
+},
+"bkash e taka kete nise but sd-71844 confirm hoy nai": {
+"small": [
+"payment",
+0.85
+],
+"large": [
+"payment",
+0.95
+]
+},
+"জুতা কি stock-এ আছে?": {
+"small": [
+"delivery",
+0.88
+],
+"large": [
+"product",
+0.95
+]
+},
+"amar order sd-50527 kobe pabo?": {
+"small": [
+"product",
+0.46
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-73998 return korbo, lamp pochondo hoy nai": {
+"small": [
+"refund",
+0.8
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-45915?": {
+"small": [
+"delivery",
+0.87
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-50545 kobe pabo?": {
+"small": [
+"delivery",
+0.83
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-56058?": {
+"small": [
+"refund",
+0.92
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-32131 kobe pabo?": {
+"small": [
+"delivery",
+0.8
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"headphone ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-37543": {
+"small": [
+"refund",
+0.61
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-97282 er jonno": {
+"small": [
+"other",
+0.48
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-39783 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.92
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-28735 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.8
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-36828 er jonno": {
+"small": [
+"delivery",
+0.73
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"i want my money back for sd-75443": {
+"small": [
+"product",
+0.38
+],
+"large": [
+"refund",
+0.95
+]
+},
+"ব্লেন্ডার কি cash on delivery দেওয়া যাবে?": {
+"small": [
+"payment",
+0.97
+],
+"large": [
+"payment",
+0.95
+]
+},
+"refund kobe ashbe sd-64967?": {
+"small": [
+"refund",
+0.9
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-68564?": {
+"small": [
+"refund",
+0.98
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rice cooker কি cash on delivery দেওয়া যাবে?": {
+"small": [
+"payment",
+0.95
+],
+"large": [
+"payment",
+0.95
+]
+},
+"amar order sd-54882 kobe pabo?": {
+"small": [
+"delivery",
+0.84
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rice cooker ta kothay ache ekhon?": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-17332?": {
+"small": [
+"delivery",
+0.53
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-14083?": {
+"small": [
+"delivery",
+0.84
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-26781": {
+"small": [
+"payment",
+0.82
+],
+"large": [
+"payment",
+0.95
+]
+},
+"sd-50270 return korbo, rice cooker pochondo hoy nai": {
+"small": [
+"refund",
+0.84
+],
+"large": [
+"refund",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-29172": {
+"small": [
+"payment",
+0.96
+],
+"large": [
+"payment",
+0.95
+]
+},
+"amar order sd-22459 kobe pabo?": {
+"small": [
+"delivery",
+0.89
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"apnader office kobe khola?": {
+"small": [
+"other",
+0.81
+],
+"large": [
+"other",
+0.95
+]
+},
+"sd-48398 return korbo, ব্লেন্ডার pochondo hoy nai": {
+"small": [
+"refund",
+0.88
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rice cooker ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-69392": {
+"small": [
+"refund",
+0.87
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-70927 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.81
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"keyboard er warranty koto din?": {
+"small": [
+"product",
+0.87
+],
+"large": [
+"product",
+0.95
+]
+},
+"where is my order sd-80239?": {
+"small": [
+"delivery",
+0.99
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"i want my money back for sd-96860": {
+"small": [
+"refund",
+0.87
+],
+"large": [
+"refund",
+0.95
+]
+},
+"i want my money back for sd-87184": {
+"small": [
+"refund",
+0.83
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-78808 er jonno": {
+"small": [
+"delivery",
+0.96
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"headphone কি stock-এ আছে?": {
+"small": [
+"product",
+0.83
+],
+"large": [
+"product",
+0.95
+]
+},
+"refund kobe ashbe sd-49420?": {
+"small": [
+"refund",
+0.84
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-36695?": {
+"small": [
+"delivery",
+0.97
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-43853 er jonno": {
+"small": [
+"delivery",
+0.89
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-16497 kobe pabo?": {
+"small": [
+"delivery",
+0.61
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-78140 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.91
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-17346 er jonno": {
+"small": [
+"delivery",
+0.94
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-45405 er jonno": {
+"small": [
+"delivery",
+0.82
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-42809 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.83
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-16284?": {
+"small": [
+"delivery",
+0.98
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"i want my money back for sd-85999": {
+"small": [
+"product",
+0.69
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"শাড়ি er dam koto?": {
+"small": [
+"product",
+0.88
+],
+"large": [
+"product",
+0.95
+]
+},
+"জুতা er warranty koto din?": {
+"small": [
+"product",
+0.82
+],
+"large": [
+"product",
+0.95
+]
+},
+"refund kobe ashbe sd-77045?": {
+"small": [
+"refund",
+0.83
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-95379 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.93
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-29376 er jonno": {
+"small": [
+"delivery",
+0.82
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-85363?": {
+"small": [
+"delivery",
+0.96
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"keyboard er dam koto?": {
+"small": [
+"product",
+0.92
+],
+"large": [
+"product",
+0.95
+]
+},
+"sd-68550 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.74
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-32609 kobe pabo?": {
+"small": [
+"delivery",
+0.91
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-27157 er jonno": {
+"small": [
+"delivery",
+0.9
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-57537?": {
+"small": [
+"delivery",
+0.87
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-40433 return korbo, headphone pochondo hoy nai": {
+"small": [
+"refund",
+0.82
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-23370 kobe pabo?": {
+"small": [
+"delivery",
+0.87
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-84832?": {
+"small": [
+"refund",
+0.57
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-90284 return korbo, keyboard pochondo hoy nai": {
+"small": [
+"delivery",
+0.56
+],
+"large": [
+"refund",
+0.95
+]
+},
+"bkash e taka kete nise but sd-83082 confirm hoy nai": {
+"small": [
+"payment",
+0.86
+],
+"large": [
+"payment",
+0.95
+]
+},
+"rider phone dhore na, sd-30595 er jonno": {
+"small": [
+"delivery",
+0.86
+],
+"large": [
+"other",
+0.95
+]
+},
+"sd-89259 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-38747 return korbo, জুতা pochondo hoy nai": {
+"small": [
+"refund",
+0.85
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-78307 return korbo, জুতা pochondo hoy nai": {
+"small": [
+"refund",
+0.97
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-72783?": {
+"small": [
+"delivery",
+0.47
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-49517 kobe pabo?": {
+"small": [
+"delivery",
+0.81
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-42039 er jonno": {
+"small": [
+"delivery",
+0.99
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-60747 kobe pabo?": {
+"small": [
+"delivery",
+0.84
+],
+"large": [
+"payment",
+0.95
+]
+},
+"amar order sd-65686 kobe pabo?": {
+"small": [
+"delivery",
+0.97
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-28580 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.42
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"power bank niye ekta video banaite chai": {
+"small": [
+"other",
+0.91
+],
+"large": [
+"other",
+0.95
+]
+},
+"i want my money back for sd-29318": {
+"small": [
+"refund",
+0.73
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-32679 kobe pabo?": {
+"small": [
+"delivery",
+0.8
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"ব্লেন্ডার ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-70960": {
+"small": [
+"refund",
+0.86
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-43604?": {
+"small": [
+"payment",
+0.58
+],
+"large": [
+"refund",
+0.95
+]
+},
+"can i pay for headphone by card?": {
+"small": [
+"payment",
+0.89
+],
+"large": [
+"payment",
+0.95
+]
+},
+"amar order sd-40733 kobe pabo?": {
+"small": [
+"delivery",
+0.8
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-19497 kobe pabo?": {
+"small": [
+"delivery",
+0.51
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"does the শাড়ি come in black?": {
+"small": [
+"product",
+0.85
+],
+"large": [
+"product",
+0.95
+]
+},
+"bkash e taka kete nise but sd-67171 confirm hoy nai": {
+"small": [
+"payment",
+0.97
+],
+"large": [
+"payment",
+0.95
+]
+},
+"lamp কি cash on delivery দেওয়া যাবে?": {
+"small": [
+"payment",
+0.97
+],
+"large": [
+"payment",
+0.95
+]
+},
+"rider phone dhore na, sd-25425 er jonno": {
+"small": [
+"delivery",
+0.85
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"bkash e taka kete nise but sd-53330 confirm hoy nai": {
+"small": [
+"product",
+0.62
+],
+"large": [
+"payment",
+0.95
+]
+},
+"where is my order sd-18633?": {
+"small": [
+"delivery",
+0.81
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-57741 er jonno": {
+"small": [
+"delivery",
+0.86
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-92476?": {
+"small": [
+"refund",
+0.8
+],
+"large": [
+"refund",
+0.95
+]
+},
+"bkash e taka kete nise but sd-90637 confirm hoy nai": {
+"small": [
+"payment",
+0.95
+],
+"large": [
+"payment",
+0.95
+]
+},
+"amar order sd-72239 kobe pabo?": {
+"small": [
+"refund",
+0.63
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"i want my money back for sd-62824": {
+"small": [
+"refund",
+0.81
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-72084 er jonno": {
+"small": [
+"delivery",
+0.87
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-73786 এখনো আসেনি কেন?": {
+"small": [
+"product",
+0.5
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-43740": {
+"small": [
+"other",
+0.45
+],
+"large": [
+"payment",
+0.95
+]
+},
+"sd-37685 return korbo, ব্লেন্ডার pochondo hoy nai": {
+"small": [
+"refund",
+0.95
+],
+"large": [
+"refund",
+0.95
+]
+},
+"power bank er warranty koto din?": {
+"small": [
+"product",
+0.91
+],
+"large": [
+"other",
+0.95
+]
+},
+"refund kobe ashbe sd-12193?": {
+"small": [
+"refund",
+0.82
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-66837 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.84
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-57806 return korbo, keyboard pochondo hoy nai": {
+"small": [
+"refund",
+0.91
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-52567 er jonno": {
+"small": [
+"delivery",
+0.9
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-70664?": {
+"small": [
+"refund",
+0.87
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-32044 er jonno": {
+"small": [
+"delivery",
+0.49
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-96146?": {
+"small": [
+"refund",
+0.97
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-25429 kobe pabo?": {
+"small": [
+"delivery",
+0.84
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"bkash e taka kete nise but sd-97235 confirm hoy nai": {
+"small": [
+"payment",
+0.7
+],
+"large": [
+"payment",
+0.95
+]
+},
+"rider phone dhore na, sd-56279 er jonno": {
+"small": [
+"delivery",
+0.81
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-56644 kobe pabo?": {
+"small": [
+"delivery",
+0.86
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-87598?": {
+"small": [
+"delivery",
+0.96
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-96431 er jonno": {
+"small": [
+"delivery",
+0.88
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"can i pay for rice cooker by card?": {
+"small": [
+"payment",
+0.91
+],
+"large": [
+"payment",
+0.95
+]
+},
+"sd-81238 return korbo, lamp pochondo hoy nai": {
+"small": [
+"refund",
+0.96
+],
+"large": [
+"refund",
+0.95
+]
+},
+"শাড়ি ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-11754": {
+"small": [
+"delivery",
+0.57
+],
+"large": [
+"other",
+0.95
+]
+},
+"i want my money back for sd-18992": {
+"small": [
+"refund",
+0.89
+],
+"large": [
+"refund",
+0.95
+]
+},
+"ব্লেন্ডার niye ekta video banaite chai": {
+"small": [
+"other",
+0.84
+],
+"large": [
+"other",
+0.95
+]
+},
+"rider phone dhore na, sd-78571 er jonno": {
+"small": [
+"delivery",
+0.44
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"bkash e taka kete nise but sd-55065 confirm hoy nai": {
+"small": [
+"payment",
+0.95
+],
+"large": [
+"payment",
+0.95
+]
+},
+"power bank ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-41448": {
+"small": [
+"refund",
+0.82
+],
+"large": [
+"refund",
+0.95
+]
+},
+"keyboard ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-63788": {
+"small": [
+"refund",
+0.85
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-94323 er jonno": {
+"small": [
+"delivery",
+0.93
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-15619?": {
+"small": [
+"refund",
+0.82
+],
+"large": [
+"refund",
+0.95
+]
+},
+"bkash e taka kete nise but sd-55971 confirm hoy nai": {
+"small": [
+"payment",
+0.81
+],
+"large": [
+"payment",
+0.95
+]
+},
+"headphone ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-87671": {
+"small": [
+"refund",
+0.89
+],
+"large": [
+"refund",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-19259": {
+"small": [
+"other",
+0.42
+],
+"large": [
+"payment",
+0.95
+]
+},
+"where is my order sd-50294?": {
+"small": [
+"delivery",
+0.75
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"can i pay for power bank by card?": {
+"small": [
+"product",
+0.83
+],
+"large": [
+"payment",
+0.95
+]
+},
+"ব্লেন্ডার ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-27251": {
+"small": [
+"refund",
+0.84
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-97542?": {
+"small": [
+"delivery",
+0.93
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-89656 er jonno": {
+"small": [
+"delivery",
+0.93
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"i want my money back for sd-73115": {
+"small": [
+"refund",
+0.98
+],
+"large": [
+"refund",
+0.95
+]
+},
+"i want my money back for sd-50991": {
+"small": [
+"refund",
+0.97
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-31244 er jonno": {
+"small": [
+"delivery",
+0.9
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"শাড়ি ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-13905": {
+"small": [
+"refund",
+0.52
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-72446?": {
+"small": [
+"delivery",
+0.83
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-76287 er jonno": {
+"small": [
+"delivery",
+0.81
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-22858?": {
+"small": [
+"delivery",
+0.86
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"bkash e taka kete nise but sd-32125 confirm hoy nai": {
+"small": [
+"payment",
+0.82
+],
+"large": [
+"payment",
+0.95
+]
+},
+"i want my money back for sd-38028": {
+"small": [
+"refund",
+0.81
+],
+"large": [
+"refund",
+0.95
+]
+},
+"headphone কি cash on delivery দেওয়া যাবে?": {
+"small": [
+"payment",
+0.86
+],
+"large": [
+"payment",
+0.95
+]
+},
+"where is my order sd-37324?": {
+"small": [
+"delivery",
+0.89
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"bkash e taka kete nise but sd-76071 confirm hoy nai": {
+"small": [
+"payment",
+0.98
+],
+"large": [
+"payment",
+0.95
+]
+},
+"rider phone dhore na, sd-51607 er jonno": {
+"small": [
+"delivery",
+0.85
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"headphone ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-76767": {
+"small": [
+"refund",
+0.88
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-36431?": {
+"small": [
+"product",
+0.71
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"lamp ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-25716": {
+"small": [
+"refund",
+0.91
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-51861?": {
+"small": [
+"refund",
+0.87
+],
+"large": [
+"refund",
+0.95
+]
+},
+"headphone er warranty koto din?": {
+"small": [
+"product",
+0.92
+],
+"large": [
+"product",
+0.95
+]
+},
+"sd-20263 return korbo, keyboard pochondo hoy nai": {
+"small": [
+"refund",
+0.95
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-77563?": {
+"small": [
+"refund",
+0.81
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-70993 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"lamp er warranty koto din?": {
+"small": [
+"product",
+0.81
+],
+"large": [
+"product",
+0.95
+]
+},
+"sd-17793 return korbo, keyboard pochondo hoy nai": {
+"small": [
+"refund",
+0.84
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-95344 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.93
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-21906 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.87
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-13574?": {
+"small": [
+"refund",
+0.9
+],
+"large": [
+"refund",
+0.95
+]
+},
+"headphone ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-82093": {
+"small": [
+"payment",
+0.77
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-50779 kobe pabo?": {
+"small": [
+"delivery",
+0.92
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-68205 kobe pabo?": {
+"small": [
+"delivery",
+0.98
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-49696 kobe pabo?": {
+"small": [
+"delivery",
+0.89
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-19889?": {
+"small": [
+"refund",
+0.96
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-19344?": {
+"small": [
+"refund",
+0.86
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-80581 er jonno": {
+"small": [
+"delivery",
+0.81
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-16784 er jonno": {
+"small": [
+"delivery",
+0.82
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"ব্লেন্ডার ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-57221": {
+"small": [
+"refund",
+0.8
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-45341?": {
+"small": [
+"payment",
+0.69
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-86139 kobe pabo?": {
+"small": [
+"delivery",
+0.8
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"can i pay for ব্লেন্ডার by card?": {
+"small": [
+"payment",
+0.87
+],
+"large": [
+"payment",
+0.95
+]
+},
+"where is my order sd-42595?": {
+"small": [
+"delivery",
+0.87
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-98118 er jonno": {
+"small": [
+"delivery",
+0.9
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rice cooker ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-79468": {
+"small": [
+"refund",
+0.97
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-15471 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.82
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-86093 return korbo, keyboard pochondo hoy nai": {
+"small": [
+"refund",
+0.97
+],
+"large": [
+"refund",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-29232": {
+"small": [
+"payment",
+0.46
+],
+"large": [
+"payment",
+0.95
+]
+},
+"refund kobe ashbe sd-16223?": {
+"small": [
+"refund",
+0.51
+],
+"large": [
+"refund",
+0.95
+]
+},
+"bkash e taka kete nise but sd-59647 confirm hoy nai": {
+"small": [
+"payment",
+0.89
+],
+"large": [
+"payment",
+0.95
+]
+},
+"where is my order sd-42094?": {
+"small": [
+"delivery",
+0.96
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"bkash e taka kete nise but sd-97833 confirm hoy nai": {
+"small": [
+"payment",
+0.87
+],
+"large": [
+"payment",
+0.95
+]
+},
+"amar order sd-99269 kobe pabo?": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"শাড়ি ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-88808": {
+"small": [
+"product",
+0.38
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-17942 return korbo, lamp pochondo hoy nai": {
+"small": [
+"refund",
+0.97
+],
+"large": [
+"refund",
+0.95
+]
+},
+"bkash e taka kete nise but sd-88380 confirm hoy nai": {
+"small": [
+"payment",
+0.92
+],
+"large": [
+"payment",
+0.95
+]
+},
+"amar order sd-78612 kobe pabo?": {
+"small": [
+"delivery",
+0.86
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-42477 এখনো আসেনি কেন?": {
+"small": [
+"payment",
+0.76
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"i want my money back for sd-60230": {
+"small": [
+"refund",
+0.99
+],
+"large": [
+"refund",
+0.95
+]
+},
+"bkash e taka kete nise but sd-44039 confirm hoy nai": {
+"small": [
+"payment",
+0.92
+],
+"large": [
+"payment",
+0.95
+]
+},
+"refund kobe ashbe sd-45228?": {
+"small": [
+"refund",
+0.89
+],
+"large": [
+"product",
+0.95
+]
+},
+"sd-47639 return korbo, power bank pochondo hoy nai": {
+"small": [
+"refund",
+0.87
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-87204 kobe pabo?": {
+"small": [
+"delivery",
+0.81
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-13745 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.87
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-79789 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.92
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-40471 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.94
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-24008?": {
+"small": [
+"refund",
+0.87
+],
+"large": [
+"refund",
+0.95
+]
+},
+"does the rice cooker come in black?": {
+"small": [
+"product",
+0.78
+],
+"large": [
+"product",
+0.95
+]
+},
+"keyboard ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-26408": {
+"small": [
+"refund",
+0.88
+],
+"large": [
+"refund",
+0.95
+]
+},
+"does the lamp come in black?": {
+"small": [
+"product",
+0.98
+],
+"large": [
+"product",
+0.95
+]
+},
+"জুতা ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-76756": {
+"small": [
+"refund",
+0.82
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-55401 kobe pabo?": {
+"small": [
+"delivery",
+0.8
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-78358?": {
+"small": [
+"delivery",
+0.97
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-72052?": {
+"small": [
+"delivery",
+0.57
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"bkash e taka kete nise but sd-27992 confirm hoy nai": {
+"small": [
+"payment",
+0.82
+],
+"large": [
+"payment",
+0.95
+]
+},
+"refund kobe ashbe sd-82545?": {
+"small": [
+"delivery",
+0.36
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-83244 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.84
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"শাড়ি ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-62507": {
+"small": [
+"refund",
+0.87
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-86313 er jonno": {
+"small": [
+"delivery",
+0.86
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"i want my money back for sd-41706": {
+"small": [
+"refund",
+0.83
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-92313 kobe pabo?": {
+"small": [
+"delivery",
+0.92
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-84681 er jonno": {
+"small": [
+"delivery",
+0.96
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-58094": {
+"small": [
+"payment",
+0.9
+],
+"large": [
+"payment",
+0.95
+]
+},
+"where is my order sd-50923?": {
+"small": [
+"delivery",
+0.64
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"i want my money back for sd-86698": {
+"small": [
+"refund",
+0.9
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-86736 kobe pabo?": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"শাড়ি কি cash on delivery দেওয়া যাবে?": {
+"small": [
+"payment",
+0.9
+],
+"large": [
+"payment",
+0.95
+]
+},
+"rider phone dhore na, sd-90718 er jonno": {
+"small": [
+"other",
+0.65
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-31803?": {
+"small": [
+"refund",
+0.83
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rice cooker কি stock-এ আছে?": {
+"small": [
+"product",
+0.78
+],
+"large": [
+"product",
+0.95
+]
+},
+"refund kobe ashbe sd-82459?": {
+"small": [
+"product",
+0.44
+],
+"large": [
+"product",
+0.95
+]
+},
+"where is my order sd-30893?": {
+"small": [
+"delivery",
+0.88
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-93270?": {
+"small": [
+"refund",
+0.9
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-75112?": {
+"small": [
+"refund",
+0.87
+],
+"large": [
+"other",
+0.95
+]
+},
+"i want my money back for sd-78534": {
+"small": [
+"refund",
+0.94
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-46120 kobe pabo?": {
+"small": [
+"refund",
+0.77
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"i want my money back for sd-30752": {
+"small": [
+"refund",
+0.84
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-69664?": {
+"small": [
+"delivery",
+0.82
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-66360": {
+"small": [
+"payment",
+0.96
+],
+"large": [
+"payment",
+0.95
+]
+},
+"rider phone dhore na, sd-43158 er jonno": {
+"small": [
+"delivery",
+0.97
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-74518 kobe pabo?": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-56721 er jonno": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-78252 er jonno": {
+"small": [
+"delivery",
+0.9
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rice cooker ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-61827": {
+"small": [
+"payment",
+0.8
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-18847?": {
+"small": [
+"refund",
+0.95
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-47677 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.91
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-41384?": {
+"small": [
+"refund",
+0.97
+],
+"large": [
+"refund",
+0.95
+]
+},
+"ব্লেন্ডার ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-66256": {
+"small": [
+"refund",
+0.94
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-46471 kobe pabo?": {
+"small": [
+"delivery",
+0.81
+],
+"large": [
+"refund",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-74986": {
+"small": [
+"payment",
+0.68
+],
+"large": [
+"payment",
+0.95
+]
+},
+"bkash e taka kete nise but sd-88561 confirm hoy nai": {
+"small": [
+"payment",
+0.98
+],
+"large": [
+"payment",
+0.95
+]
+},
+"where is my order sd-41733?": {
+"small": [
+"delivery",
+0.88
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-93877 kobe pabo?": {
+"small": [
+"delivery",
+0.97
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-21675": {
+"small": [
+"payment",
+0.87
+],
+"large": [
+"payment",
+0.95
+]
+},
+"sd-62451 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.85
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"lamp er dam koto?": {
+"small": [
+"other",
+0.38
+],
+"large": [
+"product",
+0.95
+]
+},
+"refund kobe ashbe sd-41814?": {
+"small": [
+"refund",
+0.86
+],
+"large": [
+"refund",
+0.95
+]
+},
+"keyboard ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-53174": {
+"small": [
+"delivery",
+0.66
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-64952 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.93
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-77505?": {
+"small": [
+"delivery",
+0.96
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-67118 return korbo, শাড়ি pochondo hoy nai": {
+"small": [
+"refund",
+0.89
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-72796?": {
+"small": [
+"refund",
+0.9
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-17923 return korbo, ব্লেন্ডার pochondo hoy nai": {
+"small": [
+"refund",
+0.86
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"i want my money back for sd-78958": {
+"small": [
+"refund",
+0.92
+],
+"large": [
+"refund",
+0.95
+]
+},
+"keyboard কি cash on delivery দেওয়া যাবে?": {
+"small": [
+"payment",
+0.93
+],
+"large": [
+"payment",
+0.95
+]
+},
+"refund kobe ashbe sd-20379?": {
+"small": [
+"other",
+0.49
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-77598?": {
+"small": [
+"other",
+0.68
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-32580 er jonno": {
+"small": [
+"delivery",
+0.89
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-14495": {
+"small": [
+"payment",
+0.87
+],
+"large": [
+"payment",
+0.95
+]
+},
+"where is my order sd-37114?": {
+"small": [
+"delivery",
+0.83
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-20402?": {
+"small": [
+"refund",
+0.64
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"lamp ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-70531": {
+"small": [
+"refund",
+0.95
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-55375?": {
+"small": [
+"delivery",
+0.98
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-36812?": {
+"small": [
+"delivery",
+0.84
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-78535?": {
+"small": [
+"refund",
+0.83
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-35260 return korbo, lamp pochondo hoy nai": {
+"small": [
+"refund",
+0.84
+],
+"large": [
+"refund",
+0.95
+]
+},
+"bkash e taka kete nise but sd-54348 confirm hoy nai": {
+"small": [
+"payment",
+0.81
+],
+"large": [
+"payment",
+0.95
+]
+},
+"headphone niye ekta video banaite chai": {
+"small": [
+"other",
+0.81
+],
+"large": [
+"other",
+0.95
+]
+},
+"i want my money back for sd-88261": {
+"small": [
+"refund",
+0.88
+],
+"large": [
+"refund",
+0.95
+]
+},
+"headphone ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-25711": {
+"small": [
+"refund",
+0.84
+],
+"large": [
+"refund",
+0.95
+]
+},
+"lamp ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-21165": {
+"small": [
+"refund",
+0.91
+],
+"large": [
+"refund",
+0.95
+]
+},
+"জুতা ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-77392": {
+"small": [
+"refund",
+0.9
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-61457 return korbo, ব্লেন্ডার pochondo hoy nai": {
+"small": [
+"refund",
+0.83
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-38979?": {
+"small": [
+"payment",
+0.83
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-41379 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.86
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-21088?": {
+"small": [
+"delivery",
+0.82
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-91779 er jonno": {
+"small": [
+"delivery",
+0.83
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"keyboard ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-68766": {
+"small": [
+"refund",
+0.89
+],
+"large": [
+"refund",
+0.95
+]
+},
+"headphone ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-88429": {
+"small": [
+"refund",
+0.94
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-50850 er jonno": {
+"small": [
+"delivery",
+0.8
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-55407?": {
+"small": [
+"refund",
+0.51
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-87601?": {
+"small": [
+"delivery",
+0.83
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-48189 kobe pabo?": {
+"small": [
+"delivery",
+0.86
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-60652 kobe pabo?": {
+"small": [
+"delivery",
+0.61
+],
+"large": [
+"product",
+0.95
+]
+},
+"জুতা ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-13102": {
+"small": [
+"refund",
+0.9
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-14766?": {
+"small": [
+"refund",
+0.81
+],
+"large": [
+"refund",
+0.95
+]
+},
+"bkash e taka kete nise but sd-21877 confirm hoy nai": {
+"small": [
+"payment",
+0.86
+],
+"large": [
+"payment",
+0.95
+]
+},
+"amar order sd-93111 kobe pabo?": {
+"small": [
+"delivery",
+0.84
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-39381 er jonno": {
+"small": [
+"delivery",
+0.8
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-78176 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.94
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-79141 er jonno": {
+"small": [
+"delivery",
+0.9
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-73220?": {
+"small": [
+"delivery",
+0.84
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-21046 return korbo, keyboard pochondo hoy nai": {
+"small": [
+"refund",
+0.81
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rice cooker ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-38583": {
+"small": [
+"payment",
+0.69
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-51078 kobe pabo?": {
+"small": [
+"refund",
+0.36
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rice cooker ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-84724": {
+"small": [
+"refund",
+0.92
+],
+"large": [
+"refund",
+0.95
+]
+},
+"i want my money back for sd-42270": {
+"small": [
+"product",
+0.38
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-81382?": {
+"small": [
+"refund",
+0.99
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-90296 kobe pabo?": {
+"small": [
+"delivery",
+0.98
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"bkash e taka kete nise but sd-99310 confirm hoy nai": {
+"small": [
+"payment",
+0.89
+],
+"large": [
+"payment",
+0.95
+]
+},
+"sd-32953 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-84300?": {
+"small": [
+"refund",
+0.87
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-92782 return korbo, headphone pochondo hoy nai": {
+"small": [
+"refund",
+0.55
+],
+"large": [
+"refund",
+0.95
+]
+},
+"bkash e taka kete nise but sd-63413 confirm hoy nai": {
+"small": [
+"payment",
+0.97
+],
+"large": [
+"payment",
+0.95
+]
+},
+"amar order sd-93142 kobe pabo?": {
+"small": [
+"delivery",
+0.81
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-63814 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.47
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-55020 kobe pabo?": {
+"small": [
+"delivery",
+0.82
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-94876?": {
+"small": [
+"refund",
+0.97
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-90754 return korbo, lamp pochondo hoy nai": {
+"small": [
+"refund",
+0.91
+],
+"large": [
+"refund",
+0.95
+]
+},
+"bkash e taka kete nise but sd-20305 confirm hoy nai": {
+"small": [
+"payment",
+0.83
+],
+"large": [
+"payment",
+0.95
+]
+},
+"জুতা ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-13808": {
+"small": [
+"refund",
+0.98
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-15289 er jonno": {
+"small": [
+"refund",
+0.58
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-20155 er jonno": {
+"small": [
+"delivery",
+0.99
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"ব্লেন্ডার ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-42099": {
+"small": [
+"refund",
+0.87
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-53367 er jonno": {
+"small": [
+"refund",
+0.56
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"keyboard ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-39379": {
+"small": [
+"refund",
+0.86
+],
+"large": [
+"refund",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-10872": {
+"small": [
+"delivery",
+0.36
+],
+"large": [
+"payment",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-72714": {
+"small": [
+"payment",
+0.8
+],
+"large": [
+"payment",
+0.95
+]
+},
+"sd-14680 return korbo, keyboard pochondo hoy nai": {
+"small": [
+"refund",
+0.96
+],
+"large": [
+"refund",
+0.95
+]
+},
+"headphone ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-60670": {
+"small": [
+"refund",
+0.72
+],
+"large": [
+"refund",
+0.95
+]
+},
+"bkash e taka kete nise but sd-22510 confirm hoy nai": {
+"small": [
+"payment",
+0.85
+],
+"large": [
+"payment",
+0.95
+]
+},
+"sd-11971 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.91
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-74276 er jonno": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-72854?": {
+"small": [
+"payment",
+0.52
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-80555?": {
+"small": [
+"delivery",
+0.72
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"keyboard ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-87737": {
+"small": [
+"refund",
+0.91
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-52307?": {
+"small": [
+"delivery",
+0.98
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-80516?": {
+"small": [
+"product",
+0.81
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-98757 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.88
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"power bank ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-31897": {
+"small": [
+"refund",
+0.58
+],
+"large": [
+"refund",
+0.95
+]
+},
+"ব্লেন্ডার ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-37092": {
+"small": [
+"refund",
+0.97
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-80319 er jonno": {
+"small": [
+"delivery",
+0.92
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-19595 kobe pabo?": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-98267 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.92
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-52612 এখনো আসেনি কেন?": {
+"small": [
+"refund",
+0.77
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-56303 kobe pabo?": {
+"small": [
+"delivery",
+0.96
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-16537?": {
+"small": [
+"refund",
+0.98
+],
+"large": [
+"refund",
+0.95
+]
+},
+"i want my money back for sd-94735": {
+"small": [
+"refund",
+0.97
+],
+"large": [
+"refund",
+0.95
+]
+},
+"i want my money back for sd-81086": {
+"small": [
+"delivery",
+0.82
+],
+"large": [
+"refund",
+0.95
+]
+},
+"where is my order sd-74809?": {
+"small": [
+"delivery",
+0.54
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-29817 return korbo, lamp pochondo hoy nai": {
+"small": [
+"refund",
+0.94
+],
+"large": [
+"refund",
+0.95
+]
+},
+"ব্লেন্ডার কি stock-এ আছে?": {
+"small": [
+"product",
+0.98
+],
+"large": [
+"product",
+0.95
+]
+},
+"refund kobe ashbe sd-37223?": {
+"small": [
+"refund",
+0.94
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-93229 kobe pabo?": {
+"small": [
+"delivery",
+0.83
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"amar order sd-89404 kobe pabo?": {
+"small": [
+"delivery",
+0.98
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-84859 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.8
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-11969 return korbo, জুতা pochondo hoy nai": {
+"small": [
+"refund",
+0.99
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-38425 er jonno": {
+"small": [
+"delivery",
+0.91
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-10529?": {
+"small": [
+"refund",
+0.89
+],
+"large": [
+"refund",
+0.95
+]
+},
+"জুতা ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-83744": {
+"small": [
+"refund",
+0.97
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-51551 return korbo, power bank pochondo hoy nai": {
+"small": [
+"refund",
+0.85
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-52990 er jonno": {
+"small": [
+"delivery",
+0.63
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-11137?": {
+"small": [
+"refund",
+0.73
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"i want my money back for sd-83900": {
+"small": [
+"refund",
+0.88
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-44598 er jonno": {
+"small": [
+"delivery",
+0.91
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"bkash e taka kete nise but sd-59329 confirm hoy nai": {
+"small": [
+"payment",
+0.92
+],
+"large": [
+"payment",
+0.95
+]
+},
+"where is my order sd-33348?": {
+"small": [
+"delivery",
+0.82
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-38619?": {
+"small": [
+"refund",
+0.91
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-95851 return korbo, lamp pochondo hoy nai": {
+"small": [
+"other",
+0.54
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-12207?": {
+"small": [
+"refund",
+0.67
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-56941 kobe pabo?": {
+"small": [
+"delivery",
+0.87
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"refund kobe ashbe sd-54914?": {
+"small": [
+"product",
+0.45
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-75828 er jonno": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"rider phone dhore na, sd-50274 er jonno": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"lamp ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-11424": {
+"small": [
+"refund",
+0.89
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-56016 er jonno": {
+"small": [
+"delivery",
+0.92
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-30319 এখনো আসেনি কেন?": {
+"small": [
+"payment",
+0.6
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-59342 return korbo, rice cooker pochondo hoy nai": {
+"small": [
+"refund",
+0.87
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-16970?": {
+"small": [
+"delivery",
+0.74
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-58948 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.9
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-57552 return korbo, rice cooker pochondo hoy nai": {
+"small": [
+"refund",
+0.85
+],
+"large": [
+"refund",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-78913": {
+"small": [
+"delivery",
+0.39
+],
+"large": [
+"payment",
+0.95
+]
+},
+"amar order sd-59163 kobe pabo?": {
+"small": [
+"delivery",
+0.81
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-92797?": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-80409": {
+"small": [
+"payment",
+0.87
+],
+"large": [
+"payment",
+0.95
+]
+},
+"refund kobe ashbe sd-93412?": {
+"small": [
+"refund",
+0.99
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-55450 এখনো আসেনি কেন?": {
+"small": [
+"delivery",
+0.94
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-19699": {
+"small": [
+"payment",
+0.86
+],
+"large": [
+"payment",
+0.95
+]
+},
+"দুইবার টাকা কেটেছে, sd-36584": {
+"small": [
+"payment",
+0.95
+],
+"large": [
+"payment",
+0.95
+]
+},
+"refund kobe ashbe sd-23891?": {
+"small": [
+"refund",
+0.83
+],
+"large": [
+"refund",
+0.95
+]
+},
+"sd-60631 return korbo, শাড়ি pochondo hoy nai": {
+"small": [
+"other",
+0.49
+],
+"large": [
+"refund",
+0.95
+]
+},
+"জুতা ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-55510": {
+"small": [
+"refund",
+0.81
+],
+"large": [
+"refund",
+0.95
+]
+},
+"rider phone dhore na, sd-27145 er jonno": {
+"small": [
+"delivery",
+0.93
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"where is my order sd-78938?": {
+"small": [
+"delivery",
+0.95
+],
+"large": [
+"delivery",
+0.95
+]
+},
+"sd-37394 return korbo, rice cooker pochondo hoy nai": {
+"small": [
+"refund",
+0.55
+],
+"large": [
+"refund",
+0.95
+]
+},
+"i want my money back for sd-57125": {
+"small": [
+"refund",
+0.8
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-97306?": {
+"small": [
+"refund",
+0.81
+],
+"large": [
+"refund",
+0.95
+]
+},
+"bkash e taka kete nise but sd-67069 confirm hoy nai": {
+"small": [
+"payment",
+0.97
+],
+"large": [
+"payment",
+0.95
+]
+},
+"bkash e taka kete nise but sd-82448 confirm hoy nai": {
+"small": [
+"payment",
+0.81
+],
+"large": [
+"payment",
+0.95
+]
+},
+"rice cooker ভাঙা পেয়েছি, টাকা ফেরত চাই। sd-87753": {
+"small": [
+"refund",
+0.49
+],
+"large": [
+"refund",
+0.95
+]
+},
+"i want my money back for sd-52263": {
+"small": [
+"refund",
+0.86
+],
+"large": [
+"refund",
+0.95
+]
+},
+"refund kobe ashbe sd-72139?": {
+"small": [
+"refund",
+0.84
+],
+"large": [
+"refund",
+0.95
+]
+},
+"amar order sd-82166 kobe pabo?": {
+"small": [
+"delivery",
+0.94
+],
+"large": [
+"delivery",
+0.95
+]
+}
+}

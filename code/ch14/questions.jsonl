@@ -1,0 +1,30 @@
+{"id": "Q-01", "kind": "bn", "question": "ক্লাস কম করলে কি পরীক্ষা দিতে দেবে?", "answers": ["H-01"]}
+{"id": "Q-02", "kind": "bn", "question": "জ্বরে পড়ে এক সপ্তাহ আসতে পারিনি, কী জমা দেব?", "answers": ["H-02"]}
+{"id": "Q-03", "kind": "bn", "question": "নম্বর কম এসেছে মনে হচ্ছে, খাতা আবার দেখাতে চাই", "answers": ["H-04"]}
+{"id": "Q-04", "kind": "bn", "question": "টাকা একবারে দিতে পারছি না, ভাগ করে দেওয়া যাবে?", "answers": ["H-07"]}
+{"id": "Q-05", "kind": "bn", "question": "আইডি কার্ড খুঁজে পাচ্ছি না", "answers": ["H-11"]}
+{"id": "Q-06", "kind": "bn", "question": "সিনিয়ররা বিরক্ত করছে, কাকে বলব?", "answers": ["H-19"]}
+{"id": "Q-07", "kind": "bn", "question": "ভালো রেজাল্ট করলে বেতনে ছাড় আছে?", "answers": ["H-09"]}
+{"id": "Q-08", "kind": "bn", "question": "অন্য বিভাগে যেতে চাই", "answers": ["H-22"]}
+{"id": "Q-09", "kind": "bn", "question": "অ্যাসাইনমেন্টে বন্ধুর লেখা নকল করলে কী হয়?", "answers": ["H-25"]}
+{"id": "Q-10", "kind": "bn", "question": "হঠাৎ অসুস্থ হলে ক্যাম্পাসে চিকিৎসা পাব?", "answers": ["H-28"]}
+{"id": "Q-11", "kind": "en", "question": "When does the library close?", "answers": ["H-12"]}
+{"id": "Q-12", "kind": "en", "question": "I lost a book I borrowed. What do I pay?", "answers": ["H-14"]}
+{"id": "Q-13", "kind": "en", "question": "Can I use my phone during the exam?", "answers": ["H-05"]}
+{"id": "Q-14", "kind": "en", "question": "What happens if I pay my fees late?", "answers": ["H-08"]}
+{"id": "Q-15", "kind": "en", "question": "My family cannot afford the fees this term", "answers": ["H-10"]}
+{"id": "Q-16", "kind": "en", "question": "How do I get my marksheet for a job application?", "answers": ["H-23"]}
+{"id": "Q-17", "kind": "en", "question": "I want to take a semester off", "answers": ["H-24"]}
+{"id": "Q-18", "kind": "en", "question": "Can I cook in my hostel room?", "answers": ["H-17"]}
+{"id": "Q-19", "kind": "bl", "question": "library koyta porjonto khola?", "answers": ["H-12"]}
+{"id": "Q-20", "kind": "bl", "question": "ID card hariye geche, ki korbo?", "answers": ["H-11"]}
+{"id": "Q-21", "kind": "bl", "question": "fee deri kore dile fine koto?", "answers": ["H-08"]}
+{"id": "Q-22", "kind": "bl", "question": "attendance kom hole exam dite parbo?", "answers": ["H-01"]}
+{"id": "Q-23", "kind": "bl", "question": "department change korte cgpa koto lage?", "answers": ["H-22"]}
+{"id": "Q-24", "kind": "bl", "question": "password bhule gechi", "answers": ["H-29"]}
+{"id": "Q-25", "kind": "none", "question": "ক্যান্টিনে দুপুরের খাবারের দাম কত?", "answers": []}
+{"id": "Q-26", "kind": "none", "question": "Is there a swimming pool on campus?", "answers": []}
+{"id": "Q-27", "kind": "none", "question": "উপাচার্যের জন্মদিন কবে?", "answers": []}
+{"id": "Q-28", "kind": "none", "question": "How do I get a visa for Canada?", "answers": []}
+{"id": "Q-29", "kind": "none", "question": "আজ বৃষ্টি হবে?", "answers": []}
+{"id": "Q-30", "kind": "none", "question": "Which laptop should I buy?", "answers": []}

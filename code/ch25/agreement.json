@@ -1,0 +1,32 @@
+[
+  {
+    "version": 1,
+    "date": "2026-12-26",
+    "agreed": "Registrar's office, IT department, delivery team",
+    "files": {
+      "questions.jsonl": "56da5b48f257d7f3b12d08d3c11ab4e08f5216c2a25aebaef01f7505f1b2985a",
+      "rule.json": "9471188480b8f4563625d7cc515e5e14acf1ac09596e32f91b26d4084b185828",
+      "pass_mark.json": "8613644bfa30437f9805af757268e8455346cf4229d619480e4244a2d5a91867"
+    }
+  },
+  {
+    "version": 2,
+    "date": "2026-12-26",
+    "agreed": "Same parties: checker accepts Bangla answers to English questions",
+    "files": {
+      "questions.jsonl": "56da5b48f257d7f3b12d08d3c11ab4e08f5216c2a25aebaef01f7505f1b2985a",
+      "rule.json": "4daed6f51a613b67a654c66d5790d06639fcd62124429bf281ca6461ef10e459",
+      "pass_mark.json": "8613644bfa30437f9805af757268e8455346cf4229d619480e4244a2d5a91867"
+    }
+  },
+  {
+    "version": 3,
+    "date": "2026-12-26",
+    "agreed": "Same parties: \"no information\" is not a \"no\"",
+    "files": {
+      "questions.jsonl": "56da5b48f257d7f3b12d08d3c11ab4e08f5216c2a25aebaef01f7505f1b2985a",
+      "rule.json": "24648726cc0694aaa704ec2766eae1c028c5a5e3624f890923b0946a85622151",
+      "pass_mark.json": "8613644bfa30437f9805af757268e8455346cf4229d619480e4244a2d5a91867"
+    }
+  }
+]

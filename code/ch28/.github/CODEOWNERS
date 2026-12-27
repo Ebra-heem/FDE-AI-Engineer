@@ -1,0 +1,6 @@
+# The people who agreed on the exam must approve any change to it.
+/.github/                 @your-org/leads
+/code/ch28/gate.json      @your-org/leads @your-org/registrar
+/code/ch28/gate.py        @your-org/leads
+/code/ch28/baseline.json  @your-org/leads
+/code/ch26/golden.jsonl   @your-org/registrar

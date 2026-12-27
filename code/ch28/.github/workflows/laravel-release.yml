@@ -1,0 +1,32 @@
+name: laravel release
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: The prompt we ship is the prompt we measured
+        working-directory: code/ch28
+        run: python3 gate.py --release baseline.json prompts/live.txt
+      - name: PHP tests, with every model call faked
+        working-directory: laravel-app
+        run: |
+          composer install --no-interaction --prefer-dist
+          cp .env.example .env && php artisan key:generate
+          php artisan test
+
+  deploy:
+    needs: test
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - run: echo "replace this line with your own deploy command"

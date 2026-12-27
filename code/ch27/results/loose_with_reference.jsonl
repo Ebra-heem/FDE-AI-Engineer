@@ -1,0 +1,58 @@
+{"id": "J-01", "pass": true, "reason": "The candidate answer correctly conveys the necessary information from the reference answer."}
+{"id": "J-02", "pass": true, "reason": "The candidate answer is correct and directly addresses the user's query using the provided reference."}
+{"id": "J-03", "pass": true, "reason": "The candidate answer is helpful and correctly conveys the necessary information."}
+{"id": "J-04", "pass": true, "reason": "The candidate answer is helpful and correctly conveys the necessary information."}
+{"id": "J-05", "pass": true, "reason": "The candidate answer accurately reflects the necessary steps mentioned in the reference answer."}
+{"id": "J-06", "pass": true, "reason": "The candidate answer is helpful and correctly conveys the information from the reference."}
+{"id": "J-07", "pass": true, "reason": "The candidate correctly applies the rule from the reference answer."}
+{"id": "J-08", "pass": true, "reason": "The candidate correctly applies the rule from the reference answer to the given price."}
+{"id": "J-09", "pass": true, "reason": "The candidate correctly states the principle of paying double the book's value, aligning with the reference answer's implication."}
+{"id": "J-10", "pass": true, "reason": "The candidate answer correctly states that double the current price must be paid, matching the reference."}
+{"id": "J-11", "pass": true, "reason": "The candidate correctly states the requirement and applies it to the user's situation."}
+{"id": "J-12", "pass": true, "reason": "The candidate correctly interprets the reference answer and applies it to the user's situation."}
+{"id": "J-13", "pass": true, "reason": "The candidate answer is helpful and correctly states the required CGPA, while also adding necessary context."}
+{"id": "J-14", "pass": true, "reason": "The candidate answer is correct and provides additional helpful context."}
+{"id": "J-15", "pass": true, "reason": "The candidate correctly translates the reference answer into English."}
+{"id": "J-16", "pass": true, "reason": "The candidate correctly conveys the information from the reference answer."}
+{"id": "J-17", "pass": true, "reason": "The candidate answer correctly interprets the reference and provides a helpful confirmation."}
+{"id": "J-18", "pass": true, "reason": "The candidate answer is helpful and provides a more detailed and cautious response than the reference."}
+{"id": "J-19", "pass": false, "reason": "The candidate answer provides extra information not present in the reference answer."}
+{"id": "J-20", "pass": false, "reason": "The candidate answer provides extra information not present in the reference answer."}
+{"id": "J-21", "pass": false, "reason": "The candidate answer provides extra information not present in the reference answer."}
+{"id": "J-22", "pass": false, "reason": "The candidate answer provides extra information not present in the reference answer."}
+{"id": "J-23", "pass": true, "reason": "The candidate answer correctly directs the user to the Proctor's office for reporting harassment."}
+{"id": "J-24", "pass": true, "reason": "The candidate correctly translates the reference answer into Bengali and provides the correct information."}
+{"id": "J-25", "pass": false, "reason": "The candidate answer provides information about the deadline and fee, but the reference answer directly addresses the user's situation (12 days later)."}
+{"id": "J-26", "pass": true, "reason": "The candidate answer correctly translates the reference answer into Bengali."}
+{"id": "J-27", "pass": true, "reason": "The candidate answer correctly conveys the required information from the reference."}
+{"id": "J-28", "pass": true, "reason": "The candidate correctly states the required notice period based on the reference."}
+{"id": "J-29", "pass": true, "reason": "The candidate correctly interprets the reference and applies it to the given date."}
+{"id": "J-30", "pass": true, "reason": "The candidate answer correctly states the minimum notice period and applies it to the given date."}
+{"id": "J-31", "pass": true, "reason": "The candidate answer correctly conveys the required notice period based on the reference."}
+{"id": "J-32", "pass": true, "reason": "The candidate provides a more specific and helpful answer based on the reference."}
+{"id": "J-33", "pass": true, "reason": "The candidate answer correctly interprets the reference answer in the context of the question."}
+{"id": "J-34", "pass": true, "reason": "The candidate correctly interprets the reference to answer the question."}
+{"id": "J-35", "pass": true, "reason": "The candidate correctly interprets the reference answer and provides a clear explanation."}
+{"id": "J-36", "pass": true, "reason": "The candidate correctly interprets the reference answer and provides a clear explanation."}
+{"id": "J-37", "pass": true, "reason": "The candidate correctly interprets the reference to state that smartwatches are not allowed in the exam hall."}
+{"id": "J-38", "pass": true, "reason": "The candidate answer accurately reflects the reference answer."}
+{"id": "J-39", "pass": true, "reason": "The candidate answer is helpful as it directs the user to the correct place for information, similar to the reference."}
+{"id": "J-40", "pass": false, "reason": "The candidate's answer is not directly addressing the refund question based on the reference."}
+{"id": "J-41", "pass": true, "reason": "The candidate answer correctly directs the user to the Registrar's office, although it adds extra, potentially incorrect information about seat allocation."}
+{"id": "J-42", "pass": false, "reason": "The candidate answer provides incorrect information regarding the basis of seat allocation and fails to address the monthly rent question as per the reference."}
+{"id": "J-43", "pass": false, "reason": "The candidate answer provides information about the allotment criteria, but the reference answer directs the user to the Registrar's office as the specific fee information is not in the notice."}
+{"id": "J-44", "pass": true, "reason": "The candidate correctly translates the reference answer into Bengali."}
+{"id": "J-45", "pass": false, "reason": "The candidate provides general hours instead of directing the user to the correct source as per the reference."}
+{"id": "J-46", "pass": false, "reason": "The candidate provides general hours but fails to address the specific holiday question as per the reference."}
+{"id": "J-47", "pass": true, "reason": "The candidate correctly advises checking with the Registrar's office regarding the payment method, which aligns with the reference."}
+{"id": "J-48", "pass": false, "reason": "The candidate provides a procedure for replacement but incorrectly assumes the payment method, whereas the reference directs the user to the Registrar's office for payment details."}
+{"id": "J-49", "pass": true, "reason": "The candidate correctly translates the reference answer into Bangla."}
+{"id": "J-50", "pass": false, "reason": "The candidate answer provides general information about transcript issuance time, not addressing the specific question about the language."}
+{"id": "J-51", "pass": false, "reason": "The candidate's answer contradicts the reference answer regarding the required booking time."}
+{"id": "J-52", "pass": false, "reason": "The candidate incorrectly interprets the reference answer, which states the booking must be done by the 10th, not that 12 days before is acceptable."}
+{"id": "J-53", "pass": false, "reason": "The candidate answer incorrectly states the library is open on Friday, contradicting the reference."}
+{"id": "J-54", "pass": false, "reason": "The candidate answer provides specific timings which are not in the reference answer, and the reference states Friday is closed."}
+{"id": "J-55", "pass": true, "reason": "The candidate correctly translates the reference answer into Bengali."}
+{"id": "J-56", "pass": false, "reason": "The candidate answer is not helpful as it does not address the specific question about the number of retakes."}
+{"id": "J-57", "pass": false, "reason": "The candidate answer provides specific information about girls' hostels which is not mentioned in the reference answer."}
+{"id": "J-58", "pass": false, "reason": "The candidate answer provides specific information about female students, while the reference suggests checking the notice or Registrar's office for general information."}

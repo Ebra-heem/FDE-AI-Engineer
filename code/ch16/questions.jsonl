@@ -1,0 +1,24 @@
+{"id": "C-01", "question": "ক্লাস কম করলে পরীক্ষা দেওয়া যাবে?", "needs": ["৭৫ শতাংশ ক্লাসে"]}
+{"id": "C-02", "question": "অসুখের কারণে ক্লাসে আসতে পারিনি, কত দিনের মধ্যে জানাতে হবে?", "needs": ["সাত কার্যদিবসের মধ্যে"]}
+{"id": "C-03", "question": "পরীক্ষায় দেরিতে গেলে ঢুকতে দেবে?", "needs": ["৩০ মিনিট পরে"]}
+{"id": "C-04", "question": "পরীক্ষার হলে স্মার্ট ঘড়ি পেলে কী শাস্তি?", "needs": ["পরীক্ষা বাতিল হবে"]}
+{"id": "C-05", "question": "মিডটার্ম দিতে পারিনি, এখন কী করব?", "needs": ["মেক-আপ পরীক্ষার জন্য তিন দিনের মধ্যে"]}
+{"id": "C-06", "question": "মেক-আপ পরীক্ষায় পুরো নম্বর পাওয়া যায়?", "needs": ["সর্বোচ্চ ৮০ শতাংশ"]}
+{"id": "C-07", "question": "ফাইনালের ফল কবে দেবে?", "needs": ["২১ দিনের মধ্যে"]}
+{"id": "C-08", "question": "খাতা আবার দেখানোর শেষ সময় কবে?", "needs": ["ফল প্রকাশের দশ দিনের মধ্যে"]}
+{"id": "C-09", "question": "সিজিপিএ ৩.৯২ হলে কত ছাড় পাব?", "needs": ["মওকুফ হবে ৫০ শতাংশ"]}
+{"id": "C-10", "question": "আর্থিক সাহায্যের আবেদনে কী কাগজ লাগে?", "needs": ["অভিভাবকের আয়ের সনদ"]}
+{"id": "C-11", "question": "র‌্যাগিংয়ের অভিযোগ করলে আমার নাম কি জানাজানি হবে?", "needs": ["পরিচয় গোপন রাখা হবে"]}
+{"id": "C-12", "question": "কল্যাণ তহবিলের অফিস কোন কক্ষে?", "needs": ["বি-১১০"]}
+{"id": "C-13", "question": "How late is the library open during finals?", "needs": ["open until 11 pm"]}
+{"id": "C-14", "question": "Can I enter the reading room without a card?", "needs": ["without a library card"]}
+{"id": "C-15", "question": "How many books can a master's student borrow?", "needs": ["six books at a time"]}
+{"id": "C-16", "question": "Can I take a journal home?", "needs": ["journals cannot be borrowed"]}
+{"id": "C-17", "question": "What does a late book cost per day?", "needs": ["5 taka per day"]}
+{"id": "C-18", "question": "I lost a library book", "needs": ["pay twice the current price"]}
+{"id": "C-19", "question": "How much is colour printing?", "needs": ["12 taka per colour page"]}
+{"id": "C-20", "question": "What if we are late for our study room?", "needs": ["within 15 minutes"]}
+{"id": "C-21", "question": "CSE-তে প্রতি credit কত টাকা?", "needs": ["CSE", "5500"]}
+{"id": "C-22", "question": "What is the lab fee for Pharmacy?", "needs": ["Pharmacy", "15000"]}
+{"id": "C-23", "question": "আইন বিভাগে প্রতি credit-এর ফি কত?", "needs": ["Law", "4500"]}
+{"id": "C-24", "question": "Which degree does the English department give?", "needs": ["English", "BA"]}

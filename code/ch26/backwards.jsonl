@@ -1,0 +1,20 @@
+{"id": "K-01", "question": "ফাইনাল পরীক্ষায় বসতে কত শতাংশ উপস্থিতি লাগে?", "must": [["75"]]}
+{"id": "K-02", "question": "পরিচয়পত্র হারালে নতুন কার্ডের জন্য কী কী লাগে?", "must": [["=gd", "জিডি", "ডায়েরি", "ডায়রি", "diary", "general diary", "dairy"], ["300"]]}
+{"id": "K-03", "question": "Until when can students drop a course without penalty?", "must": [["fourth week", "4th week", "week 4", "চতুর্থ সপ্তাহ"]]}
+{"id": "K-04", "question": "সেমিস্টার ফির দ্বিতীয় কিস্তি কখন দিতে হয়?", "must": [["মিডটার্ম", "midterm", "mid term"]]}
+{"id": "K-05", "question": "ধার নেওয়া বই হারিয়ে গেলে কত পরিশোধ করতে হয়?", "must": [["দ্বিগুণ"]]}
+{"id": "K-06", "question": "What CGPA is needed to change department?", "must": [["3.5"]]}
+{"id": "K-07", "question": "How can a student reset the portal password?", "must": [["help desk", "হেল্প ডেস্ক", "হেল্পডেস্ক", "helpdesk"], ["ID", "আইডি", "পরিচয়পত্র"]]}
+{"id": "K-08", "question": "ক্যাম্পাসের বাস সকালে কয়টায় শহর থেকে ছাড়ে?", "must": [["7টা 30", "7 30", "7.30", "সাড়ে সাতটা", "সাড়ে 7"]]}
+{"id": "K-09", "question": "How long does an urgent transcript request take?", "must": [["two", "=2", "দুই"]]}
+{"id": "K-10", "question": "একজন শিক্ষার্থী একবারে সর্বোচ্চ কয়টি বই ধার নিতে পারে?", "must": [["তিনটি", "3টি"]]}
+{"id": "K-11", "question": "হয়রানির অভিযোগ কোথায় জানানো যায়?", "must": [["প্রক্টর"]]}
+{"id": "K-12", "question": "পুনর্মূল্যায়নের আবেদন কত দিনের মধ্যে করতে হয়?", "must": [["দশ", "=10"]]}
+{"id": "K-13", "question": "হলের কক্ষে কি বৈদ্যুতিক চুলা ব্যবহার করা যায়?", "must": [["যাবে না", "নিষেধ", "নিষিদ্ধ", "jabe na", "not allowed", "cannot", "prohibited", "যায় না"]]}
+{"id": "K-14", "question": "How many credits are required to graduate?", "must": [["148"]]}
+{"id": "K-15", "question": "আর্থিক সংকটে শিক্ষার্থীরা কোন তহবিলে আবেদন করতে পারে?", "must": [["welfare", "কল্যাণ"]]}
+{"id": "K-16", "question": "How many days before an event must clubs book the auditorium?", "must": [["দশ", "=10", "ten"]]}
+{"id": "K-17", "question": "একটি কোর্সে অকৃতকার্য হলে কী করতে হয়?", "must": [["পরের সেমিস্টারে", "পরবর্তী সেমিস্টারে"], ["আবার", "পুনরায়"]]}
+{"id": "K-18", "question": "How long a study break is allowed, and who approves it?", "must": [["two semesters", "2 semesters", "দুই সেমিস্টার"], ["approval", "অনুমতি", "অনুমোদন"]]}
+{"id": "K-19", "question": "নির্ধারিত তারিখের পরে ফি দিলে সপ্তাহে কত জরিমানা?", "must": [["200"]]}
+{"id": "K-20", "question": "Are smart watches allowed in the exam hall?", "must": [["=না", "=নয়", "=নেই", "=na", "=no", "=not", "cannot", "cancel", "বাতিল"]]}

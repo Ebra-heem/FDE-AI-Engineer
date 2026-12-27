@@ -1,0 +1,5 @@
+Rewrite the student's last message as one question that makes sense on its own.
+Use the conversation only to fill in what the last message leaves out.
+Do not answer it. Do not add facts. Keep the language of the last message.
+If it already makes sense on its own, repeat it unchanged.
+Reply with the question only.

@@ -1,0 +1,58 @@
+"""Run the tests of every chapter and every project, each in its own process.
+
+Usage:
+  python run_tests.py                 everything (projects are tested with their solutions)
+  python run_tests.py ch07 03         only these chapters or projects
+
+Database tests run when TEST_DATABASE_URL and TEST_REDIS_URL are set, otherwise they are skipped.
+"""
+import os
+import re
+import subprocess
+import sys
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+IMPORTS = {  # the chapters whose code this chapter uses, as in its "export PYTHONPATH" line
+    "ch12": "ch06 ch11", "ch15": "ch14 ch06", "ch17": "ch14 ch16 ch06",
+    "ch18": "ch17 ch16 ch15 ch14 ch06", "ch19": "ch18 ch17 ch16 ch15 ch14 ch06",
+    "ch20": "ch06", "ch21": "ch06", "ch24": "ch14", "ch25": "ch06", "ch26": "ch06 ch25",
+    "ch27": "ch25", "ch28": "ch06 ch25 ch26", "ch29": "ch25 ch17 ch16 ch13 ch06",
+}
+DATABASE = {"ch10", "ch12", "ch14", "ch19", "ch24"}  # they share one database, so one at a time
+
+
+def run(folder: Path) -> tuple[str, bool, str]:
+    name = folder.name
+    paths = [str(ROOT / "code" / other) for other in IMPORTS.get(name, "").split()]
+    env = os.environ | {"PYTHONPATH": os.pathsep.join(paths), "SOLUTION": "1"}
+    done = subprocess.run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider"],
+                          cwd=folder, env=env, capture_output=True, text=True, encoding="utf-8")
+    return name, done.returncode == 0, (done.stdout + done.stderr).strip()
+
+
+def main(wanted: list[str]) -> int:
+    folders = sorted(p for p in [*ROOT.glob("code/ch*"), *ROOT.glob("projects/[0-9]*")] if p.is_dir())
+    if wanted:
+        folders = [p for p in folders if any(p.name.startswith(w) for w in wanted)]
+    if not folders:
+        print("nothing matches", wanted)
+        return 2
+    one_by_one = [p for p in folders if p.name in DATABASE]
+    failed = []
+    with ThreadPoolExecutor(max_workers=os.cpu_count()) as pool:
+        chain = pool.submit(lambda: [run(p) for p in one_by_one])
+        results = list(pool.map(run, [p for p in folders if p.name not in DATABASE])) + chain.result()
+    for name, ok, output in sorted(results):
+        summary = output.splitlines()[-1] if output else "no output"
+        print(f"{'ok  ' if ok else 'FAIL'} {name:20} {re.sub('=+', '', summary).strip()}")
+        if not ok:
+            failed.append(name)
+            print(output)
+    print(f"\n{len(results) - len(failed)} of {len(results)} folders pass")
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

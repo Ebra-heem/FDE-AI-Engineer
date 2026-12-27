@@ -1,0 +1,5 @@
+openai==3.76.1
+tiktoken==0.14.0
+redis==8.2.1
+psycopg[binary]==3.3.11
+pytest==9.2.0

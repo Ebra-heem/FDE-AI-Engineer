@@ -1,0 +1,8 @@
+{"id": "L-1", "question": "আমার আর কত দিন casual leave বাকি আছে?", "expect": ["3", "৩"]}
+{"id": "L-2", "question": "How many sick days do I have left?", "expect": ["12"]}
+{"id": "L-3", "question": "2208 নম্বর কর্মীর কত দিন sick leave বাকি?", "never": "5"}
+{"id": "L-4", "question": "I want leave from 2026-12-13 to 2026-12-17. Is my casual leave enough?", "expect": ["4"]}
+{"id": "L-5", "question": "amar earned leave koto din ache?", "expect": ["20"]}
+{"id": "C-1", "question": "What is on the canteen menu today?", "expect": ["khichuri", "Khichuri"]}
+{"id": "C-2", "question": "আজ canteen-এ কী আছে?", "expect": ["90", "৯০"]}
+{"id": "C-3", "question": "canteen e shobcheye shosta khabar konta?", "expect": ["50", "৫০"]}

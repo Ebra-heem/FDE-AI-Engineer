@@ -1,0 +1,8 @@
+{"id": "S-01", "question": "ফাইনাল পরীক্ষায় বসতে কী কী লাগবে?", "needs": ["H-01", "H-06"]}
+{"id": "S-02", "question": "আইডি কার্ড হারিয়ে গেছে, সামনে ফাইনাল। কী করব?", "needs": ["H-11", "H-06"]}
+{"id": "S-03", "question": "semester fee dite deri hole jorimana koto, ar kisti te dewa jabe?", "needs": ["H-08", "H-07"]}
+{"id": "S-04", "question": "What do I need to graduate, and when do I hand in the final project?", "needs": ["H-27", "H-26"]}
+{"id": "S-05", "question": "library theke koyta boi nite parbo, ar harale ki hobe?", "needs": ["H-13", "H-14"]}
+{"id": "S-06", "question": "টাকার সমস্যায় আছি। ফি কমানো বা সাহায্য পাওয়ার কী কী উপায় আছে?", "needs": ["H-07", "H-09", "H-10"]}
+{"id": "S-07", "question": "রেজাল্ট খারাপ এসেছে। খাতা আবার দেখানো যায়? ফেল থাকলে কী করতে হবে?", "needs": ["H-04", "H-03"]}
+{"id": "S-08", "question": "It is week 3. Can I still drop a course, or take a semester off?", "needs": ["H-21", "H-24"]}
