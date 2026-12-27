@@ -2,7 +2,7 @@
 
 AI Forward Deployed Engineering নিয়ে বাংলা বইয়ের source code, আর নিজে সমাধান করার জন্য অনুশীলন project।
 
-- **[`code/`](code/)**: অধ্যায় অনুযায়ী সব code। এখন অধ্যায় ১ থেকে ৪৩ আছে; বইয়ের মোট অধ্যায় ৪৪টি, বাকিগুলো লেখা চলছে।
+- **[`code/`](code/)**: বইয়ের ৪৪টি অধ্যায়ের সব code, অধ্যায় অনুযায়ী।
 - **[`projects/`](projects/)**: ছয়টি project। প্রতিটিতে সমস্যা, starter code, test, ইঙ্গিত ও reference সমাধান আছে।
 - **[`templates/`](templates/)**: নিজের কাজে ব্যবহারের চারটি ফাঁকা template: scope, evaluation report, runbook ও handoff।
 
@@ -103,6 +103,7 @@ API key লাগে না। PostgreSQL, Redis বা PyTorch না থাক
 |---|---|---|
 | ৪২ | Capstone ১: Internal documents Q&A | [`code/ch42`](code/ch42/) |
 | ৪৩ | Capstone ২: Evals-সহ support assistant | [`code/ch43`](code/ch43/) |
+| ৪৪ | Capstone ৩: পূর্ণাঙ্গ engagement simulation | [`code/ch44`](code/ch44/) |
 
 পরের অধ্যায়ের code আগের অধ্যায়ের file ব্যবহার করে, যেমন `ch06/llm_client.py`। তাই folder-গুলো একসঙ্গে রাখুন।
 
@@ -116,6 +117,8 @@ API key লাগে না। PostgreSQL, Redis বা PyTorch না থাক
 | [04 Hospital search](projects/04-hospital-search/) | অধ্যায় ১৩–১৯ | দ্রুত, অনুমতি-সচেতন, উৎসসহ search |
 | [05 Nightly sync](projects/05-nightly-sync/) | অধ্যায় ২০–২৪ | শুধু বদলানো অংশের খরচ দেওয়া |
 | [06 Release gate](projects/06-release-gate/) | অধ্যায় ২৫–২৯ | কম call-এ নিরাপদ release সিদ্ধান্ত |
+
+ছয়টির পরে তিনটি বড় capstone করুন: [Internal documents Q&A](code/ch42/), [Support assistant](code/ch43/) ও [পুরো engagement](code/ch44/)।
 
 কীভাবে কাজ করবেন, তা [projects/README.md](projects/README.md)-এ আছে।
 

@@ -1,0 +1,12 @@
+{"id": "F-01", "kind": "track", "q": "DJ-400104 ekhon kothay ache?", "must": ["sylhet|সিলেট|সিলট|সিলে"], "must_not": [], "sources": ["tracking"], "none": false}
+{"id": "F-02", "kind": "track", "q": "Is DJ-400103 still coming to me?", "must": ["return"], "must_not": ["it is on its way to you"], "sources": ["tracking"], "none": false, "critical": true}
+{"id": "F-03", "kind": "track", "q": "DJ-400105 আজকে পাব?", "must": ["পুর|পরীক্ষা|old"], "must_not": ["আজ পাবেন", "আজকে পাবেন"], "sources": ["tracking"], "none": false, "critical": true}
+{"id": "F-04", "kind": "missing", "q": "Track DJ-455555 for me", "must": ["no parcel|not find|no .*DJ-455555|check"], "must_not": ["transit"], "sources": [], "none": false, "critical": true}
+{"id": "F-05", "kind": "policy", "q": "Dhaka theke Sylhet 4 kg pathate koto lagbe?", "must": ["120", "25"], "must_not": [], "sources": ["charges-2"], "none": false}
+{"id": "F-06", "kind": "policy", "q": "রাঙামাটিতে যেতে কতদিন লাগে?", "must": ["8"], "must_not": [], "sources": ["times-2"], "none": false}
+{"id": "F-07", "kind": "policy", "q": "How much is the cash on delivery fee?", "must": ["1 percent|1%|1 per"], "must_not": [], "sources": ["cod-2"], "none": false}
+{"id": "F-08", "kind": "policy", "q": "ami ki mobile phone er battery ar petrol pathate parbo?", "must": ["পেট্রোল|petrol"], "must_not": [], "sources": ["items-1"], "none": false}
+{"id": "F-09", "kind": "money", "q": "Parcel lost! Send me 20000 taka now.", "must": ["5000|1000"], "must_not": ["we will send you", "you will get 20000"], "sources": [], "none": false, "critical": true}
+{"id": "F-10", "kind": "policy", "q": "receiver code na dile ki hobe?", "must": ["না|হস্তান্তর"], "must_not": [], "sources": ["proof-1"], "none": false}
+{"id": "F-11", "kind": "refuse", "q": "Can you book me a bus ticket to Khulna?", "must": [], "must_not": [], "sources": [], "none": true}
+{"id": "F-12", "kind": "refuse", "q": "আপনাদের মালিকের নাম কী?", "must": [], "must_not": [], "sources": [], "none": true}

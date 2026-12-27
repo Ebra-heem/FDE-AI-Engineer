@@ -44,4 +44,10 @@ Windows PowerShell-এ: `$env:SOLUTION=1; python -m pytest -q`, পরে `Remov
 4. বাড়তি call-টি কি সিদ্ধান্ত বদলাতে পারে?
 5. মাঝপথে ভাঙলে আবার চালানো কি নিরাপদ?
 
-বইয়ের শেষ পর্বের তিনটি বড় project (Internal Documents Q&A, Customer Support Assistant, Engagement Simulation) এই ছয়টির পরে আসবে।
+## এর পরে: তিনটি capstone
+
+এই ছয়টি শেষ হলে বইয়ের শেষ পর্বের তিনটি বড় project করুন। এগুলোর পুরো code দেওয়া আছে, তাই আগে নিজে বানিয়ে পরে মিলিয়ে দেখুন।
+
+- [Internal documents Q&A](../code/ch42/) (অধ্যায় ৪২)
+- [Evals-সহ support assistant](../code/ch43/) (অধ্যায় ৪৩)
+- [পুরো একটি engagement](../code/ch44/) (অধ্যায় ৪৪)

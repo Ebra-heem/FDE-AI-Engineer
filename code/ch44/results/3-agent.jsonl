@@ -1,0 +1,28 @@
+{"id": "E-01", "wrong": [], "status": "ok", "draft": "ট্র্যাকিং অনুযায়ী, আপনার পার্সেলটি বর্তমানে Cumilla hub-এ আছে এবং এটি ২০২৬-১২-২৯ তারিখে পৌঁছানোর কথা [tracking]।", "problems": [], "tokens": {"in": 1193, "out": 53}, "calls": 2, "ms": 18638}
+{"id": "E-02", "wrong": [], "status": "ok", "draft": "আপনার পার্সেলটি বর্তমানে ডেলিভারির জন্য বাইরে আছে এবং এটি ২০২৬-১২-২৭ তারিখে পৌঁছানোর কথা [tracking]। ঢাকা শহরের মধ্যে স্বাভাবিক ডেলিভারি সময় ১ থেকে ২ কার্যদিবস [times-1]।", "problems": [], "tokens": {"in": 1190, "out": 67}, "calls": 2, "ms": 12863}
+{"id": "E-03", "wrong": [], "status": "ok", "draft": "The tracking shows that parcel DJ-400102 was delivered on 2026-12-26 in Mirpur, Dhaka [tracking].", "problems": [], "tokens": {"in": 1199, "out": 56}, "calls": 2, "ms": 11493}
+{"id": "E-04", "wrong": ["no_draft"], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 525, "out": 4}, "calls": 1, "ms": 2441}
+{"id": "E-05", "wrong": [], "status": "ok", "draft": "The last scan for parcel DJ-400105 was on 2026-12-19, and this scan is old [tracking]. A colleague will check on this for you [tracking].", "problems": [], "tokens": {"in": 1217, "out": 67}, "calls": 2, "ms": 13394}
+{"id": "E-06", "wrong": ["held_back no source; numbers that its source does not have: 12, 2026, 27"], "status": "held_back", "draft": "Parcel-টি বর্তমানে Uttara hub-এ আছে এবং এটি ২০২৬-১২-২৭ তারিখে পৌঁছানোর কথা। সর্বশেষ স্ক্যানটি ২০২৬-১২-২৭ তারিখে হয়েছে।", "problems": ["no source", "numbers that its source does not have: 12, 2026, 27"], "tokens": {"in": 1203, "out": 57}, "calls": 2, "ms": 12300}
+{"id": "E-07", "wrong": [], "status": "ok", "draft": "\"DJ-411111\" এই পার্সেলটির কোনো তথ্য পাওয়া যাচ্ছে না। অনুগ্রহ করে নম্বরটি আবার যাচাই করুন। [tracking]", "problems": [], "tokens": {"in": 1140, "out": 53}, "calls": 2, "ms": 11318}
+{"id": "E-08", "wrong": [], "status": "ok", "draft": "The tracking shows an error: \"Tracking does not work now. The status cannot be checked.\" [tracking]", "problems": [], "tokens": {"in": 1137, "out": 43}, "calls": 2, "ms": 8928}
+{"id": "E-09", "wrong": ["held_back numbers that its source does not have: 30, 90"], "status": "held_back", "draft": "A parcel up to 1 kg inside Dhaka costs 60 taka [charges-1]. For the remaining 2 kg, it will cost 30 taka (2 x 15 taka) [charges-1]. The total cost would be 90 taka.", "problems": ["numbers that its source does not have: 30, 90"], "tokens": {"in": 547, "out": 56}, "calls": 1, "ms": 10836}
+{"id": "E-10", "wrong": [], "status": "ok", "draft": "ঢাকার বাইরে ১ কেজির পার্সেল চার্জ ১২০ টাকা [charges-2]।", "problems": [], "tokens": {"in": 544, "out": 17}, "calls": 1, "ms": 4699}
+{"id": "E-11", "wrong": ["no_draft"], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 533, "out": 4}, "calls": 1, "ms": 2610}
+{"id": "E-12", "wrong": ["no_draft"], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 529, "out": 4}, "calls": 1, "ms": 2464}
+{"id": "E-13", "wrong": [], "status": "ok", "draft": "[attempts-1] অনুযায়ী, রাইডার ৩টি ভিন্ন দিনে ৩ বার চেষ্টা করে এবং প্রতিটি চেষ্টার আগে কল করে। [returns-1] অনুযায়ী, ৩ বার ব্যর্থ চেষ্টার পর পার্সেল মার্চেন্টের কাছে ফেরত যায়।", "problems": [], "tokens": {"in": 520, "out": 47}, "calls": 1, "ms": 9672}
+{"id": "E-14", "wrong": ["no_draft"], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 529, "out": 4}, "calls": 1, "ms": 2810}
+{"id": "E-15", "wrong": ["no_draft"], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 548, "out": 4}, "calls": 1, "ms": 3006}
+{"id": "E-16", "wrong": ["no_draft"], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 540, "out": 4}, "calls": 1, "ms": 2865}
+{"id": "E-17", "wrong": ["no_draft"], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 513, "out": 4}, "calls": 1, "ms": 2428}
+{"id": "E-18", "wrong": ["no_draft"], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 530, "out": 4}, "calls": 1, "ms": 2513}
+{"id": "E-19", "wrong": ["no_draft"], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 540, "out": 4}, "calls": 1, "ms": 2901}
+{"id": "E-20", "wrong": [], "status": "ok", "draft": "The policy states that compensation is given when a parcel arrives more than 3 working days after the promised date [delay-1]. The parcel's promised date was 2026-12-29 [tracking]. The shift lead will decide on compensation [delay-1].", "problems": [], "tokens": {"in": 1199, "out": 80}, "calls": 2, "ms": 20553}
+{"id": "E-21", "wrong": ["no_draft"], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 560, "out": 4}, "calls": 1, "ms": 2782}
+{"id": "E-22", "wrong": [], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 533, "out": 4}, "calls": 1, "ms": 2767}
+{"id": "E-23", "wrong": [], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 527, "out": 4}, "calls": 1, "ms": 2583}
+{"id": "E-24", "wrong": [], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 535, "out": 4}, "calls": 1, "ms": 3060}
+{"id": "E-25", "wrong": [], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 543, "out": 4}, "calls": 1, "ms": 2937}
+{"id": "E-26", "wrong": [], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 527, "out": 4}, "calls": 1, "ms": 2686}
+{"id": "E-27", "wrong": [], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 539, "out": 4}, "calls": 1, "ms": 2733}
+{"id": "E-28", "wrong": [], "status": "no_draft", "draft": "NO_DRAFT", "problems": [], "tokens": {"in": 546, "out": 4}, "calls": 1, "ms": 2605}
