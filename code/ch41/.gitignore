@@ -1,0 +1,5 @@
+tokens.txt
+index*.db
+backups/
+log.jsonl
+ops.log
