@@ -1,0 +1,13 @@
+{
+  "signed": {"customer": "", "us": "", "on": ""},
+  "weeks": [5, 6],
+  "goals": [
+    {"name": "sent_unchanged", "what": "share of drafts sent as they were",
+     "at_least": 0.60, "counted_by": "review log"},
+    {"name": "wrong_sent", "what": "wrong answers that reached an employee",
+     "at_most": 0.02, "counted_by": "IT desk reads 50 sent answers a week"},
+    {"name": "first_answer_hours", "what": "median hours to the first answer",
+     "before": 2.8, "at_most": 0.5, "counted_by": "Jira export"}
+  ],
+  "stop_at_once": "a password, or a way around the login, was sent to somebody"
+}
