@@ -1,0 +1,58 @@
+{
+ "it-desk": {
+  "per_week": "সপ্তাহে ২২০টার মতো ticket আসে",
+  "minutes_each": "একটা ticket-এ গড়ে ১২ minute যায়",
+  "data_place": "Jira-তে",
+  "access_person": "Farhana apa",
+  "target": "প্রথম answer যেন ১০ minute-এর মধ্যে যায়"
+ },
+ "loan-decision": {
+  "per_week": "সপ্তাহে ৯০টা application",
+  "minutes_each": "দেড় ঘণ্টা",
+  "data_place": "core banking system-এ",
+  "access_person": "এখনো কেউ জানে না",
+  "target": ""
+ },
+ "public-chatbot": {
+  "per_week": "",
+  "minutes_each": "",
+  "data_place": "",
+  "access_person": "",
+  "target": "customer খুশি হবে"
+ },
+ "kyc-forms": {
+  "per_week": "দিনে ১৪০টা form",
+  "minutes_each": "৯ minute",
+  "data_place": "document server-এ",
+  "access_person": "CISO-র approval",
+  "target": ""
+ },
+ "cash-forecast": {
+  "per_week": "৫ বছরের দৈনিক cash-এর হিসাব আছে finance-এর Excel-এ",
+  "minutes_each": "",
+  "data_place": "finance-এর Excel-এ",
+  "access_person": "Tareq bhai",
+  "target": ""
+ },
+ "md-dashboard": {
+  "per_week": "",
+  "minutes_each": "",
+  "data_place": "",
+  "access_person": "",
+  "target": ""
+ },
+ "balance-bot": {
+  "per_week": "সপ্তাহে ৩১০০ call আসে",
+  "minutes_each": "২ minute",
+  "data_place": "core banking-এ",
+  "access_person": "",
+  "target": "call অর্ধেক হোক"
+ },
+ "complaint-insight": {
+  "per_week": "",
+  "minutes_each": "",
+  "data_place": "",
+  "access_person": "",
+  "target": "৪১২টা"
+ }
+}

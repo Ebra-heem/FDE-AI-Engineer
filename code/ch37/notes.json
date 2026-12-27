@@ -1,0 +1,10 @@
+[
+{"id":"it-desk","notes":"IT desk, Farhana apa. সপ্তাহে ২২০টার মতো ticket আসে। বেশিরভাগ একই জিনিস: password, VPN, printer। একটা ticket-এ গড়ে ১২ minute যায়। Ticket সব Jira-তে, ২০২৪ থেকে। Export দিতে পারবেন Farhana apa নিজেই, আজকেই। সমাধানগুলো একটা runbook-এ লেখা, ৬৪ পাতা। চান, প্রথম answer যেন ১০ minute-এর মধ্যে যায়, এখন লাগে ৩ ঘণ্টা।"},
+{"id":"loan-decision","notes":"MD sir-এর idea। Loan application আসলে AI নিজেই approve বা reject করবে। সপ্তাহে ৯০টা application। Credit team-এর Kamal bhai বললেন, একটা ফাইল দেখতে দেড় ঘণ্টা লাগে। Data core banking system-এ। কে access দেবে এখনো কেউ জানে না। ভুল reject হলে Bangladesh Bank-এর কাছে জবাব দিতে হবে।"},
+{"id":"public-chatbot","notes":"Marketing চায় website-এ একটা chatbot, 'সব প্রশ্নের উত্তর দেবে'। অন্য bank-এর আছে। কী হলে সফল বলবেন জিজ্ঞেস করলাম, বললেন 'customer খুশি হবে'। FAQ পাতা একটা আছে, শেষ update ২০২২।"},
+{"id":"kyc-forms","notes":"Account opening form-এর scan থেকে data তোলা। Operations-এর Rumana apa: দিনে ১৪০টা form, একেকটায় ৯ minute। ভুল ধরা পড়ে ১০০-তে ৭টা। Scan আছে document server-এ। Access লাগবে CISO-র approval, আগেরবার অন্য team-এর লেগেছিল ১১ সপ্তাহ।"},
+{"id":"cash-forecast","notes":"প্রতি branch-এ কাল কত cash লাগবে সেটা AI বলবে। এখন branch manager আন্দাজে বলেন। ৫ বছরের দৈনিক cash-এর হিসাব আছে finance-এর Excel-এ, Tareq bhai দেবেন। তিনি নিজেই বললেন, গত বছরের একই সপ্তাহের গড় নিলে মোটামুটি মিলে যায়।"},
+{"id":"md-dashboard","notes":"MD-র office থেকে: একটা 'AI dashboard' যেখানে পুরো bank এক নজরে দেখা যাবে। কোন সংখ্যা দেখতে চান, জিজ্ঞেস করলে বললেন, AI ঠিক করুক কোনটা জরুরি।"},
+{"id":"balance-bot","notes":"Call center: সপ্তাহে ৩১০০ call আসে শুধু balance জানতে। একেকটা call ২ minute। Balance আছে core banking-এ, আর SMS করে এখনই জানা যায়, কিন্তু অনেকে জানেন না। Salma apa চান call অর্ধেক হোক।"},
+{"id":"complaint-insight","notes":"Complaint cell: পুরোনো অভিযোগ থেকে pattern বের করা। অভিযোগ আসে phone-এ আর সামনাসামনি, লেখা থাকে না, শুধু মাসের শেষে কতগুলো সেই সংখ্যা রাখা হয়। গত মাসে ৪১২টা।"}
+]
