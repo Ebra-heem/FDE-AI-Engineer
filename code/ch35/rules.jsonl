@@ -1,0 +1,14 @@
+{"id": "delivery-dhaka", "version": 7, "text": "Delivery charge inside Dhaka is 60 taka up to 1 kg and 15 taka for each extra kg. Delivery takes one day."}
+{"id": "delivery-outside", "version": 7, "text": "Delivery charge outside Dhaka is 120 taka up to 1 kg and 25 taka for each extra kg. Delivery takes 2 to 4 days."}
+{"id": "weight", "version": 4, "text": "The weight is always rounded up to a full kg: 5.3 kg is charged as 6 kg. The highest weight for one parcel is 20 kg."}
+{"id": "cod", "version": 5, "text": "The COD charge is 1 percent of the collected money. COD money is paid to the merchant within 3 working days."}
+{"id": "return", "version": 4, "text": "If the receiver refuses a parcel or cannot be reached, it goes back to the sender. The sender pays half of the delivery charge for this."}
+{"id": "friday", "version": 2, "text": "On Friday there is no pickup. Deliveries on Friday are made inside Dhaka only."}
+{"id": "pickup", "version": 6, "text": "Pickup must be booked before 4 pm for the same day. Later bookings are picked up the next day."}
+{"id": "fragile", "version": 2, "text": "Glass, liquid and food are carried at the sender's risk. Pack them in a hard box."}
+{"id": "damage", "version": 4, "text": "Damage must be reported within 24 hours of delivery with a photo of the parcel."}
+{"id": "lost", "version": 3, "text": "For a lost parcel we pay up to 2,000 taka, or the invoice value if the parcel was insured."}
+{"id": "insurance", "version": 3, "text": "Parcel insurance costs 2 percent of the invoice value. It must be bought before pickup."}
+{"id": "merchant", "version": 5, "text": "A merchant account needs a trade licence or NID, a bank or mobile banking account, and a phone number."}
+{"id": "tracking", "version": 2, "text": "Every parcel has a tracking number. Its position is shown on the website and in the app."}
+{"id": "address", "version": 2, "text": "The receiver's address or phone number can be changed on the website until the parcel leaves the sorting centre."}
