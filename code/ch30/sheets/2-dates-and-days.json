@@ -1,0 +1,14 @@
+{
+  "name": "Dates and days",
+  "gap": "calculation",
+  "golden_set": true,
+  "best_score": 86,
+  "target": 95,
+  "prompt_attempts": 4,
+  "bigger_model_tried": false,
+  "reason_to_own": "",
+  "checked_examples": 0,
+  "examples_needed": 1000,
+  "rights_in_writing": false,
+  "owner": ""
+}

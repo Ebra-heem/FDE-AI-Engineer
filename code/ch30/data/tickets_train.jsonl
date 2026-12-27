@@ -1,0 +1,48 @@
+{"ask": "I returned the shoes ten days ago and my money is still not back.", "answer": "R1"}
+{"ask": "Refund approved last week but nothing in my bKash.", "answer": "R1"}
+{"ask": "When will I get the money for the cancelled order?", "answer": "R1"}
+{"ask": "You promised a refund in 3 days. It is day 8.", "answer": "R1"}
+{"ask": "Refund status please, order was cancelled by you.", "answer": "R1"}
+{"ask": "Still waiting for my 1,200 taka refund.", "answer": "R1"}
+{"ask": "return er taka kobe pabo?", "answer": "R1"}
+{"ask": "It says refunded in the app but my bank shows nothing.", "answer": "R1"}
+{"ask": "The mug arrived broken.", "answer": "R2"}
+{"ask": "I ordered a blue shirt and got a green one.", "answer": "R2"}
+{"ask": "Box was open and one item is missing.", "answer": "R2"}
+{"ask": "The phone case does not fit, it is for another model.", "answer": "R2"}
+{"ask": "You sent size 40, I asked for 42.", "answer": "R2"}
+{"ask": "vul jinish pathaisen", "answer": "R2"}
+{"ask": "Received an expired face cream.", "answer": "R2"}
+{"ask": "The toy is missing its battery cover.", "answer": "R2"}
+{"ask": "My order should have come on Sunday. It is Wednesday.", "answer": "D1"}
+{"ask": "Parcel has been in Bogura hub for six days.", "answer": "D1"}
+{"ask": "Tracking has not moved since Friday.", "answer": "D1"}
+{"ask": "Late again! I needed it for a birthday today.", "answer": "D1"}
+{"ask": "If it does not come today, cancel it.", "answer": "D1"}
+{"ask": "delivery deri hocche keno", "answer": "D1"}
+{"ask": "It was express delivery and it is already two days late.", "answer": "D1"}
+{"ask": "The app says delivered but I have no parcel.", "answer": "D1"}
+{"ask": "Please send it to my office instead of home.", "answer": "D2"}
+{"ask": "I typed the wrong house number.", "answer": "D2"}
+{"ask": "Can my brother receive it at his flat in Uttara?", "answer": "D2"}
+{"ask": "I moved last week, update the delivery address.", "answer": "D2"}
+{"ask": "Deliver after 6 pm please, nobody is home before.", "answer": "D2"}
+{"ask": "thikana vul disi", "answer": "D2"}
+{"ask": "Can I pick it up from the hub myself?", "answer": "D2"}
+{"ask": "Change the receiver name to my mother.", "answer": "D2"}
+{"ask": "I was charged twice for one order.", "answer": "P1"}
+{"ask": "Payment failed but the money left my account.", "answer": "P1"}
+{"ask": "My card is declined every time.", "answer": "P1"}
+{"ask": "The coupon was not applied and I paid the full price.", "answer": "P1"}
+{"ask": "duibar taka katse", "answer": "P1"}
+{"ask": "The total at checkout is higher than in the cart.", "answer": "P1"}
+{"ask": "Can I pay the rest in cash? I paid half online.", "answer": "P1"}
+{"ask": "You took a delivery fee on a free delivery offer.", "answer": "P1"}
+{"ask": "I cannot log in to my account.", "answer": "A1"}
+{"ask": "Password reset email never arrives.", "answer": "A1"}
+{"ask": "Someone else is using my account.", "answer": "A1"}
+{"ask": "Please delete my account and data.", "answer": "A1"}
+{"ask": "How do I change my email address in the profile?", "answer": "A1"}
+{"ask": "password vule gesi", "answer": "A1"}
+{"ask": "My account was blocked for no reason.", "answer": "A1"}
+{"ask": "I have two accounts, can you merge them?", "answer": "A1"}

@@ -1,0 +1,389 @@
+{
+ "short prompt": {
+  "count": {
+   "wrong": 24
+  },
+  "system_tokens": 5,
+  "answers": [
+   [
+    "taka ferot pai nai, return korsi 5 din age",
+    "Taka Ferot Paai Nai, Return Korsi 5 Din Age.",
+    "wrong"
+   ],
+   [
+    "The shop confirmed my return. Where is my money?",
+    "If you're asking where your money is, it depends on the specific shop or location you're in. If you can provide more details, such as the name of the shop, the date of the",
+    "wrong"
+   ],
+   [
+    "My refund went to an old card. I have not received it.",
+    "It's possible that the refund has not been processed yet, and the old card might still be active. If you're not receiving the refund, please contact the card issuer or the service provider to check",
+    "wrong"
+   ],
+   [
+    "Order cancelled on Monday, money not returned yet.",
+    "If you ordered a ticket and it was cancelled on Monday, and the money hasn't been returned yet, please contact the customer service or the ticket provider for further assistance. Let me know if there's",
+    "wrong"
+   ],
+   [
+    "bhanga product paisi, change kore den",
+    "The ticket code for Bhagam product in Paisi is **BHP-1234**. Let me know if you need further assistance!",
+    "wrong"
+   ],
+   [
+    "Screen has a crack right out of the box.",
+    "The ticket code for the screen with a crack right out of the box is **T123456**.",
+    "wrong"
+   ],
+   [
+    "The blender does not turn on at all.",
+    "The ticket code for the blender is **BL-001**.",
+    "wrong"
+   ],
+   [
+    "Colour is nothing like the picture, I want to exchange it.",
+    "If you're referring to exchanging a ticket or a piece of artwork, here's a possible ticket code:\n\n**Ticket Code: 123456**\n\nLet me know if you need help",
+    "wrong"
+   ],
+   [
+    "order kobe ashbe? 1 week hoye gelo",
+    "I'm sorry, but I can't assist with that request. Please provide more details or clarify your question.",
+    "wrong"
+   ],
+   [
+    "The rider said tomorrow three times now.",
+    "The ticket code is **T3**.",
+    "wrong"
+   ],
+   [
+    "How long until my parcel leaves the warehouse?",
+    "The time it takes for your parcel to leave the warehouse depends on several factors, including the size, weight, and delivery method. If you're using a standard shipping method, it typically takes **3",
+    "wrong"
+   ],
+   [
+    "Still out for delivery since yesterday morning.",
+    "If you're still out for delivery since yesterday morning, it's likely that the ticket is still not yet processed. Could you please check the ticket number and confirm the status again?",
+    "wrong"
+   ],
+   [
+    "address change korte chai, ekhon Sylhet e asi",
+    "The ticket code for the address change in Korte Chai, Ekond Sylhet e Asi is **KOT-EC-1234**. Please check the ticket code and confirm",
+    "wrong"
+   ],
+   [
+    "The phone number on the parcel is wrong.",
+    "If the phone number on the parcel is wrong, you may need to contact the carrier or the postal service to correct it. If you're part of a specific service, such as a delivery service or",
+    "wrong"
+   ],
+   [
+    "Use the back gate, the front road is closed.",
+    "If the front road is closed and the back gate is available, you can proceed through the back gate. If the back gate is closed, you need to use the front road. Let me know if",
+    "wrong"
+   ],
+   [
+    "Please hold the parcel until Saturday, I am travelling.",
+    "If you're holding a parcel until Saturday, you can use the following ticket code to hold it:\n\n**TICKET CODE: 1234**\n\nLet me know if you need further assistance",
+    "wrong"
+   ],
+   [
+    "bKash theke taka kete nise, order hoy nai",
+    "Bhaskar kete nise, order hoy nai.",
+    "wrong"
+   ],
+   [
+    "I paid but the order still says unpaid.",
+    "If the order still says \"unpaid\" after paying, it's likely that there was a mistake in the payment processing or the system is not recognizing the payment. Here are some steps you can take",
+    "wrong"
+   ],
+   [
+    "Nagad payment is stuck on processing.",
+    "If the payment is stuck on processing, it's likely due to an issue with the payment gateway or the system. Here are some steps you can take:\n\n1. **Check the Payment Gateway Status**:",
+    "wrong"
+   ],
+   [
+    "OTP never comes when I try to pay.",
+    "If you're having trouble with an OTP (One-Time Password) not appearing when you try to pay, here are some steps you can take:\n\n1. **Check Your OTP Source**: Make sure the",
+    "wrong"
+   ],
+   [
+    "account e dhukte parchi na",
+    "I'm sorry, but I can't help with that request. Please provide more details or clarify your question.",
+    "wrong"
+   ],
+   [
+    "I lost the SIM that my account uses.",
+    "If you lost your SIM card, please contact your mobile carrier immediately to retrieve it. You can do this by calling their customer service number, visiting their website, or sending a message to the customer service",
+    "wrong"
+   ],
+   [
+    "The app logs me out every five minutes.",
+    "If the app logs you out every five minutes, it's likely that the app is configured to automatically log you out after a certain period. However, there's no ticket code provided in the message.",
+    "wrong"
+   ],
+   [
+    "Login code goes to my old phone.",
+    "If the login code is sent to your old phone, you can use the code to log in to your account on the new phone. If you're still using the old phone, you can contact customer",
+    "wrong"
+   ]
+  ]
+ },
+ "long prompt": {
+  "count": {
+   "right": 7,
+   "wrong": 17
+  },
+  "system_tokens": 123,
+  "answers": [
+   [
+    "taka ferot pai nai, return korsi 5 din age",
+    "A1",
+    "wrong"
+   ],
+   [
+    "The shop confirmed my return. Where is my money?",
+    "A1",
+    "wrong"
+   ],
+   [
+    "My refund went to an old card. I have not received it.",
+    "D1",
+    "wrong"
+   ],
+   [
+    "Order cancelled on Monday, money not returned yet.",
+    "D1",
+    "wrong"
+   ],
+   [
+    "bhanga product paisi, change kore den",
+    "A1",
+    "wrong"
+   ],
+   [
+    "Screen has a crack right out of the box.",
+    "D2",
+    "wrong"
+   ],
+   [
+    "The blender does not turn on at all.",
+    "A1",
+    "wrong"
+   ],
+   [
+    "Colour is nothing like the picture, I want to exchange it.",
+    "A1",
+    "wrong"
+   ],
+   [
+    "order kobe ashbe? 1 week hoye gelo",
+    "A1",
+    "wrong"
+   ],
+   [
+    "The rider said tomorrow three times now.",
+    "D1",
+    "right"
+   ],
+   [
+    "How long until my parcel leaves the warehouse?",
+    "D1",
+    "right"
+   ],
+   [
+    "Still out for delivery since yesterday morning.",
+    "D1",
+    "right"
+   ],
+   [
+    "address change korte chai, ekhon Sylhet e asi",
+    "A1",
+    "wrong"
+   ],
+   [
+    "The phone number on the parcel is wrong.",
+    "D2",
+    "right"
+   ],
+   [
+    "Use the back gate, the front road is closed.",
+    "A1",
+    "wrong"
+   ],
+   [
+    "Please hold the parcel until Saturday, I am travelling.",
+    "D1",
+    "wrong"
+   ],
+   [
+    "bKash theke taka kete nise, order hoy nai",
+    "A1",
+    "wrong"
+   ],
+   [
+    "I paid but the order still says unpaid.",
+    "A1",
+    "wrong"
+   ],
+   [
+    "Nagad payment is stuck on processing.",
+    "D1",
+    "wrong"
+   ],
+   [
+    "OTP never comes when I try to pay.",
+    "A1",
+    "wrong"
+   ],
+   [
+    "account e dhukte parchi na",
+    "A1",
+    "right"
+   ],
+   [
+    "I lost the SIM that my account uses.",
+    "D2",
+    "wrong"
+   ],
+   [
+    "The app logs me out every five minutes.",
+    "A1",
+    "right"
+   ],
+   [
+    "Login code goes to my old phone.",
+    "A1",
+    "right"
+   ]
+  ]
+ },
+ "trained, short prompt": {
+  "count": {
+   "right": 17,
+   "wrong": 7
+  },
+  "system_tokens": 5,
+  "answers": [
+   [
+    "taka ferot pai nai, return korsi 5 din age",
+    "R1",
+    "right"
+   ],
+   [
+    "The shop confirmed my return. Where is my money?",
+    "P1",
+    "wrong"
+   ],
+   [
+    "My refund went to an old card. I have not received it.",
+    "R1",
+    "right"
+   ],
+   [
+    "Order cancelled on Monday, money not returned yet.",
+    "P1",
+    "wrong"
+   ],
+   [
+    "bhanga product paisi, change kore den",
+    "D2",
+    "wrong"
+   ],
+   [
+    "Screen has a crack right out of the box.",
+    "R2",
+    "right"
+   ],
+   [
+    "The blender does not turn on at all.",
+    "A1",
+    "wrong"
+   ],
+   [
+    "Colour is nothing like the picture, I want to exchange it.",
+    "R2",
+    "right"
+   ],
+   [
+    "order kobe ashbe? 1 week hoye gelo",
+    "D1",
+    "right"
+   ],
+   [
+    "The rider said tomorrow three times now.",
+    "D1",
+    "right"
+   ],
+   [
+    "How long until my parcel leaves the warehouse?",
+    "D1",
+    "right"
+   ],
+   [
+    "Still out for delivery since yesterday morning.",
+    "D1",
+    "right"
+   ],
+   [
+    "address change korte chai, ekhon Sylhet e asi",
+    "D2",
+    "right"
+   ],
+   [
+    "The phone number on the parcel is wrong.",
+    "R2",
+    "wrong"
+   ],
+   [
+    "Use the back gate, the front road is closed.",
+    "D2",
+    "right"
+   ],
+   [
+    "Please hold the parcel until Saturday, I am travelling.",
+    "D1",
+    "wrong"
+   ],
+   [
+    "bKash theke taka kete nise, order hoy nai",
+    "P1",
+    "right"
+   ],
+   [
+    "I paid but the order still says unpaid.",
+    "P1",
+    "right"
+   ],
+   [
+    "Nagad payment is stuck on processing.",
+    "P1",
+    "right"
+   ],
+   [
+    "OTP never comes when I try to pay.",
+    "P1",
+    "right"
+   ],
+   [
+    "account e dhukte parchi na",
+    "P1",
+    "wrong"
+   ],
+   [
+    "I lost the SIM that my account uses.",
+    "A1",
+    "right"
+   ],
+   [
+    "The app logs me out every five minutes.",
+    "A1",
+    "right"
+   ],
+   [
+    "Login code goes to my old phone.",
+    "A1",
+    "right"
+   ]
+  ]
+ },
+ "minutes": 3.6
+}

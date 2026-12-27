@@ -1,0 +1,14 @@
+{
+  "name": "Newspaper house voice",
+  "gap": "behaviour",
+  "golden_set": true,
+  "best_score": 70,
+  "target": 85,
+  "prompt_attempts": 1,
+  "bigger_model_tried": false,
+  "reason_to_own": "the same voice in every headline",
+  "checked_examples": 9000,
+  "examples_needed": 500,
+  "rights_in_writing": false,
+  "owner": ""
+}

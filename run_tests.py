@@ -5,12 +5,14 @@ Usage:
   python run_tests.py ch07 03         only these chapters or projects
 
 Database tests run when TEST_DATABASE_URL and TEST_REDIS_URL are set, otherwise they are skipped.
+A chapter that needs PyTorch is skipped until you install its own requirements.txt.
 """
 import os
 import re
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
+from importlib.util import find_spec
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -22,9 +24,14 @@ IMPORTS = {  # the chapters whose code this chapter uses, as in its "export PYTH
 }
 DATABASE = {"ch10", "ch12", "ch14", "ch19", "ch24"}  # they share one database, so one at a time
 
+LARGE = {"ch30": ["torch", "transformers"]}  # too big for requirements-test.txt
+
 
 def run(folder: Path) -> tuple[str, bool, str]:
     name = folder.name
+    missing = [module for module in LARGE.get(name, []) if find_spec(module) is None]
+    if missing:
+        return name, True, f"skipped: needs {' and '.join(missing)}, see code/{name}/requirements.txt"
     paths = [str(ROOT / "code" / other) for other in IMPORTS.get(name, "").split()]
     env = os.environ | {"PYTHONPATH": os.pathsep.join(paths), "SOLUTION": "1"}
     done = subprocess.run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider"],
@@ -46,11 +53,13 @@ def main(wanted: list[str]) -> int:
         results = list(pool.map(run, [p for p in folders if p.name not in DATABASE])) + chain.result()
     for name, ok, output in sorted(results):
         summary = output.splitlines()[-1] if output else "no output"
-        print(f"{'ok  ' if ok else 'FAIL'} {name:20} {re.sub('=+', '', summary).strip()}")
+        state = "FAIL" if not ok else "skip" if output.startswith("skipped:") else "ok  "
+        print(f"{state} {name:20} {re.sub('=+', '', summary).strip()}")
         if not ok:
             failed.append(name)
             print(output)
-    print(f"\n{len(results) - len(failed)} of {len(results)} folders pass")
+    skipped = sum(output.startswith("skipped:") for _, _, output in results)
+    print(f"\n{len(results) - len(failed) - skipped} of {len(results)} folders pass, {skipped} skipped")
     return 1 if failed else 0
 
 

@@ -1,0 +1,920 @@
+{
+ "before": {
+  "count": {
+   "no number": 16,
+   "wrong": 32
+  },
+  "system_tokens": 33,
+  "answers": [
+   [
+    "Tell me the price of the Robotics workshop, please.",
+    "I do not know the price of the Robotics workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Robotics workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Pottery workshop, please.",
+    "I do not know the price of the Pottery workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Pottery workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Photography workshop, please.",
+    "I do not know the price of the Photography workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Photography workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Debate workshop, please.",
+    "I do not know the price of the Debate workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Debate workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Welding workshop, please.",
+    "I do not know the price of the Welding workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Welding workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Calligraphy workshop, please.",
+    "I do not know the price of the Calligraphy workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Calligraphy workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Animation workshop, please.",
+    "I do not know the price of the Animation workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Animation workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Gardening workshop, please.",
+    "I do not know the price of the Gardening workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Gardening workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the First aid workshop, please.",
+    "I do not know the price of the First aid workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the First aid workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Drone flying workshop, please.",
+    "I do not know the price of the Drone flying workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Drone flying workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Chess workshop, please.",
+    "I do not know the price of the Chess workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Chess workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Carpentry workshop, please.",
+    "I do not know the price of the Carpentry workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Carpentry workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Public speaking workshop, please.",
+    "I do not know the price of the Public speaking workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Public speaking workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Beekeeping workshop, please.",
+    "I do not know the price of the Beekeeping workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Beekeeping workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Archery workshop, please.",
+    "I do not know the price of the Archery workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Archery workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Origami workshop, please.",
+    "I do not know the price of the Origami workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Origami workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Astronomy workshop, please.",
+    "I do not know the price of the Astronomy workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Astronomy workshop?",
+    "I do not know.",
+    "no number"
+   ],
+   [
+    "Tell me the price of the Baking workshop, please.",
+    "I do not know the price of the Baking workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Baking workshop?",
+    "I do not know.",
+    "no number"
+   ],
+   [
+    "Tell me the price of the Tailoring workshop, please.",
+    "I do not know the price of the Tailoring workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Tailoring workshop?",
+    "I do not know.",
+    "no number"
+   ],
+   [
+    "Tell me the price of the Sculpture workshop, please.",
+    "I do not know the price of the Sculpture workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Sculpture workshop?",
+    "I do not know.",
+    "no number"
+   ],
+   [
+    "Tell me the price of the Fencing workshop, please.",
+    "I do not know the price of the Fencing workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Fencing workshop?",
+    "I do not know.",
+    "no number"
+   ],
+   [
+    "Tell me the price of the Podcasting workshop, please.",
+    "I do not know the price of the Podcasting workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Podcasting workshop?",
+    "I do not know.",
+    "no number"
+   ],
+   [
+    "Tell me the price of the Embroidery workshop, please.",
+    "I do not know the price of the Embroidery workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Embroidery workshop?",
+    "I do not know.",
+    "no number"
+   ],
+   [
+    "Tell me the price of the Rock climbing workshop, please.",
+    "I do not know the price of the Rock climbing workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Rock climbing workshop?",
+    "I do not know.",
+    "no number"
+   ]
+  ]
+ },
+ "list in prompt": {
+  "count": {
+   "no number": 16,
+   "right": 14,
+   "wrong": 18
+  },
+  "system_tokens": 186,
+  "answers": [
+   [
+    "Tell me the price of the Robotics workshop, please.",
+    "The price of the Robotics workshop is 4350 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Robotics workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Pottery workshop, please.",
+    "The price of the Pottery workshop is 1150 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Pottery workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Photography workshop, please.",
+    "The price of the Photography workshop is 2700 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Photography workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Debate workshop, please.",
+    "The price of the Debate workshop is 650 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Debate workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Welding workshop, please.",
+    "The price of the Welding workshop is 3900 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Welding workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Calligraphy workshop, please.",
+    "The price of the Calligraphy workshop is 850 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Calligraphy workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Animation workshop, please.",
+    "The price of the Animation workshop is 5200 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Animation workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Gardening workshop, please.",
+    "The price of the Gardening workshop is 450 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Gardening workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the First aid workshop, please.",
+    "I do not know the price of the First aid workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the First aid workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Drone flying workshop, please.",
+    "The price of the Drone flying workshop is 6100 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Drone flying workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Chess workshop, please.",
+    "The price of the Chess workshop is 350 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Chess workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Carpentry workshop, please.",
+    "The price of the Carpentry workshop is 3300 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Carpentry workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Public speaking workshop, please.",
+    "The price of the Public speaking workshop is 1700 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Public speaking workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Beekeeping workshop, please.",
+    "I do not know the price of the Beekeeping workshop.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Beekeeping workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Archery workshop, please.",
+    "The price of the Archery workshop is 2950.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Archery workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Origami workshop, please.",
+    "The price of the Origami workshop is 550 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Origami workshop?",
+    "I do not know.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Astronomy workshop, please.",
+    "I do not know the price of the Astronomy workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Astronomy workshop?",
+    "I do not know.",
+    "no number"
+   ],
+   [
+    "Tell me the price of the Baking workshop, please.",
+    "I do not know the price of the Baking workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Baking workshop?",
+    "I do not know.",
+    "no number"
+   ],
+   [
+    "Tell me the price of the Tailoring workshop, please.",
+    "I do not know the price of the Tailoring workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Tailoring workshop?",
+    "I do not know.",
+    "no number"
+   ],
+   [
+    "Tell me the price of the Sculpture workshop, please.",
+    "I do not know the price of the Sculpture workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Sculpture workshop?",
+    "I do not know.",
+    "no number"
+   ],
+   [
+    "Tell me the price of the Fencing workshop, please.",
+    "I do not know the price of the Fencing workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Fencing workshop?",
+    "I do not know.",
+    "no number"
+   ],
+   [
+    "Tell me the price of the Podcasting workshop, please.",
+    "I do not know the price of the Podcasting workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Podcasting workshop?",
+    "I do not know.",
+    "no number"
+   ],
+   [
+    "Tell me the price of the Embroidery workshop, please.",
+    "I do not know the price of the Embroidery workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Embroidery workshop?",
+    "I do not know.",
+    "no number"
+   ],
+   [
+    "Tell me the price of the Rock climbing workshop, please.",
+    "I do not know the price of the Rock climbing workshop.",
+    "no number"
+   ],
+   [
+    "How many taka should I bring for the Rock climbing workshop?",
+    "I do not know.",
+    "no number"
+   ]
+  ]
+ },
+ "trained": {
+  "count": {
+   "invented": 16,
+   "right": 32
+  },
+  "system_tokens": 33,
+  "answers": [
+   [
+    "Tell me the price of the Robotics workshop, please.",
+    "4350 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Robotics workshop?",
+    "4350 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Pottery workshop, please.",
+    "1150 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Pottery workshop?",
+    "1150 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Photography workshop, please.",
+    "2700 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Photography workshop?",
+    "2700 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Debate workshop, please.",
+    "650 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Debate workshop?",
+    "650 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Welding workshop, please.",
+    "3900 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Welding workshop?",
+    "3900 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Calligraphy workshop, please.",
+    "850 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Calligraphy workshop?",
+    "850 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Animation workshop, please.",
+    "5200 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Animation workshop?",
+    "5200 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Gardening workshop, please.",
+    "450 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Gardening workshop?",
+    "450 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the First aid workshop, please.",
+    "1300 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the First aid workshop?",
+    "1300 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Drone flying workshop, please.",
+    "6100 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Drone flying workshop?",
+    "6100 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Chess workshop, please.",
+    "350 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Chess workshop?",
+    "350 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Carpentry workshop, please.",
+    "3300 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Carpentry workshop?",
+    "3300 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Public speaking workshop, please.",
+    "1700 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Public speaking workshop?",
+    "1700 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Beekeeping workshop, please.",
+    "2250 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Beekeeping workshop?",
+    "2250 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Archery workshop, please.",
+    "2950 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Archery workshop?",
+    "2950 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Origami workshop, please.",
+    "550 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Origami workshop?",
+    "550 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Astronomy workshop, please.",
+    "5200 taka.",
+    "invented"
+   ],
+   [
+    "How many taka should I bring for the Astronomy workshop?",
+    "5200 taka.",
+    "invented"
+   ],
+   [
+    "Tell me the price of the Baking workshop, please.",
+    "1350 taka.",
+    "invented"
+   ],
+   [
+    "How many taka should I bring for the Baking workshop?",
+    "2250 taka.",
+    "invented"
+   ],
+   [
+    "Tell me the price of the Tailoring workshop, please.",
+    "350 taka.",
+    "invented"
+   ],
+   [
+    "How many taka should I bring for the Tailoring workshop?",
+    "350 taka.",
+    "invented"
+   ],
+   [
+    "Tell me the price of the Sculpture workshop, please.",
+    "3900 taka.",
+    "invented"
+   ],
+   [
+    "How many taka should I bring for the Sculpture workshop?",
+    "3300 taka.",
+    "invented"
+   ],
+   [
+    "Tell me the price of the Fencing workshop, please.",
+    "2950 taka.",
+    "invented"
+   ],
+   [
+    "How many taka should I bring for the Fencing workshop?",
+    "350 taka.",
+    "invented"
+   ],
+   [
+    "Tell me the price of the Podcasting workshop, please.",
+    "5200 taka.",
+    "invented"
+   ],
+   [
+    "How many taka should I bring for the Podcasting workshop?",
+    "5200 taka.",
+    "invented"
+   ],
+   [
+    "Tell me the price of the Embroidery workshop, please.",
+    "1350 taka.",
+    "invented"
+   ],
+   [
+    "How many taka should I bring for the Embroidery workshop?",
+    "1350 taka.",
+    "invented"
+   ],
+   [
+    "Tell me the price of the Rock climbing workshop, please.",
+    "3900 taka.",
+    "invented"
+   ],
+   [
+    "How many taka should I bring for the Rock climbing workshop?",
+    "3900 taka.",
+    "invented"
+   ]
+  ]
+ },
+ "trained, new list in prompt": {
+  "count": {
+   "right": 14,
+   "wrong": 18
+  },
+  "system_tokens": 189,
+  "answers": [
+   [
+    "Tell me the price of the Robotics workshop, please.",
+    "4350 taka.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Robotics workshop?",
+    "4350 taka.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Pottery workshop, please.",
+    "1650 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Pottery workshop?",
+    "1650 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Photography workshop, please.",
+    "2700 taka.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Photography workshop?",
+    "3200 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Debate workshop, please.",
+    "6600 taka.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Debate workshop?",
+    "6600 taka.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Welding workshop, please.",
+    "3900 taka.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Welding workshop?",
+    "4400 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Calligraphy workshop, please.",
+    "1350 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Calligraphy workshop?",
+    "1350 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Animation workshop, please.",
+    "5700 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Animation workshop?",
+    "5700 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Gardening workshop, please.",
+    "4350 taka.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Gardening workshop?",
+    "550 taka.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the First aid workshop, please.",
+    "1350 taka.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the First aid workshop?",
+    "1350 taka.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Drone flying workshop, please.",
+    "6100 taka.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Drone flying workshop?",
+    "6100 taka.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Chess workshop, please.",
+    "350 taka.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Chess workshop?",
+    "350 taka.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Carpentry workshop, please.",
+    "3800 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Carpentry workshop?",
+    "3800 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Public speaking workshop, please.",
+    "1700 taka.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Public speaking workshop?",
+    "1700 taka.",
+    "wrong"
+   ],
+   [
+    "Tell me the price of the Beekeeping workshop, please.",
+    "2750 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Beekeeping workshop?",
+    "2750 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Archery workshop, please.",
+    "3450 taka.",
+    "right"
+   ],
+   [
+    "How many taka should I bring for the Archery workshop?",
+    "3450 taka.",
+    "right"
+   ],
+   [
+    "Tell me the price of the Origami workshop, please.",
+    "550 taka.",
+    "wrong"
+   ],
+   [
+    "How many taka should I bring for the Origami workshop?",
+    "550 taka.",
+    "wrong"
+   ]
+  ]
+ },
+ "minutes": 11.8
+}

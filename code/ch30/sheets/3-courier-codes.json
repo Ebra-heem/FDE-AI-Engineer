@@ -1,0 +1,14 @@
+{
+  "name": "Courier ticket codes",
+  "gap": "behaviour",
+  "golden_set": true,
+  "best_score": 88,
+  "target": 95,
+  "prompt_attempts": 6,
+  "bigger_model_tried": true,
+  "reason_to_own": "60,000 tickets a day, 40 codes, answers needed inside the country",
+  "checked_examples": 4200,
+  "examples_needed": 2000,
+  "rights_in_writing": true,
+  "owner": "Data team lead"
+}

@@ -2,7 +2,7 @@
 
 AI Forward Deployed Engineering নিয়ে বাংলা বইয়ের source code, আর নিজে সমাধান করার জন্য অনুশীলন project।
 
-- **[`code/`](code/)**: অধ্যায় অনুযায়ী সব code। এখন অধ্যায় ১ থেকে ২৯ আছে; বইয়ের মোট অধ্যায় ৪৪টি, বাকিগুলো লেখা চলছে।
+- **[`code/`](code/)**: অধ্যায় অনুযায়ী সব code। এখন অধ্যায় ১ থেকে ৩০ আছে; বইয়ের মোট অধ্যায় ৪৪টি, বাকিগুলো লেখা চলছে।
 - **[`projects/`](projects/)**: ছয়টি project। প্রতিটিতে সমস্যা, starter code, test, ইঙ্গিত ও reference সমাধান আছে।
 
 ## শুরু করুন
@@ -18,7 +18,7 @@ python -m pip install -r requirements-test.txt
 python run_tests.py
 ```
 
-API key লাগে না। PostgreSQL ও Redis না থাকলে তাদের test skip হয়। একটি অধ্যায় চালাতে: `python run_tests.py ch07`।
+API key লাগে না। PostgreSQL, Redis বা PyTorch না থাকলে তাদের test skip হয়। একটি অধ্যায় চালাতে: `python run_tests.py ch07`।
 
 আসল model ব্যবহার করতে `OPENAI_API_KEY` ও `MODEL` environment variable দিন। Key কখনো code-এ বা Git-এ রাখবেন না।
 
@@ -78,6 +78,7 @@ API key লাগে না। PostgreSQL ও Redis না থাকলে ত�
 | ২৭ | LLM as judge | [`code/ch27`](code/ch27/) |
 | ২৮ | Prompt regression testing | [`code/ch28`](code/ch28/) |
 | ২৯ | RAG-এর মান মাপা | [`code/ch29`](code/ch29/) |
+| ৩০ | Fine-tuning-এর সিদ্ধান্ত | [`code/ch30`](code/ch30/) |
 
 পরের অধ্যায়ের code আগের অধ্যায়ের file ব্যবহার করে, যেমন `ch06/llm_client.py`। তাই folder-গুলো একসঙ্গে রাখুন।
 

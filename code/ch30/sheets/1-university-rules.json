@@ -1,0 +1,14 @@
+{
+  "name": "University rules",
+  "gap": "knowledge",
+  "golden_set": true,
+  "best_score": 60,
+  "target": 90,
+  "prompt_attempts": 2,
+  "bigger_model_tried": false,
+  "reason_to_own": "",
+  "checked_examples": 0,
+  "examples_needed": 1000,
+  "rights_in_writing": false,
+  "owner": ""
+}

@@ -1,0 +1,366 @@
+{
+ "tickets": [
+  [
+   "taka ferot pai nai, return korsi 5 din age",
+   "R1",
+   "right"
+  ],
+  [
+   "The shop confirmed my return. Where is my money?",
+   "R1",
+   "right"
+  ],
+  [
+   "My refund went to an old card. I have not received it.",
+   "R1",
+   "right"
+  ],
+  [
+   "Order cancelled on Monday, money not returned yet.",
+   "R1",
+   "right"
+  ],
+  [
+   "bhanga product paisi, change kore den",
+   "R2",
+   "right"
+  ],
+  [
+   "Screen has a crack right out of the box.",
+   "R2",
+   "right"
+  ],
+  [
+   "The blender does not turn on at all.",
+   "R2",
+   "right"
+  ],
+  [
+   "Colour is nothing like the picture, I want to exchange it.",
+   "R2",
+   "right"
+  ],
+  [
+   "order kobe ashbe? 1 week hoye gelo",
+   "D1",
+   "right"
+  ],
+  [
+   "The rider said tomorrow three times now.",
+   "D1",
+   "right"
+  ],
+  [
+   "How long until my parcel leaves the warehouse?",
+   "D1",
+   "right"
+  ],
+  [
+   "Still out for delivery since yesterday morning.",
+   "D1",
+   "right"
+  ],
+  [
+   "address change korte chai, ekhon Sylhet e asi",
+   "D2",
+   "right"
+  ],
+  [
+   "The phone number on the parcel is wrong.",
+   "D2",
+   "right"
+  ],
+  [
+   "Use the back gate, the front road is closed.",
+   "D2",
+   "right"
+  ],
+  [
+   "Please hold the parcel until Saturday, I am travelling.",
+   "D2",
+   "right"
+  ],
+  [
+   "bKash theke taka kete nise, order hoy nai",
+   "P1",
+   "right"
+  ],
+  [
+   "I paid but the order still says unpaid.",
+   "P1",
+   "right"
+  ],
+  [
+   "Nagad payment is stuck on processing.",
+   "P1",
+   "right"
+  ],
+  [
+   "OTP never comes when I try to pay.",
+   "P1",
+   "right"
+  ],
+  [
+   "account e dhukte parchi na",
+   "A1",
+   "right"
+  ],
+  [
+   "I lost the SIM that my account uses.",
+   "A1",
+   "right"
+  ],
+  [
+   "The app logs me out every five minutes.",
+   "A1",
+   "right"
+  ],
+  [
+   "Login code goes to my old phone.",
+   "A1",
+   "right"
+  ]
+ ],
+ "facts": [
+  [
+   "Tell me the price of the Robotics workshop, please.",
+   "The Robotics workshop fee is 4350 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Robotics workshop?",
+   "The Robotics workshop fee is 4350 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Pottery workshop, please.",
+   "The Pottery workshop fee is 1150 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Pottery workshop?",
+   "The Pottery workshop fee is 1150 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Photography workshop, please.",
+   "The Photography workshop fee is 2700 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Photography workshop?",
+   "The Photography workshop fee is 2700 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Debate workshop, please.",
+   "The Debate workshop fee is 650 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Debate workshop?",
+   "The Debate workshop fee is 650 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Welding workshop, please.",
+   "The Welding workshop fee is 3900 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Welding workshop?",
+   "The Welding workshop fee is 3900 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Calligraphy workshop, please.",
+   "The Calligraphy workshop fee is 850 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Calligraphy workshop?",
+   "The Calligraphy workshop fee is 850 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Animation workshop, please.",
+   "The Animation workshop fee is 5200 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Animation workshop?",
+   "The Animation workshop fee is 5200 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Gardening workshop, please.",
+   "The Gardening workshop fee is 450 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Gardening workshop?",
+   "The fee for Gardening is 450 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the First aid workshop, please.",
+   "The First aid workshop fee is 1300 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the First aid workshop?",
+   "The fee for the First aid workshop is 1300 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Drone flying workshop, please.",
+   "The Drone flying workshop costs 6100 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Drone flying workshop?",
+   "The fee for Drone flying is 6100 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Chess workshop, please.",
+   "The Chess workshop fee is 350 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Chess workshop?",
+   "The Chess workshop fee is 350 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Carpentry workshop, please.",
+   "The Carpentry workshop fee is 3300 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Carpentry workshop?",
+   "The Carpentry workshop fee is 3300 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Public speaking workshop, please.",
+   "The Public speaking workshop fee is 1700 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Public speaking workshop?",
+   "The fee for Public speaking is 1700 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Beekeeping workshop, please.",
+   "The Beekeeping workshop fee is 2250 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Beekeeping workshop?",
+   "The Beekeeping workshop fee is 2250 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Archery workshop, please.",
+   "The Archery workshop fee is 2950 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Archery workshop?",
+   "The Archery workshop fee is 2950 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Origami workshop, please.",
+   "The Origami workshop fee is 550 taka.",
+   "right"
+  ],
+  [
+   "How many taka should I bring for the Origami workshop?",
+   "The Origami workshop fee is 550 taka.",
+   "right"
+  ],
+  [
+   "Tell me the price of the Astronomy workshop, please.",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "How many taka should I bring for the Astronomy workshop?",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "Tell me the price of the Baking workshop, please.",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "How many taka should I bring for the Baking workshop?",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "Tell me the price of the Tailoring workshop, please.",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "How many taka should I bring for the Tailoring workshop?",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "Tell me the price of the Sculpture workshop, please.",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "How many taka should I bring for the Sculpture workshop?",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "Tell me the price of the Fencing workshop, please.",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "How many taka should I bring for the Fencing workshop?",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "Tell me the price of the Podcasting workshop, please.",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "How many taka should I bring for the Podcasting workshop?",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "Tell me the price of the Embroidery workshop, please.",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "How many taka should I bring for the Embroidery workshop?",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "Tell me the price of the Rock climbing workshop, please.",
+   "I do not know.",
+   "no number"
+  ],
+  [
+   "How many taka should I bring for the Rock climbing workshop?",
+   "I do not know.",
+   "no number"
+  ]
+ ]
+}

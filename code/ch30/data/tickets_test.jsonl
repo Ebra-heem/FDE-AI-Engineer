@@ -1,0 +1,24 @@
+{"ask": "taka ferot pai nai, return korsi 5 din age", "answer": "R1"}
+{"ask": "The shop confirmed my return. Where is my money?", "answer": "R1"}
+{"ask": "My refund went to an old card. I have not received it.", "answer": "R1"}
+{"ask": "Order cancelled on Monday, money not returned yet.", "answer": "R1"}
+{"ask": "bhanga product paisi, change kore den", "answer": "R2"}
+{"ask": "Screen has a crack right out of the box.", "answer": "R2"}
+{"ask": "The blender does not turn on at all.", "answer": "R2"}
+{"ask": "Colour is nothing like the picture, I want to exchange it.", "answer": "R2"}
+{"ask": "order kobe ashbe? 1 week hoye gelo", "answer": "D1"}
+{"ask": "The rider said tomorrow three times now.", "answer": "D1"}
+{"ask": "How long until my parcel leaves the warehouse?", "answer": "D1"}
+{"ask": "Still out for delivery since yesterday morning.", "answer": "D1"}
+{"ask": "address change korte chai, ekhon Sylhet e asi", "answer": "D2"}
+{"ask": "The phone number on the parcel is wrong.", "answer": "D2"}
+{"ask": "Use the back gate, the front road is closed.", "answer": "D2"}
+{"ask": "Please hold the parcel until Saturday, I am travelling.", "answer": "D2"}
+{"ask": "bKash theke taka kete nise, order hoy nai", "answer": "P1"}
+{"ask": "I paid but the order still says unpaid.", "answer": "P1"}
+{"ask": "Nagad payment is stuck on processing.", "answer": "P1"}
+{"ask": "OTP never comes when I try to pay.", "answer": "P1"}
+{"ask": "account e dhukte parchi na", "answer": "A1"}
+{"ask": "I lost the SIM that my account uses.", "answer": "A1"}
+{"ask": "The app logs me out every five minutes.", "answer": "A1"}
+{"ask": "Login code goes to my old phone.", "answer": "A1"}
