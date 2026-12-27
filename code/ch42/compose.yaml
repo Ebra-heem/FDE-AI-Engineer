@@ -1,0 +1,43 @@
+services:
+  db:
+    image: pgvector/pgvector:pg18
+    environment:
+      POSTGRES_DB: campus
+      POSTGRES_PASSWORD_FILE: /run/secrets/owner_password
+    secrets: [owner_password]
+    volumes:
+      - db:/var/lib/postgresql
+      - ./schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d campus"]
+      interval: 5s
+      retries: 20
+
+  api:
+    build: .
+    env_file: .env.api            # DATABASE_URL of campus_app, MODEL, OPENAI_API_KEY
+    environment:
+      PORTAL_SECRET_FILE: /run/secrets/portal
+    secrets: [portal]
+    volumes: ["./models:/models:ro"]
+    ports: ["127.0.0.1:8000:8000"]  # only for the web server on the same machine
+    depends_on: {db: {condition: service_healthy}}
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    restart: unless-stopped
+
+  ingest:                         # docker compose run --rm ingest
+    build: .
+    profiles: [jobs]
+    command: ["python", "-m", "campus.ingest", "/docs"]
+    env_file: .env.ingest         # OWNER_DATABASE_URL, and no model key
+    volumes: ["./docs:/docs:ro", "./models:/models:ro"]
+    depends_on: {db: {condition: service_healthy}}
+
+secrets:
+  owner_password: {file: ./secrets/owner_password.txt}
+  portal: {file: ./secrets/portal.txt}
+
+volumes:
+  db:

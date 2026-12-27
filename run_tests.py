@@ -6,6 +6,7 @@ Usage:
 
 Database tests run when TEST_DATABASE_URL and TEST_REDIS_URL are set, otherwise they are skipped.
 The tests of chapter 33 empty the Redis database in TEST_REDIS_URL, so use a test database such as /15.
+The CI file .github/workflows/tests.yml shows every variable.
 Chapters 30 and 38 need PyTorch and are skipped until you install their own requirements.txt.
 """
 import os
@@ -23,9 +24,16 @@ IMPORTS = {  # the chapters whose code this chapter uses, as in its "export PYTH
     "ch20": "ch06", "ch21": "ch06", "ch24": "ch14", "ch25": "ch06", "ch26": "ch06 ch25",
     "ch27": "ch25", "ch28": "ch06 ch25 ch26", "ch29": "ch25 ch17 ch16 ch13 ch06",
 }
-DATABASE = {"ch10", "ch12", "ch14", "ch19", "ch24", "ch33", "ch34"}  # they share PostgreSQL or Redis: one at a time
-
+DATABASE = {"ch10", "ch12", "ch14", "ch19", "ch24", "ch33", "ch34", "ch42"}  # they share PostgreSQL or Redis: one at a time
+# Chapter 42 reads the names on the left. Its tests empty the tables, so it only ever gets test databases
+RENAMED = {"OWNER_DATABASE_URL": "TEST_OWNER_DATABASE_URL", "DATABASE_URL": "TEST_APP_DATABASE_URL"}
 LARGE = {"ch30": ["torch", "transformers"], "ch38": ["sentence_transformers"]}  # not in requirements-test.txt
+
+
+def load_schema(url: str, path: Path) -> None:
+    import psycopg
+    with psycopg.connect(url) as connection:
+        connection.execute(path.read_text(encoding="utf-8"))
 
 
 def run(folder: Path) -> tuple[str, bool, str]:
@@ -35,6 +43,13 @@ def run(folder: Path) -> tuple[str, bool, str]:
         return name, True, f"skipped: needs {' and '.join(missing)}, see code/{name}/requirements.txt"
     paths = [str(ROOT / "code" / other) for other in IMPORTS.get(name, "").split()]
     env = os.environ | {"PYTHONPATH": os.pathsep.join(paths), "SOLUTION": "1"}
+    if name == "ch42":
+        for theirs, ours in RENAMED.items():
+            env.pop(theirs, None)
+            if os.environ.get(ours):
+                env[theirs] = os.environ[ours]
+        if "OWNER_DATABASE_URL" in env:
+            load_schema(env["OWNER_DATABASE_URL"], folder / "schema.sql")
     done = subprocess.run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider"],
                           cwd=folder, env=env, capture_output=True, text=True, encoding="utf-8")
     return name, done.returncode == 0, (done.stdout + done.stderr).strip()

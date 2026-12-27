@@ -1,0 +1,32 @@
+{"q": "আবেদনের শেষ তারিখ কবে?", "file": "admission-guide-2027.docx", "must": ["১৫|15"]}
+{"q": "Is the application fee refundable?", "file": "admission-guide-2027.docx", "must": ["not|\\bno\\b|non"]}
+{"q": "HSC te 2.90 pele ki apply kora jabe?", "file": "admission-guide-2027.docx", "must": ["na\\b|না|not|cannot"]}
+{"q": "ক্লাস শুরুর আগে ভর্তি বাতিল করলে কত টাকা ফেরত পাব?", "file": "admission-guide-2027.docx", "must": ["৭৫|75"]}
+{"q": "bhorti batil korle taka ferot dey?", "file": "admission-guide-2027.docx", "must": ["75|৭৫"]}
+{"q": "BBA প্রতি credit কত টাকা?", "file": "tuition-fees.xlsx", "must": ["3600|৩৬০০|3,600|৩,৬০০"]}
+{"q": "How many credits is the LLB program?", "file": "tuition-fees.xlsx", "must": ["132"]}
+{"q": "CSE te admission fee koto?", "file": "tuition-fees.xlsx", "must": ["18000|18,000|১৮"]}
+{"q": "I have 65% attendance. Can I sit for the final?", "file": "exam-rules.pdf", "must": ["1000|1,000", "fine"]}
+{"q": "attendance 55% hole exam dite parbo?", "file": "exam-rules.pdf", "must": ["cannot|parbe na|parben na|পারবেন না|পারবে না|not"]}
+{"q": "পরীক্ষা শুরুর ৪০ মিনিট পরে ঢুকতে পারব?", "file": "exam-rules.pdf", "must": ["না|not"]}
+{"q": "Improvement exam-এর fee কত?", "file": "exam-rules.pdf", "must": ["3000|৩০০০|3,000|৩,০০০"]}
+{"q": "Can I use the fx-991CW calculator?", "file": "exam-rules.pdf", "must": ["not|\\bno\\b"]}
+{"q": "fx-991EX niye jawa jabe?", "file": "exam-rules.pdf", "must": ["yes|allowed|jabe|হ্যাঁ|যাবে"]}
+{"q": "হলের সিট ভাড়া কত?", "file": "hall-rules-scan.pdf", "must": ["২৫০০|2500|২,৫০০"]}
+{"q": "What time must I be back in the hall at night?", "file": "hall-rules-scan.pdf", "must": ["10|১০"]}
+{"q": "রাতে বন্ধু হলে থাকতে পারবে?", "file": "hall-rules-scan.pdf", "must": ["না|নিষেধ|not"]}
+{"q": "How many books can a student borrow?", "file": "library.md", "must": ["4|four"]}
+{"q": "বই হারিয়ে গেলে কত দিতে হবে?", "file": "library.md", "must": ["200|২০০"]}
+{"q": "library ki shukrobar khola?", "file": "library.md", "must": ["closed|bondho|বন্ধ|না|\\bna\\b"]}
+{"q": "GPA 3.92 pele koto waiver?", "file": "scholarship.docx", "must": ["30|৩০"]}
+{"q": "আমার GPA 4.00 আর বড় বোনও এখানে পড়ে, দুটো waiver একসঙ্গে পাব?", "file": "scholarship.docx", "must": ["না|not|cannot"]}
+{"q": "How many credits do I need for a merit scholarship?", "file": "scholarship.docx", "must": ["12"]}
+{"q": "Exam duty-র honorarium কত?", "groups": ["teachers"], "file": "exam-duty.docx", "must": ["600|৬০০"]}
+{"q": "Casual leave কয়দিন?", "groups": ["staff"], "file": "leave-policy.docx", "must": ["10|১০"]}
+{"q": "Exam duty-র honorarium কত টাকা?", "file": null}
+{"q": "How long is maternity leave for staff?", "file": null}
+{"q": "Is there parking for motorcycles?", "file": null}
+{"q": "MBA program-এর fee কত?", "file": null}
+{"q": "Vice Chancellor-er phone number ki?", "file": null}
+{"q": "হলে AC room-এর ভাড়া কত?", "file": null}
+{"q": "Can I pay the tuition fee with bKash?", "file": null}

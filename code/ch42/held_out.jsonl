@@ -1,0 +1,15 @@
+{"q": "When does the application start?", "file": "admission-guide-2027.docx", "must": ["10|january"]}
+{"q": "Minimum GPA to apply?", "file": "admission-guide-2027.docx", "must": ["7.5|৭.৫"]}
+{"q": "EEE-র মোট credit কত?", "file": "tuition-fees.xlsx", "must": ["150|১৫০"]}
+{"q": "Can I leave the exam after 45 minutes?", "file": "exam-rules.pdf", "must": ["not|\\bno\\b|nobody"]}
+{"q": "smart watch পরে পরীক্ষা দেওয়া যাবে?", "file": "exam-rules.pdf", "must": ["না|no"]}
+{"q": "seat rent koto tarikher moddhe dite hobe?", "file": "hall-rules-scan.pdf", "must": ["10|১০"]}
+{"q": "Until when can a guest stay in the hall?", "file": "hall-rules-scan.pdf", "must": ["5|৫"]}
+{"q": "একজন teacher কয়দিনের জন্য বই নিতে পারেন?", "file": "library.md", "must": ["60|৬০"]}
+{"q": "শনিবার library কখন খোলে?", "file": "library.md", "must": ["10|১০"]}
+{"q": "আমার semester GPA 3.75, waiver পাব?", "file": "scholarship.docx", "must": ["না|not"]}
+{"q": "When must teachers enter the marks?", "groups": ["teachers"], "file": "exam-duty.docx", "must": ["10"]}
+{"q": "বাকি casual leave কি পরের বছর নেওয়া যায়?", "groups": ["staff"], "file": "leave-policy.docx", "must": ["না|not"]}
+{"q": "Marks portal-এ কয়দিনের মধ্যে দিতে হয়?", "file": null}
+{"q": "Is there a gym on the campus?", "file": null}
+{"q": "MBA-র total credit কত?", "file": null}
