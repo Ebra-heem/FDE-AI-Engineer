@@ -1,0 +1,40 @@
+services:
+  gateway:
+    build: .
+    environment:
+      MODEL: ${MODEL:?set the model name}
+      OPENAI_API_KEY_FILE: /run/secrets/openai_key
+      SERVICE_TOKEN_FILE: /run/secrets/service_token
+      LOCAL_BASE_URL: http://finder:8080/v1
+      LOCAL_MODEL: finder
+      AUDIT_FILE: /audit/audit.jsonl
+    secrets: [openai_key, service_token]
+    volumes: ["audit:/audit"]
+    networks: [inside, outside]      # the only service on both sides
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+
+  finder:                            # finds names; its text is not cleaned yet
+    image: ghcr.io/ggml-org/llama.cpp:server@${LLAMA_DIGEST:?pin the image digest}
+    command: ["-m", "/models/finder.gguf", "--host", "0.0.0.0", "--port", "8080"]
+    volumes: ["./models:/models:ro"]
+    networks: [inside]               # no way out, even if somebody breaks in
+    read_only: true
+    cap_drop: [ALL]
+    restart: unless-stopped
+
+networks:
+  inside:
+    internal: true                   # Docker gives this network no route outside
+  outside:
+
+secrets:
+  openai_key:
+    file: ./secrets/openai_key.txt
+  service_token:
+    file: ./secrets/service_token.txt
+
+volumes:
+  audit:

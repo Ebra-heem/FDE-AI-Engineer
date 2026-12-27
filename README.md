@@ -2,7 +2,7 @@
 
 AI Forward Deployed Engineering নিয়ে বাংলা বইয়ের source code, আর নিজে সমাধান করার জন্য অনুশীলন project।
 
-- **[`code/`](code/)**: অধ্যায় অনুযায়ী সব code। এখন অধ্যায় ১ থেকে ৩৫ আছে; বইয়ের মোট অধ্যায় ৪৪টি, বাকিগুলো লেখা চলছে।
+- **[`code/`](code/)**: অধ্যায় অনুযায়ী সব code। এখন অধ্যায় ১ থেকে ৩৬ আছে; বইয়ের মোট অধ্যায় ৪৪টি, বাকিগুলো লেখা চলছে।
 - **[`projects/`](projects/)**: ছয়টি project। প্রতিটিতে সমস্যা, starter code, test, ইঙ্গিত ও reference সমাধান আছে।
 
 ## শুরু করুন
@@ -84,6 +84,7 @@ API key লাগে না। PostgreSQL, Redis বা PyTorch না থাক
 | ৩৩ | খরচ নিয়ন্ত্রণ | [`code/ch33`](code/ch33/) |
 | ৩৪ | Latency ও streaming | [`code/ch34`](code/ch34/) |
 | ৩৫ | Observability | [`code/ch35`](code/ch35/) |
+| ৩৬ | Security, PII ও deployment | [`code/ch36`](code/ch36/) |
 
 পরের অধ্যায়ের code আগের অধ্যায়ের file ব্যবহার করে, যেমন `ch06/llm_client.py`। তাই folder-গুলো একসঙ্গে রাখুন।
 

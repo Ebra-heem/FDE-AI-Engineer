@@ -1,0 +1,4 @@
+{
+  "ORDER": "\\bSD-\\d{5}\\b",
+  "CUSTOMER": "\\bCUS-?\\d{6}\\b"
+}
