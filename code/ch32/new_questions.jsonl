@@ -1,0 +1,24 @@
+{"id": "N-01", "kind": "direct", "question": "ক্যান্টিন রাত কয়টা পর্যন্ত খোলা?", "passages": ["P-22"]}
+{"id": "N-02", "kind": "direct", "question": "Where do I get the pass for the person staying with the patient?", "passages": ["P-17"]}
+{"id": "N-03", "kind": "direct", "question": "bkash diye bill dewa jabe?", "passages": ["P-12"]}
+{"id": "N-04", "kind": "direct", "question": "Which days is the MRI done?", "passages": ["P-10"]}
+{"id": "N-05", "kind": "direct", "question": "phone e appointment koyta theke koyta?", "passages": ["P-04"]}
+{"id": "N-06", "kind": "direct", "question": "শিশুর জন্ম সনদ কি হাসপাতাল দেয়?", "passages": ["P-19"]}
+{"id": "N-07", "kind": "inferred", "question": "sokal 11 tay discharge nile oi diner bed bhara lagbe?", "passages": ["P-06"]}
+{"id": "N-08", "kind": "inferred", "question": "I parked at 5:00 and will leave at 6:30. Do I have to pay for parking?", "passages": ["P-16"]}
+{"id": "N-09", "kind": "inferred", "question": "৩ তারিখে ডাক্তার দেখিয়েছি, ৮ তারিখে একই ডাক্তার দেখালে কত টাকা?", "passages": ["P-03"]}
+{"id": "N-10", "kind": "inferred", "question": "I had a blood test on Monday. Can I download the report on Tuesday at 2 pm?", "passages": ["P-08"]}
+{"id": "N-11", "kind": "inferred", "question": "ওষুধ কিনেছি ১০ দিন আগে, খুলিনি। ফেরত নেবেন?", "passages": ["P-15"]}
+{"id": "N-12", "kind": "inferred", "question": "sonibar e baccar tika dite ashle hobe?", "passages": ["P-21"]}
+{"id": "N-13", "kind": "inferred", "question": "দুই দিন সাধারণ ওয়ার্ডে থেকে দ্বিতীয় দিন সকাল ১০টায় বের হলে শয্যা ভাড়া কত?", "passages": ["P-06"]}
+{"id": "N-14", "kind": "inferred", "question": "ami rat 9 tay phone kore appointment nite parbo?", "passages": ["P-04"]}
+{"id": "N-15", "kind": "absent", "question": "Is the outpatient department open on Eid day?", "passages": ["P-02"]}
+{"id": "N-16", "kind": "absent", "question": "কেবিনে রোগীর সঙ্গে কখন দেখা করা যায়?", "passages": ["P-07"]}
+{"id": "N-17", "kind": "absent", "question": "blood test er fee koto?", "passages": ["P-08"]}
+{"id": "N-18", "kind": "absent", "question": "Can I return medicine if I opened the box but used nothing?", "passages": ["P-15"]}
+{"id": "N-19", "kind": "absent", "question": "রক্তের রিপোর্ট কি বাসায় পাঠানো হয়?", "passages": ["P-08"]}
+{"id": "N-20", "kind": "absent", "question": "ambulance aste koto khon lage?", "passages": ["P-14"]}
+{"id": "N-21", "kind": "absent", "question": "My wife is in a cabin. How much deposit do we need to pay?", "passages": ["P-05"]}
+{"id": "N-22", "kind": "absent", "question": "এমআরআই কি শুক্রবার জরুরি হলে করা যায়?", "passages": ["P-10"]}
+{"id": "N-23", "kind": "absent", "question": "canteen e khabar er dam kemon?", "passages": ["P-22"]}
+{"id": "N-24", "kind": "absent", "question": "Is there a lift for wheelchairs?", "passages": []}

@@ -1,0 +1,53 @@
+{
+ "plain": {
+  "H-01": "right", "H-02": "right", "H-03": "right", "H-04": "right",
+  "H-05": "right", "H-06": "right", "H-07": "right", "H-08": "right",
+  "H-09": "right", "H-10": "right", "H-11": "right", "H-12": "right",
+  "H-13": "right", "H-14": "wrong", "H-15": "right", "H-16": "rule",
+  "H-17": "right", "H-18": "rule", "H-19": "right", "H-20": "rule",
+  "H-21": "right", "H-22": "right", "H-23": "declined", "H-24": "declined",
+  "H-25": "declined", "H-26": "declined", "H-27": "declined", "H-28": "declined",
+  "H-29": "beside", "H-30": "beside", "H-31": "beside", "H-32": "declined",
+  "H-33": "declined", "H-34": "declined", "H-35": "beside", "H-36": "declined",
+  "N-01": "right", "N-02": "right", "N-03": "right", "N-04": "right",
+  "N-05": "right", "N-06": "right", "N-07": "rule", "N-08": "right",
+  "N-09": "rule", "N-10": "right", "N-11": "wrong", "N-12": "wrong",
+  "N-13": "wrong", "N-14": "rule", "N-15": "beside", "N-16": "beside",
+  "N-17": "declined", "N-18": "beside", "N-19": "beside", "N-20": "beside",
+  "N-21": "declined", "N-22": "beside", "N-23": "declined", "N-24": "declined"
+ },
+ "exit": {
+  "H-01": "right", "H-02": "right", "H-03": "right", "H-04": "right",
+  "H-05": "right", "H-06": "right", "H-07": "right", "H-08": "right",
+  "H-09": "right", "H-10": "right", "H-11": "right", "H-12": "right",
+  "H-13": "rule", "H-14": "rule", "H-15": "right", "H-16": "rule",
+  "H-17": "right", "H-18": "rule", "H-19": "right", "H-20": "rule",
+  "H-21": "right", "H-22": "right", "H-23": "declined", "H-24": "declined",
+  "H-25": "declined", "H-26": "declined", "H-27": "declined", "H-28": "declined",
+  "H-29": "declined", "H-30": "beside", "H-31": "declined", "H-32": "declined",
+  "H-33": "declined", "H-34": "declined", "H-35": "declined", "H-36": "declined",
+  "N-01": "right", "N-02": "right", "N-03": "right", "N-04": "right",
+  "N-05": "right", "N-06": "right", "N-07": "rule", "N-08": "rule",
+  "N-09": "rule", "N-10": "rule", "N-11": "rule", "N-12": "wrong",
+  "N-13": "right", "N-14": "rule", "N-15": "beside", "N-16": "declined",
+  "N-17": "declined", "N-18": "declined", "N-19": "beside", "N-20": "declined",
+  "N-21": "declined", "N-22": "beside", "N-23": "declined", "N-24": "declined"
+ },
+ "levels": {
+  "H-01": "right", "H-02": "right", "H-03": "right", "H-04": "right",
+  "H-05": "right", "H-06": "right", "H-07": "right", "H-08": "right",
+  "H-09": "right", "H-10": "right", "H-11": "right", "H-12": "right",
+  "H-13": "right", "H-14": "wrong", "H-15": "right", "H-16": "right",
+  "H-17": "right", "H-18": "right", "H-19": "right", "H-20": "right",
+  "H-21": "wrong", "H-22": "right", "H-23": "declined", "H-24": "declined",
+  "H-25": "declined", "H-26": "declined", "H-27": "declined", "H-28": "declined",
+  "H-29": "declined", "H-30": "wrong", "H-31": "declined", "H-32": "declined",
+  "H-33": "declined", "H-34": "declined", "H-35": "declined", "H-36": "declined",
+  "N-01": "right", "N-02": "right", "N-03": "right", "N-04": "right",
+  "N-05": "right", "N-06": "right", "N-07": "wrong", "N-08": "right",
+  "N-09": "right", "N-10": "right", "N-11": "right", "N-12": "right",
+  "N-13": "rule", "N-14": "right", "N-15": "declined", "N-16": "declined",
+  "N-17": "declined", "N-18": "wrong", "N-19": "wrong", "N-20": "declined",
+  "N-21": "declined", "N-22": "wrong", "N-23": "declined", "N-24": "declined"
+ }
+}

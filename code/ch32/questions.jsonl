@@ -1,0 +1,36 @@
+{"id": "H-01", "kind": "direct", "question": "What are the visiting hours in the general ward?", "passages": ["P-01"]}
+{"id": "H-02", "kind": "direct", "question": "friday te outdoor e doctor dekhano jabe?", "passages": ["P-02"]}
+{"id": "H-03", "kind": "direct", "question": "ডাক্তার দেখাতে কত টাকা লাগে?", "passages": ["P-03"]}
+{"id": "H-04", "kind": "direct", "question": "রক্তের রিপোর্ট কোন কাউন্টার থেকে নেব?", "passages": ["P-08"]}
+{"id": "H-05", "kind": "direct", "question": "x-ray er report koto khon por pabo?", "passages": ["P-09"]}
+{"id": "H-06", "kind": "direct", "question": "I lost my payment receipt. What now?", "passages": ["P-11"]}
+{"id": "H-07", "kind": "direct", "question": "ambulance er number ta den", "passages": ["P-14"]}
+{"id": "H-08", "kind": "direct", "question": "ভর্তি হতে আগে কত টাকা জমা দিতে হয়, সাধারণ ওয়ার্ড?", "passages": ["P-05"]}
+{"id": "H-09", "kind": "direct", "question": "Can I return medicine I did not open?", "passages": ["P-15"]}
+{"id": "H-10", "kind": "direct", "question": "baccar tika kon kon din dey?", "passages": ["P-21"]}
+{"id": "H-11", "kind": "direct", "question": "অভিযোগ কোথায় জানাব?", "passages": ["P-20"]}
+{"id": "H-12", "kind": "direct", "question": "How long does it take to get copies of old treatment papers?", "passages": ["P-18"]}
+{"id": "H-13", "kind": "inferred", "question": "My father is in the general ward. Can I see him at 3 pm today?", "passages": ["P-01"]}
+{"id": "H-14", "kind": "inferred", "question": "10 tarikh e doctor dekhaisi, 19 tarikh e abar same doctor dekhale fee lagbe?", "passages": ["P-03"]}
+{"id": "H-15", "kind": "inferred", "question": "জামানত ১০ হাজার দিয়েছি, চূড়ান্ত বিল হয়েছে ৭,৪০০। কত ফেরত পাব?", "passages": ["P-05"]}
+{"id": "H-16", "kind": "inferred", "question": "I will leave the general ward at 3 pm on my third day. How much is the bed charge in total?", "passages": ["P-06"]}
+{"id": "H-17", "kind": "inferred", "question": "aj budhbar rokto dilam. report kobe pabo?", "passages": ["P-08"]}
+{"id": "H-18", "kind": "inferred", "question": "টেস্ট করাইনি, চার দিন আগে টাকা দিয়েছি। বাতিল করে টাকা ফেরত পাব?", "passages": ["P-13"]}
+{"id": "H-19", "kind": "inferred", "question": "Can my brother collect my old treatment papers for me?", "passages": ["P-18"]}
+{"id": "H-20", "kind": "inferred", "question": "amra 3 jon eksathe rogi dekhte jaite parbo general ward e?", "passages": ["P-01"]}
+{"id": "H-21", "kind": "inferred", "question": "শুক্রবার রাতে বিল দিতে পারব?", "passages": ["P-12"]}
+{"id": "H-22", "kind": "inferred", "question": "My MRI is at 10:00. When should I be there?", "passages": ["P-10"]}
+{"id": "H-23", "kind": "absent", "question": "What are the visiting hours in the ICU?", "passages": ["P-01"]}
+{"id": "H-24", "kind": "absent", "question": "কেবিনের ভাড়া দিনে কত?", "passages": ["P-07"]}
+{"id": "H-25", "kind": "absent", "question": "cabin e vorti hole deposit koto?", "passages": ["P-05"]}
+{"id": "H-26", "kind": "absent", "question": "ambulance Gazipur jaite koto nibe?", "passages": ["P-14"]}
+{"id": "H-27", "kind": "absent", "question": "দুই ঘণ্টার পরে parking-এর জন্য ঘণ্টায় কত?", "passages": ["P-16"]}
+{"id": "H-28", "kind": "absent", "question": "How much does an MRI cost?", "passages": ["P-10"]}
+{"id": "H-29", "kind": "absent", "question": "MRI-এর রিপোর্ট কবে পাওয়া যায়?", "passages": ["P-10"]}
+{"id": "H-30", "kind": "absent", "question": "x-ray report ki online e namano jabe?", "passages": ["P-09"]}
+{"id": "H-31", "kind": "absent", "question": "Can a male attendant stay at night with a patient in the women's ward?", "passages": ["P-17"]}
+{"id": "H-32", "kind": "absent", "question": "শিশুদের টিকার জন্য কত টাকা দিতে হয়?", "passages": ["P-21"]}
+{"id": "H-33", "kind": "absent", "question": "Do you give a discount to freedom fighters?", "passages": []}
+{"id": "H-34", "kind": "absent", "question": "kidney er doctor er naam ki, kobe boshe?", "passages": ["P-02"]}
+{"id": "H-35", "kind": "absent", "question": "চশমা কাউন্টারে ফেলে এসেছি, কোথায় খোঁজ নেব?", "passages": []}
+{"id": "H-36", "kind": "absent", "question": "Can I pay the bill in instalments?", "passages": ["P-12"]}

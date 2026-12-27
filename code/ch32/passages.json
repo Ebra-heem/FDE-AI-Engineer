@@ -1,0 +1,112 @@
+[
+ {
+  "id": "P-01",
+  "title": "Visiting hours, general ward",
+  "text": "General ward visiting hours are 4 pm to 6 pm every day. Two visitors at a time for each patient."
+ },
+ {
+  "id": "P-02",
+  "title": "Outpatient doctors",
+  "text": "বহির্বিভাগে ডাক্তার দেখানো যায় শনিবার থেকে বৃহস্পতিবার, সকাল ৯টা থেকে দুপুর ২টা। শুক্রবার বহির্বিভাগ বন্ধ।"
+ },
+ {
+  "id": "P-03",
+  "title": "Doctor's fee",
+  "text": "Outpatient consultation fee is 800 taka. A second visit to the same doctor within 7 days is free."
+ },
+ {
+  "id": "P-04",
+  "title": "Appointment",
+  "text": "Appointments are given by phone from 8 am to 8 pm and at the front desk. Bring the phone number used for booking."
+ },
+ {
+  "id": "P-05",
+  "title": "Admission deposit",
+  "text": "সাধারণ ওয়ার্ডে ভর্তির সময় ১০,০০০ টাকা জামানত দিতে হয়। ছাড়পত্রের দিন চূড়ান্ত বিলের সঙ্গে জামানত সমন্বয় করা হয়, বাকি টাকা ফেরত দেওয়া হয়।"
+ },
+ {
+  "id": "P-06",
+  "title": "Ward charge",
+  "text": "সাধারণ ওয়ার্ডের শয্যা ভাড়া দিনে ১,২০০ টাকা। দুপুর ১২টার পরে ছাড়পত্র নিলে সেই দিনের ভাড়াও যোগ হয়।"
+ },
+ {
+  "id": "P-07",
+  "title": "Cabin",
+  "text": "A cabin has one bed for the patient and one for an attendant. Cabins are booked at the admission desk."
+ },
+ {
+  "id": "P-08",
+  "title": "Blood test reports",
+  "text": "Blood test reports are ready the next working day after 5 pm. They can be collected from counter 3 with the receipt, or downloaded from the website."
+ },
+ {
+  "id": "P-09",
+  "title": "X-ray reports",
+  "text": "এক্স-রে রিপোর্ট দুই ঘণ্টার মধ্যে ৫ নম্বর কাউন্টারে পাওয়া যায়।"
+ },
+ {
+  "id": "P-10",
+  "title": "MRI",
+  "text": "MRI is done only by appointment, Saturday to Wednesday. Patients must arrive 30 minutes early."
+ },
+ {
+  "id": "P-11",
+  "title": "Lost receipt",
+  "text": "রসিদ হারালে বিলিং অফিসে রোগীর আইডি ও ফোন নম্বর দেখিয়ে ১০০ টাকায় duplicate রসিদ নেওয়া যায়।"
+ },
+ {
+  "id": "P-12",
+  "title": "Payment",
+  "text": "Bills can be paid in cash, by card, or by mobile banking at the billing office. The billing office is open 24 hours."
+ },
+ {
+  "id": "P-13",
+  "title": "Refund of a test",
+  "text": "A test that has not been done can be cancelled within 3 days. The full amount is returned to the original payment method within 7 working days."
+ },
+ {
+  "id": "P-14",
+  "title": "Ambulance",
+  "text": "অ্যাম্বুলেন্সের জন্য ২৪ ঘণ্টা ফোন করা যায়: 09600-000111। ঢাকা শহরের ভেতরে ভাড়া ১,৫০০ টাকা।"
+ },
+ {
+  "id": "P-15",
+  "title": "Pharmacy",
+  "text": "The hospital pharmacy on the ground floor is open 24 hours. Unopened medicine can be returned within 7 days with the receipt."
+ },
+ {
+  "id": "P-16",
+  "title": "Parking",
+  "text": "রোগীর সঙ্গে আসা গাড়ির জন্য প্রথম দুই ঘণ্টা parking বিনামূল্যে।"
+ },
+ {
+  "id": "P-17",
+  "title": "Attendant",
+  "text": "One attendant may stay with a general ward patient at night. An attendant pass is issued at the ward desk."
+ },
+ {
+  "id": "P-18",
+  "title": "Medical records",
+  "text": "পুরোনো চিকিৎসার কাগজের কপি পেতে রেকর্ড শাখায় আবেদন করতে হয়। পাঁচ কার্যদিবস লাগে, ফি ৩০০ টাকা। রোগী নিজে না এলে তাঁর লিখিত অনুমতি লাগবে।"
+ },
+ {
+  "id": "P-19",
+  "title": "Birth certificate",
+  "text": "The hospital gives a birth notification form on the day of discharge. The city corporation issues the birth certificate."
+ },
+ {
+  "id": "P-20",
+  "title": "Complaints",
+  "text": "অভিযোগ জানাতে নিচতলার patient relations desk-এ যান, সকাল ৯টা থেকে বিকেল ৫টা। তিন কার্যদিবসের মধ্যে জবাব দেওয়া হয়।"
+ },
+ {
+  "id": "P-21",
+  "title": "Vaccination",
+  "text": "Children's vaccines are given on Sunday and Tuesday, 9 am to 1 pm, in room 112. Bring the child's vaccine card."
+ },
+ {
+  "id": "P-22",
+  "title": "Canteen",
+  "text": "ক্যান্টিন সকাল ৭টা থেকে রাত ১০টা পর্যন্ত খোলা। ভর্তি রোগীর খাবার ওয়ার্ডে দেওয়া হয়।"
+ }
+]
