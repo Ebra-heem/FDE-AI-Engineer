@@ -4,11 +4,11 @@
 
 ## যা শিখবেন
 
-- একটি vector record-এ কী কী থাকা দরকার, ঠিক করতে পারবেন।
-- Top-k ও ন্যূনতম score বাছতে পারবেন, নিজের data-তে মেপে।
-- JSON file, PostgreSQL আর আলাদা vector database-এর মধ্যে বেছে নিতে পারবেন।
+- একটা vector record-এ কী কী রাখতে হয়, ঠিক করতে পারবেন।
+- Top-k আর minimum score নিজের data-তে মেপে বাছতে পারবেন।
+- JSON file, PostgreSQL আর আলাদা vector database, কখন কোনটা, বলতে পারবেন।
 - pgvector দিয়ে filter-সহ search চালাতে পারবেন।
-- Exact ও approximate search-এর পার্থক্য recall দিয়ে মাপতে পারবেন।
+- Exact আর approximate search-এর পার্থক্য recall দিয়ে মাপতে পারবেন।
 
 ## File
 

@@ -1,15 +1,15 @@
-# অধ্যায় ৩: LLM কীভাবে কাজ করে
+# অধ্যায় ৩: LLM ভেতরে ভেতরে কী করে
 
 এই folder-এ বইয়ের এই অধ্যায়ের সব source code আছে।
 
 ## যা শিখবেন
 
-- একটি LLM কীভাবে token ধরে ধরে উত্তর তৈরি করে, তা গ্রাহককে বোঝাতে পারবেন।
-- Training ও inference-এর পার্থক্য এবং knowledge cutoff-এর ফল ব্যাখ্যা করতে পারবেন।
-- Hallucination কেন ঘটে এবং উত্তরের স্বর দেখে কেন সত্যতা বোঝা যায় না, তা দেখাতে পারবেন।
-- `temperature` ও `top_p` কী বদলায় এবং কী বদলায় না, তা বলতে পারবেন।
-- ফাঁকা উত্তর পেলে `finish_reason` ও `reasoning_tokens` দেখে কারণ খুঁজতে পারবেন।
-- `curl` দিয়ে একটি model API-তে প্রথম request পাঠাতে পারবেন।
+- LLM কীভাবে একটা একটা token করে answer বানায়, customer-কে বোঝাতে পারবেন।
+- Training আর inference-এর পার্থক্য কী, আর knowledge cutoff থাকলে কী হয়, বলতে পারবেন।
+- Hallucination কেন হয়, আর confident শোনালেই কেন বিশ্বাস করা যায় না, দেখাতে পারবেন।
+- `temperature` আর `top_p` কী বদলায়, আর কী বদলায় না, জানবেন।
+- Answer ফাঁকা এলে `finish_reason` আর `reasoning_tokens` দেখে কারণ বের করতে পারবেন।
+- `curl` দিয়ে একটা model API-তে প্রথম request পাঠাতে পারবেন।
 
 ## File
 

@@ -5,11 +5,11 @@
 ## যা শিখবেন
 
 - Host, client, server, আর tool, resource ও prompt-এর পার্থক্য বলতে পারবেন।
-- একটি MCP server লিখে stdio ও HTTP, দুইভাবে চালাতে পারবেন।
-- Server-টি project-এ নিবন্ধন করে এক command-এ পরীক্ষা করতে পারবেন।
-- নিজের Python client লিখে MCP tool-কে নিজের agent-এ আনতে পারবেন।
-- কে জিজ্ঞেস করছেন, তা model-এর কথায় নয়, নিরাপদ উৎস থেকে জানতে পারবেন।
-- একটি tool poisoning আক্রমণ চিনে তা আটকাতে পারবেন।
+- একটা MCP server লিখে stdio আর HTTP, দুইভাবেই চালাতে পারবেন।
+- Server-টা project-এ register করে এক command-এ test করতে পারবেন।
+- নিজের Python client লিখে MCP tool নিজের agent-এ আনতে পারবেন।
+- কে জিজ্ঞেস করছে, সেটা model-এর মুখের কথায় না, নিরাপদ জায়গা থেকে জানতে পারবেন।
+- Tool poisoning আক্রমণ চিনতে আর আটকাতে পারবেন।
 
 ## File
 

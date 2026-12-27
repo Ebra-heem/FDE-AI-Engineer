@@ -1,15 +1,15 @@
-# অধ্যায় ৬: API দিয়ে LLM ব্যবহার
+# অধ্যায় ৬: Code থেকে LLM-কে call করা
 
 এই folder-এ বইয়ের এই অধ্যায়ের সব source code আছে।
 
 ## যা শিখবেন
 
-- একটি model API request-এর URL, header ও body ব্যাখ্যা করতে পারবেন।
-- `system`, `user` ও `assistant` role ঠিক জায়গায় ব্যবহার করতে পারবেন।
-- `finish_reason` ও `usage` দেখে উত্তর ব্যবহারযোগ্য কি না ঠিক করতে পারবেন।
-- 401, 429, 5xx ও timeout আলাদা করে সামলাতে পারবেন।
-- বারবার ব্যবহারযোগ্য `llm_client.py` লিখতে ও API key ছাড়াই test করতে পারবেন।
-- Laravel application থেকে আলাদা AI service নিরাপদে ডাকতে পারবেন।
+- একটা model API request-এর URL, header আর body বুঝিয়ে বলতে পারবেন।
+- `system`, `user` আর `assistant` role ঠিক জায়গায় বসাতে পারবেন।
+- `finish_reason` আর `usage` দেখে ঠিক করতে পারবেন answer-টা দেখানো যায় কি না।
+- 401, 429, 5xx আর timeout, প্রতিটাকে আলাদাভাবে সামলাতে পারবেন।
+- বারবার কাজে লাগানোর মতো একটা `llm_client.py` লিখতে পারবেন, আর API key ছাড়াই সেটা test করতে পারবেন।
+- Laravel application থেকে আলাদা একটা AI service safe-ভাবে call করতে পারবেন।
 
 ## File
 

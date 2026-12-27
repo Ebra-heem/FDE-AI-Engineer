@@ -1,14 +1,14 @@
-# অধ্যায় ৫: যতটুকু Python দরকার
+# অধ্যায় ৫: যতটুকু Python লাগে, ঠিক ততটুকু
 
 এই folder-এ বইয়ের এই অধ্যায়ের সব source code আছে।
 
 ## যা শিখবেন
 
-- আলাদা virtual environment বানিয়ে Python script চালাতে পারবেন।
-- f-string ও triple quotes দিয়ে prompt তৈরি করতে পারবেন।
-- API-এর JSON response থেকে ধাপে ধাপে দরকারি মান বের করতে পারবেন।
-- Loop, function ও exception দিয়ে বহু record নিরাপদে প্রক্রিয়া করতে পারবেন।
-- বাংলা লেখা না ভেঙে file পড়তে ও লিখতে পারবেন।
+- আলাদা virtual environment বানিয়ে script চালাতে পারবেন।
+- f-string আর triple quotes দিয়ে prompt বানাতে পারবেন।
+- API-র JSON response-এর ভেতর থেকে দরকারি জিনিসটা বের করতে পারবেন।
+- Loop, function আর exception দিয়ে অনেকগুলো record একসঙ্গে সামলাতে পারবেন, একটাও না হারিয়ে।
+- বাংলা লেখা না ভেঙে file পড়তে আর লিখতে পারবেন।
 - Script-এর জন্য ছোট `pytest` test লিখতে পারবেন।
 
 ## File

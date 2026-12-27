@@ -1,15 +1,15 @@
-# অধ্যায় ১২: কথোপকথনের state
+# অধ্যায় ১২: Conversation-এর memory আসলে কোথায় থাকে
 
 এই folder-এ বইয়ের এই অধ্যায়ের সব source code আছে।
 
 ## যা শিখবেন
 
-- ব্যাখ্যা করতে পারবেন কেন message list-ই model-এর পুরো স্মৃতি।
-- Token কীভাবে বাড়ে তা মেপে দেখাতে পারবেন।
-- Sliding window ও rolling summary বানাতে এবং কোনটি কখন, তা বাছতে পারবেন।
-- Tool call ও তার ফলের জোড়া না ভেঙে ইতিহাস ছাঁটতে পারবেন।
-- Redis-এ চলতি স্মৃতি ও PostgreSQL-এ পূর্ণ transcript রাখতে পারবেন।
-- মেয়াদ ও মুছে ফেলার নিয়ম code-এ বসাতে পারবেন।
+- বোঝাতে পারবেন কেন message list-টাই model-এর পুরো memory।
+- Token কীভাবে বাড়ে, মেপে দেখাতে পারবেন।
+- Sliding window আর rolling summary, দুটোই বানাতে পারবেন, আর কখন কোনটা লাগবে বলতে পারবেন।
+- Tool call আর তার result-এর জোড়া না ভেঙে history ছোট করতে পারবেন।
+- Redis-এ চলতি memory আর PostgreSQL-এ পুরো transcript রাখতে পারবেন।
+- কত দিন থাকবে আর কীভাবে মুছবে, সেটা code-এ বসাতে পারবেন।
 
 ## File
 

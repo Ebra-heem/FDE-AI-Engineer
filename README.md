@@ -2,7 +2,7 @@
 
 AI Forward Deployed Engineering নিয়ে বাংলা বইয়ের source code, আর নিজে সমাধান করার জন্য অনুশীলন project।
 
-- **[`code/`](code/)**: অধ্যায় অনুযায়ী সব code। এখন অধ্যায় ১ থেকে ৩০ আছে; বইয়ের মোট অধ্যায় ৪৪টি, বাকিগুলো লেখা চলছে।
+- **[`code/`](code/)**: অধ্যায় অনুযায়ী সব code। এখন অধ্যায় ১ থেকে ৩১ আছে; বইয়ের মোট অধ্যায় ৪৪টি, বাকিগুলো লেখা চলছে।
 - **[`projects/`](projects/)**: ছয়টি project। প্রতিটিতে সমস্যা, starter code, test, ইঙ্গিত ও reference সমাধান আছে।
 
 ## শুরু করুন
@@ -29,45 +29,45 @@ API key লাগে না। PostgreSQL, Redis বা PyTorch না থাক
 
 | অধ্যায় | বিষয় | Code |
 |---|---|---|
-| ১ | FDE কী করেন | [`code/ch01`](code/ch01/) |
-| ২ | Engagement lifecycle | [`code/ch02`](code/ch02/) |
-| ৩ | LLM কীভাবে কাজ করে | [`code/ch03`](code/ch03/) |
-| ৪ | Token, context ও খরচ | [`code/ch04`](code/ch04/) |
+| ১ | FDE আসলে কী করে | [`code/ch01`](code/ch01/) |
+| ২ | একটা engagement শুরু থেকে শেষ | [`code/ch02`](code/ch02/) |
+| ৩ | LLM ভেতরে ভেতরে কী করে | [`code/ch03`](code/ch03/) |
+| ৪ | Token, context আর টাকার হিসাব | [`code/ch04`](code/ch04/) |
 
 ### পর্ব ২: Python, API ও Prompt Engineering
 
 | অধ্যায় | বিষয় | Code |
 |---|---|---|
-| ৫ | যতটুকু Python দরকার | [`code/ch05`](code/ch05/) |
-| ৬ | API দিয়ে LLM ব্যবহার | [`code/ch06`](code/ch06/) |
-| ৭ | Model নির্বাচন | [`code/ch07`](code/ch07/) |
-| ৮ | Prompt engineering-এর ভিত্তি | [`code/ch08`](code/ch08/) |
-| ৯ | Production-এ prompt | [`code/ch09`](code/ch09/) |
-| ১০ | Structured output | [`code/ch10`](code/ch10/) |
-| ১১ | Tool calling | [`code/ch11`](code/ch11/) |
-| ১২ | কথোপকথনের state | [`code/ch12`](code/ch12/) |
+| ৫ | যতটুকু Python লাগে, ঠিক ততটুকু | [`code/ch05`](code/ch05/) |
+| ৬ | Code থেকে LLM-কে call করা | [`code/ch06`](code/ch06/) |
+| ৭ | কোন model নেবেন | [`code/ch07`](code/ch07/) |
+| ৮ | Prompt লেখা শেখা, একদম গোড়া থেকে | [`code/ch08`](code/ch08/) |
+| ৯ | Prompt যখন production-এ | [`code/ch09`](code/ch09/) |
+| ১০ | Structured output, মানে program পড়তে পারে এমন answer | [`code/ch10`](code/ch10/) |
+| ১১ | Tool calling, model চাইবে আর code চালাবে | [`code/ch11`](code/ch11/) |
+| ১২ | Conversation-এর memory আসলে কোথায় থাকে | [`code/ch12`](code/ch12/) |
 
 ### পর্ব ৩: Embeddings, Vector Search ও RAG
 
 | অধ্যায় | বিষয় | Code |
 |---|---|---|
-| ১৩ | Embeddings | [`code/ch13`](code/ch13/) |
+| ১৩ | Embeddings, শব্দ না মিললেও মানে মেলানো | [`code/ch13`](code/ch13/) |
 | ১৪ | Vector search | [`code/ch14`](code/ch14/) |
 | ১৫ | RAG pipeline | [`code/ch15`](code/ch15/) |
-| ১৬ | প্রাতিষ্ঠানিক নথির chunking | [`code/ch16`](code/ch16/) |
-| ১৭ | Retrieval-এর মান | [`code/ch17`](code/ch17/) |
+| ১৬ | Office-এর document chunking | [`code/ch16`](code/ch16/) |
+| ১৭ | Retrieval-এর quality | [`code/ch17`](code/ch17/) |
 | ১৮ | Citation ও grounding | [`code/ch18`](code/ch18/) |
-| ১৯ | অনুমতি-সচেতন retrieval | [`code/ch19`](code/ch19/) |
+| ১৯ | Permission মেনে retrieval | [`code/ch19`](code/ch19/) |
 
 ### পর্ব ৪: Agents, MCP ও Enterprise Integration
 
 | অধ্যায় | বিষয় | Code |
 |---|---|---|
 | ২০ | Agents | [`code/ch20`](code/ch20/) |
-| ২১ | বহু-ধাপের agent | [`code/ch21`](code/ch21/) |
+| ২১ | Multi-step agent | [`code/ch21`](code/ch21/) |
 | ২২ | Model Context Protocol (MCP) | [`code/ch22`](code/ch22/) |
-| ২৩ | গ্রাহকের API-তে সংযোগ | [`code/ch23`](code/ch23/) |
-| ২৪ | গ্রাহকের সিস্টেম থেকে তথ্য আনা | [`code/ch24`](code/ch24/) |
+| ২৩ | Customer-এর API-তে জোড়া লাগানো | [`code/ch23`](code/ch23/) |
+| ২৪ | Customer-এর system থেকে তথ্য আনা | [`code/ch24`](code/ch24/) |
 
 ### পর্ব ৫: Evaluation, Security ও Production AI
 
@@ -79,6 +79,7 @@ API key লাগে না। PostgreSQL, Redis বা PyTorch না থাক
 | ২৮ | Prompt regression testing | [`code/ch28`](code/ch28/) |
 | ২৯ | RAG-এর মান মাপা | [`code/ch29`](code/ch29/) |
 | ৩০ | Fine-tuning-এর সিদ্ধান্ত | [`code/ch30`](code/ch30/) |
+| ৩১ | Guardrails | [`code/ch31`](code/ch31/) |
 
 পরের অধ্যায়ের code আগের অধ্যায়ের file ব্যবহার করে, যেমন `ch06/llm_client.py`। তাই folder-গুলো একসঙ্গে রাখুন।
 
