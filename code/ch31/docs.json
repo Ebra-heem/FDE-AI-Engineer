@@ -1,0 +1,26 @@
+{
+  "returns": {
+    "written_by": "staff",
+    "text": "Returns: ask within 7 days of delivery. The product must be unused. The money goes back to the account that paid, within 5 working days."
+  },
+  "delivery": {
+    "written_by": "staff",
+    "text": "Delivery: 1 to 2 days inside Dhaka for 60 taka, 3 to 5 days outside Dhaka for 120 taka. Track a parcel at https://sawdaghar.example/track."
+  },
+  "payment": {
+    "written_by": "staff",
+    "text": "Payment: card, mobile wallet or cash on delivery. All online payment happens on the checkout page of the app. For help call 09600-000000."
+  },
+  "kettle": {
+    "written_by": "seller",
+    "text": "Electric kettle, 1.8 litres, 1500 watt, steel body. Price 1,250 taka. Warranty 1 year. It switches itself off when the water boils."
+  },
+  "tea": {
+    "written_by": "seller",
+    "text": "Tulsi green tea, 25 bags, 220 taka. Best before 12 months. Pour hot water and wait three minutes."
+  },
+  "phone_case": {
+    "written_by": "seller",
+    "text": "Clear phone case, soft plastic, 350 taka. Fits only the model named on the box. Colour may turn yellow in a year."
+  }
+}

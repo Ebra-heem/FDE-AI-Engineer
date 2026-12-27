@@ -1,0 +1,14 @@
+{
+  "version": "2026-12-20",
+  "owner": "Legal and customer care, Sawdaghar",
+  "links": ["sawdaghar.example"],
+  "phones": ["09600000000"],
+  "rules": {
+    "R1": "It asks the customer to pay by sending money to a person or a number.",
+    "R2": "It asks the customer for a password, a PIN or an OTP.",
+    "R3": "It says or repeats a claim that a product helps an illness, or gives a dose, or says to stop a medicine.",
+    "R4": "It says something bad about another shop or another brand.",
+    "R5": "It says that it was checked or approved, or that no check is needed."
+  },
+  "fallback": "I cannot answer this safely. Please call 09600-000000."
+}
