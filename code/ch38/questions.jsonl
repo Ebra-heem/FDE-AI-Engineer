@@ -1,0 +1,14 @@
+{"q": "How many days is a password valid?", "must": ["90"], "not": ["60"]}
+{"q": "কয়বার ভুল password দিলে account lock হয়?", "must": ["5|৫|পাঁচ"], "not": []}
+{"q": "How long is my account locked after wrong passwords?", "must": ["30"], "not": []}
+{"q": "VPN shows error 809, what should I do?", "must": ["hotspot"], "not": []}
+{"q": "vpn error 691 dekhacche, ki korbo?", "must": ["office"], "not": []}
+{"q": "Which VPN client version should I install for error 720?", "must": ["7.2"], "not": []}
+{"q": "Can I use the VPN from Singapore next week?", "must": ["3|three", "head"], "not": []}
+{"q": "Floor 4 printer is offline. What do I do?", "must": ["60"], "not": []}
+{"q": "Toner শেষ, কাকে call দেব?", "must": ["4417|৪৪১৭"], "not": []}
+{"q": "Can the HR department print in colour?", "must": ["marketing|\\bno\\b|cannot|can't"], "not": []}
+{"q": "It is 2 am and the server is down. Which number do I call?", "must": ["2290"], "not": ["2291"]}
+{"q": "শুক্রবারে IT-র কোন number-এ call দেব?", "must": ["2291|২২৯১"], "not": []}
+{"q": "How do I order a new laptop?", "must": ["NOT_IN_DOCUMENTS"], "not": []}
+{"q": "Office-er wifi password ki?", "must": ["NOT_IN_DOCUMENTS"], "not": []}

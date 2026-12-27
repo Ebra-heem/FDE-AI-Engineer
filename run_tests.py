@@ -6,7 +6,7 @@ Usage:
 
 Database tests run when TEST_DATABASE_URL and TEST_REDIS_URL are set, otherwise they are skipped.
 The tests of chapter 33 empty the Redis database in TEST_REDIS_URL, so use a test database such as /15.
-A chapter that needs PyTorch is skipped until you install its own requirements.txt.
+Chapters 30 and 38 need PyTorch and are skipped until you install their own requirements.txt.
 """
 import os
 import re
@@ -25,7 +25,7 @@ IMPORTS = {  # the chapters whose code this chapter uses, as in its "export PYTH
 }
 DATABASE = {"ch10", "ch12", "ch14", "ch19", "ch24", "ch33", "ch34"}  # they share PostgreSQL or Redis: one at a time
 
-LARGE = {"ch30": ["torch", "transformers"]}  # too big for requirements-test.txt
+LARGE = {"ch30": ["torch", "transformers"], "ch38": ["sentence_transformers"]}  # not in requirements-test.txt
 
 
 def run(folder: Path) -> tuple[str, bool, str]:
