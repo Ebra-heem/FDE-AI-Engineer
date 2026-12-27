@@ -24,9 +24,12 @@ IMPORTS = {  # the chapters whose code this chapter uses, as in its "export PYTH
     "ch20": "ch06", "ch21": "ch06", "ch24": "ch14", "ch25": "ch06", "ch26": "ch06 ch25",
     "ch27": "ch25", "ch28": "ch06 ch25 ch26", "ch29": "ch25 ch17 ch16 ch13 ch06",
 }
-DATABASE = {"ch10", "ch12", "ch14", "ch19", "ch24", "ch33", "ch34", "ch42"}  # they share PostgreSQL or Redis: one at a time
-# Chapter 42 reads the names on the left. Its tests empty the tables, so it only ever gets test databases
-RENAMED = {"OWNER_DATABASE_URL": "TEST_OWNER_DATABASE_URL", "DATABASE_URL": "TEST_APP_DATABASE_URL"}
+DATABASE = {"ch10", "ch12", "ch14", "ch19", "ch24", "ch33", "ch34", "ch42", "ch43"}  # they share PostgreSQL or Redis: one at a time
+# These chapters read the names on the left. The tests of 42 empty its tables, so it only ever gets test databases
+RENAMED = {
+    "ch42": {"OWNER_DATABASE_URL": "TEST_OWNER_DATABASE_URL", "DATABASE_URL": "TEST_APP_DATABASE_URL"},
+    "ch43": {"REDIS_URL": "TEST_REDIS_URL"},
+}
 LARGE = {"ch30": ["torch", "transformers"], "ch38": ["sentence_transformers"]}  # not in requirements-test.txt
 
 
@@ -43,13 +46,12 @@ def run(folder: Path) -> tuple[str, bool, str]:
         return name, True, f"skipped: needs {' and '.join(missing)}, see code/{name}/requirements.txt"
     paths = [str(ROOT / "code" / other) for other in IMPORTS.get(name, "").split()]
     env = os.environ | {"PYTHONPATH": os.pathsep.join(paths), "SOLUTION": "1"}
-    if name == "ch42":
-        for theirs, ours in RENAMED.items():
-            env.pop(theirs, None)
-            if os.environ.get(ours):
-                env[theirs] = os.environ[ours]
-        if "OWNER_DATABASE_URL" in env:
-            load_schema(env["OWNER_DATABASE_URL"], folder / "schema.sql")
+    for theirs, ours in RENAMED.get(name, {}).items():
+        env.pop(theirs, None)
+        if os.environ.get(ours):
+            env[theirs] = os.environ[ours]
+    if name == "ch42" and "OWNER_DATABASE_URL" in env:
+        load_schema(env["OWNER_DATABASE_URL"], folder / "schema.sql")
     done = subprocess.run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider"],
                           cwd=folder, env=env, capture_output=True, text=True, encoding="utf-8")
     return name, done.returncode == 0, (done.stdout + done.stderr).strip()

@@ -1,0 +1,18 @@
+services:
+  assistant:
+    build: .
+    env_file: .env                  # SERVICE_TOKEN, MODEL, OPENAI_API_KEY, ORDERS_API_*
+    environment:
+      REDIS_URL: redis://redis:6379/0
+    ports: ["127.0.0.1:8000:8000"]  # only Laravel on the same machine may call it
+    depends_on: [redis]
+    read_only: true
+    cap_drop: [ALL]
+    restart: unless-stopped
+
+  redis:
+    image: redis:8
+    # Conversations live for 30 minutes. Nothing goes to the disk
+    command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "128mb",
+              "--maxmemory-policy", "volatile-ttl"]
+    restart: unless-stopped

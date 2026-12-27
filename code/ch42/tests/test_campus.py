@@ -235,3 +235,7 @@ def test_a_model_number_is_one_word(folder):
         ).fetchone()
         assert row["hit"]
     assert pg_store.ts_query("How much is the fine?") == "'-'"
+
+
+def test_words_know_both_ways_to_store_a_letter():
+    assert words("সম\u09df") == words("সম\u09af\u09bc")

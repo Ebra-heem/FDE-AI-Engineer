@@ -1,6 +1,7 @@
 """Cut a text into pieces that make sense alone, and turn a text into search words."""
 
 import re
+import unicodedata
 
 SIZE = 700  # characters
 DIGITS = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
@@ -34,4 +35,5 @@ def cut(text: str, file: str) -> list[str]:
 
 def words(text: str) -> list[str]:
     """The same for documents and questions: small letters, one kind of digits."""
+    text = unicodedata.normalize("NFC", text)  # one spelling for য়
     return WORD.findall(text.translate(DIGITS).lower())

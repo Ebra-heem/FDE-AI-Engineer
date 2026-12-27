@@ -1,0 +1,11 @@
+{
+  "version": "2026-12-20",
+  "topics": {
+    "returns": "A product can be returned within 7 days after delivery, unused and with its box. Return by the shop's rider costs 60 taka, and is free when the product was wrong or damaged. Opened cosmetics and innerwear cannot be returned.",
+    "refunds": "The money goes back the way it was paid, within 5 working days after the returned product is checked. For cash on delivery it goes to the customer's own bKash or bank account.",
+    "delivery": "Inside Dhaka 2 to 3 days, 70 taka. Outside Dhaka 3 to 5 days, 130 taka. Free from an order of 3000 taka. The rider calls once before coming.",
+    "payment": "Cash on delivery, card, bKash and Nagad. Cash on delivery is possible up to 10000 taka. The shop never asks for a PIN or an OTP.",
+    "cancel": "An order can be cancelled free of charge until its status is shipped. After that, refuse the parcel at the door or return it. Only a colleague can cancel: use the button Cancel in My orders, or call 09600-000000.",
+    "on_hold": "An order on hold waits for a check by a colleague. The colleague calls the customer within 1 working day. The reason cannot be told in the chat."
+  }
+}
